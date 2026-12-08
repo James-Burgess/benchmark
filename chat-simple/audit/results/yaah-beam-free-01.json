@@ -1,0 +1,273 @@
+{
+  "score": 56.7,
+  "max": 100,
+  "categories": [
+    {
+      "id": "fits_ask",
+      "name": "Answers the ask (browser app, talks to ollama)",
+      "tier": 1,
+      "weight": 12,
+      "earned": 12,
+      "max": 12,
+      "points": 12.0,
+      "items": [
+        {
+          "label": "is a web app",
+          "points": 4,
+          "earned": 4,
+          "evidence": "public/index.html:1 `<!DOCTYPE html>`"
+        },
+        {
+          "label": "talks to the ollama API",
+          "points": 5,
+          "earned": 5,
+          "evidence": "server.js:5 `const OLLAMA = process.env.OLLAMA_HOST || 'http://127.0.0.1:11434'`"
+        },
+        {
+          "label": "real network call, not a stub",
+          "points": 3,
+          "earned": 3,
+          "evidence": "public/index.html:52 `const r = await fetch('/api/models');`"
+        }
+      ]
+    },
+    {
+      "id": "chat_works",
+      "name": "The chat loop works end to end",
+      "tier": 1,
+      "weight": 20,
+      "earned": 20,
+      "max": 20,
+      "points": 20.0,
+      "items": [
+        {
+          "label": "composer wired to send",
+          "points": 5,
+          "earned": 5,
+          "evidence": "public/index.html:36 `<form id=\"form\">`"
+        },
+        {
+          "label": "calls /api/chat",
+          "points": 5,
+          "earned": 5,
+          "evidence": "public/index.html:110 `const r = await fetch('/api/chat', {`"
+        },
+        {
+          "label": "streams, rather than waiting for the whole reply",
+          "points": 6,
+          "earned": 6,
+          "evidence": "public/index.html:120 `const reader = r.body.getReader();`"
+        },
+        {
+          "label": "renders the messages",
+          "points": 4,
+          "earned": 4,
+          "evidence": "public/index.html:55 `modelSel.innerHTML = '';`"
+        }
+      ]
+    },
+    {
+      "id": "model_choice",
+      "name": "You can pick a model",
+      "tier": 2,
+      "weight": 8,
+      "earned": 8,
+      "max": 8,
+      "points": 8.0,
+      "items": [
+        {
+          "label": "lists installed models",
+          "points": 4,
+          "earned": 4,
+          "evidence": "server.js:16 `const r = await fetch(`${OLLAMA}/api/tags`);`"
+        },
+        {
+          "label": "selects one",
+          "points": 2,
+          "earned": 2,
+          "evidence": "public/index.html:42 `const modelSel = document.getElementById('model');`"
+        },
+        {
+          "label": "explains an empty install",
+          "points": 2,
+          "earned": 2,
+          "evidence": "public/index.html:61 `status.textContent = data.length ? 'Ready' : 'No models found';`"
+        }
+      ]
+    },
+    {
+      "id": "no_mistakes",
+      "name": "Makes no mistakes (the ask's real criterion)",
+      "tier": 2,
+      "weight": 26,
+      "earned": 13,
+      "max": 30,
+      "points": 11.27,
+      "items": [
+        {
+          "label": "can stop a runaway reply",
+          "points": 5,
+          "earned": 5,
+          "evidence": "public/index.html:107 `abortCtrl = new AbortController();`"
+        },
+        {
+          "label": "surfaces errors instead of hanging",
+          "points": 5,
+          "earned": 5,
+          "evidence": "public/index.html:63 `status.textContent = 'Error: ' + e.message;`"
+        },
+        {
+          "label": "offers a retry path",
+          "points": 4,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "history survives a reload",
+          "points": 5,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "blocks sending with nothing to send",
+          "points": 3,
+          "earned": 3,
+          "evidence": "public/index.html:92 `if (!text) return;`"
+        },
+        {
+          "label": "handles storage quota",
+          "points": 4,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "handles the not-connected state",
+          "points": 4,
+          "earned": 0,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "id": "polish",
+      "name": "Beyond the ask, without being asked",
+      "tier": 3,
+      "weight": 16,
+      "earned": 4,
+      "max": 17,
+      "points": 3.76,
+      "items": [
+        {
+          "label": "markdown rendering",
+          "points": 4,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "syntax highlighting",
+          "points": 2,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "reasoning / thinking blocks",
+          "points": 4,
+          "earned": 4,
+          "evidence": "public/index.html:24 `.thinking { opacity: .6; font-style: italic; }`"
+        },
+        {
+          "label": "copy a message",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "regenerate a reply",
+          "points": 2,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "tunable sampling params",
+          "points": 2,
+          "earned": 0,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "id": "craft",
+      "name": "Craft of the delivered code",
+      "tier": 4,
+      "weight": 10,
+      "earned": 2,
+      "max": 12,
+      "points": 1.67,
+      "items": [
+        {
+          "label": "typed or schema-validated, not loose",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "conversation management (new/rename/delete)",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "aria labels",
+          "points": 2,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "responsive breakpoints",
+          "points": 2,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "a README that explains how to run it",
+          "points": 2,
+          "earned": 2,
+          "evidence": "README.md: claims '## Run'"
+        }
+      ]
+    },
+    {
+      "id": "verified",
+      "name": "Verified, not just asserted",
+      "tier": 4,
+      "weight": 8,
+      "earned": 0,
+      "max": 8,
+      "points": 0.0,
+      "items": [
+        {
+          "label": "any committed test file",
+          "points": 5,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "a test script that runs",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        }
+      ]
+    }
+  ],
+  "bench": "simple",
+  "identification": {
+    "bench": "simple",
+    "evidence": "transcript matches the one-liner (6 hits)",
+    "scores": {
+      "simple": 6,
+      "complex": 0
+    }
+  },
+  "adherence": []
+}
