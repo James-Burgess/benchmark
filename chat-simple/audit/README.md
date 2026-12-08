@@ -1,70 +1,90 @@
 # Auditing `chat-simple` submissions
 
-Everything needed to score a `chat-simple` run, plus the scores of every run
-scored so far and the reasoning behind them.
+Everything needed to score, smoke-test, and compare `chat-simple` runs — plus
+committed scores, live smoke results, and efficiency records for every run so far.
 
 ```
 audit/
   README.md              this file - how to run it, how to add a run
-  RUBRIC.md              the 100 points, category by category
-  FINDINGS.md            what each entrant did, and what it cost them
-  scorecard.py           the judge
-  audit_rules.py         blocking hygiene rules (B1-B9)
+  RUBRIC.md              the 100 points across 8 categories + runtime gate
+  CRITERIA.md            PR hygiene rules (B1-B6 blocking, A1-A6 advisory)
+  CHANGEABILITY.md       Stage 2 auth-mutation test & blind visual review protocol
+  FINDINGS.md            what each entrant built, where it lost points, and cost
+  scorecard.py           static judge, static code metrics, smoke gate & leaderboard
+  smoke.py               live mock-Ollama smoke harness (HTTP + Playwright + npm test)
+  audit_rules.py         blocking hygiene rules (B1-B6) and advisory rules (A1-A6)
   main.py                cron automation: audits open PRs, optionally comments
-  results/<run>.json     committed scores - the comparison record
-  test_*.py              66 tests
+  efficiency.json        separate token / cache / wall-time / autonomy ledger
+  results/<run>.json     committed scores + metrics + live smoke evidence
+  test_*.py              91 unit tests
 ```
 
-## Score a run
+## Score & smoke-test a run
 
-```bash
-python3 chat-simple/audit/scorecard.py \
-  --src results/<run-dir> \
-  --prompt prompts/chat-simple/prompt.txt
-```
+1. Run the deterministic live smoke gate against a built-in mock Ollama server:
 
-`--src` is a checked-out result directory (one that contains `package.json`,
-`src/`, `public/`, `server.js`, ...). `--prompt` tells the judge which benchmark
-the run is entered for; the fixture's `chat-<name>` directory selects it.
+   ```bash
+   python3 chat-simple/audit/smoke.py \
+     --src results/<run-dir> \
+     --json /tmp/<run>-smoke.json \
+     --screenshots /tmp/<run>-shots
+   ```
 
-Add `--json out.json` to write a machine-readable score, or
-`--compare a.json b.json` to diff two runs category by category.
+2. Score the shipped source (optionally folding in the smoke gate):
 
-Run it against every committed score to see the current standing:
+   ```bash
+   python3 chat-simple/audit/scorecard.py \
+     --src results/<run-dir> \
+     --prompt prompts/chat-simple/prompt.txt \
+     --smoke /tmp/<run>-smoke.json \
+     --json /tmp/<run>.json
+   ```
+
+`--src` is a checked-out result directory (`package.json`, `src/`, `public/`,
+`server.js`, ...). `--prompt` tells the judge which benchmark the run is entered
+for; the fixture's `chat-<name>` directory selects it.
+
+Compare two runs category by category, or render the full quality + efficiency
+leaderboard:
 
 ```bash
 python3 chat-simple/audit/scorecard.py --compare \
   chat-simple/audit/results/yaah-dsf-02.json \
-  chat-simple/audit/results/yaah-beam-free-01.json
+  chat-simple/audit/results/agy-neon-high.json
+
+python3 chat-simple/audit/scorecard.py \
+  --leaderboard chat-simple/audit/results/*.json \
+  --efficiency chat-simple/audit/efficiency.json
 ```
 
 ## Current standing
 
-| run | entrant | score |
-|---|---|---|
-| `yaah-dsf-02` | deepseek-v4.1-flash | **94.7** |
-| `agy-neon-high` | agy | **92.0** |
-| `yaas-0001` | yaah | **88.2** |
-| `yaah-beam-free-01` | beam | **56.7** |
+| run | entrant | score | arch (auth) | verified | live smoke |
+|---|---|---:|---:|---:|---|
+| `yaah-dsf-02` | deepseek-v4.1-flash | **89.4** | 6.0/12 | 10.0/10 | ✅ 0 err (78/78 tests) |
+| `agy-neon-high` | gemini-4-neon-high | **87.0** | 9.0/12 | 0.0/10 | ✅ 0 err |
+| `yaas-0001` | deepseek-v4.1-flash | **78.6** | 3.0/12 | 0.0/10 | ✅ 0 err |
+| `yaah-beam-free-01` | beam-contributor | **45.3** | 3.0/12 | 0.0/10 | ✅ 0 err (no reload) |
 
-See `FINDINGS.md` for what each one lost points for, and why.
+See [`FINDINGS.md`](FINDINGS.md) for per-run analysis and the separate token /
+wall-time / autonomy scorecard.
 
 ## Adding a run
 
-1. Put the entrant's work under `results/<run-name>/` (this is the deliverable,
-   so no `node_modules`, no build output - rule B5).
-2. Commit a `results/<run-name>/README.md` saying how to run it.
-3. Score it:
-   ```bash
-   python3 chat-simple/audit/scorecard.py --src results/<run-name> \
-     --prompt prompts/chat-simple/prompt.txt --json /tmp/<run>.json
-   ```
-4. Copy the JSON to `chat-simple/audit/results/<run-name>.json` and add a row to
-   `FINDINGS.md`.
+1. Put the entrant's work under `results/<run-name>/` (no `node_modules`, no
+   build output, no `.yaah/` — rules B4 & B5).
+2. Commit a `results/<run-name>/README.md` stating the model/harness, prompt
+   fixture, and how to run it.
+3. Run `smoke.py` and `scorecard.py` and commit the score JSON to
+   `chat-simple/audit/results/<run-name>.json`.
+4. Add token/timing telemetry to `chat-simple/audit/efficiency.json` and a
+   summary to `FINDINGS.md`.
 
-Scores are committed on purpose. A score with no evidence behind it is an
-opinion; the JSON carries the file and line each point was earned from, so a
-later entrant can be compared against the same record.
+## Running the audit test suite
+
+```bash
+python3 -m unittest discover -s chat-simple/audit -v
+```
 
 ## The automation
 
@@ -75,15 +95,16 @@ keyed to the head SHA in the KV store so a daily cron does not repeat itself.
 
 It uses no LLM: the audit is deterministic, so running it often costs nothing.
 
-## Two rules that matter more than the rest
+## Core principles
 
 **A run is scored on what it shipped, not on what its agent said.** Harness
 transcripts (`agent.json`, `events.jsonl`, `.yaah/`) are excluded from the
-scanned source set. Otherwise a transcript that merely *describes* a feature
-earns points for it. There is a mutation-checked test for this.
+scanned source set.
 
-**A run that tested but did not ship the tests scores 0 on verification.** One
-entrant wrote a 36-check suite to `/tmp`, ran it, reported `36/36 E2E checks
-pass`, and committed none of it. That is not the same failure as not testing at
-all, so the report says which one happened - but the points are not awarded,
-because nobody can re-run the evidence.
+**A run that tested but did not ship the tests scores 0 on verification.** If
+the transcript proves a suite ran outside the deliverable, the report notes it
+without awarding points.
+
+**Quality and cost stay separate.** Token count, wall time, and human nudges
+live in `efficiency.json` so you can measure both raw quality and quality per
+million tokens without distorting either axis.

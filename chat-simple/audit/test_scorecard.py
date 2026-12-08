@@ -1,8 +1,8 @@
-"""Tests for the two judges.
+"""Tests for the two judges, modularity checks, smoke gate, and leaderboard.
 
 The central claim of this module is that a simple-prompt run and a complex-prompt
-run are scored on different scales. Most of these tests exist to make sure that
-claim stays true, and that neither rubric collapses into flattery.
+run are scored on different scales, and that neither rubric collapses into
+flattery or rewards false positives.
 """
 
 import json
@@ -11,7 +11,16 @@ import unittest
 from pathlib import Path
 
 import scorecard
-from scorecard import Ctx, evaluate, identify_run, rubric_complex, rubric_simple, score
+from scorecard import (
+    RUNTIME_GATE_CAP,
+    Ctx,
+    evaluate,
+    identify_run,
+    render_leaderboard,
+    rubric_complex,
+    rubric_simple,
+    score,
+)
 
 
 def build(files: dict[str, str]) -> Ctx:
@@ -29,17 +38,31 @@ BARE = {
     "src/App.tsx": "export const App = () => <textarea onSend={go} />;",
 }
 
-# A good answer to the one-liner: works, no mistakes, polished - no fork.
-SIMPLE_TOKENS = """
-        <!doctype html> await fetch(x); fetch('http://127.0.0.1:11434/api/tags');
+# A good answer to the one-liner: works, no mistakes, modular, polished - no fork.
+SIMPLE_APP_TSX = """
+        import type { Msg } from './types';
+        await fetch(x); fetch('http://127.0.0.1:11434/api/tags');
         fetch('/api/chat'); response.body.getReader(); onSend(); sendMessage();
         messages.map(); onSelectModel(); 'Pull a model'; 'no models';
-        AbortController; OllamaError; Retry; onRegenerate; setSearch; onNewChat;
-        FileReader; temperature; top_p; num_ctx; aria-label; clipboard.writeText;
-        connection.state; if (!text) return; 'storage Quota';
-        localStorage.getItem(CONVERSATIONS); localStorage.setItem(CONVERSATIONS, x);
-        import type {X} from 'y'; <ReactMarkdown rehypePlugins={[rehypeHighlight]} />;
+        const c = new AbortController(); c.abort(); OllamaError; Retry; onRegenerate;
+        setSearch; onNewChat; FileReader; temperature; top_p; num_ctx; aria-label;
+        clipboard.writeText; connection.state; if (!text) return;
+        <ReactMarkdown rehypePlugins={[rehypeHighlight]} />;
         message.thinking;
+"""
+
+SIMPLE_STORAGE_TS = """
+        export function loadConversations() { return localStorage.getItem(CONVERSATIONS); }
+        export function saveConversations(x: string) {
+          try { localStorage.setItem(CONVERSATIONS, x); }
+          catch { throw new Error('storage Quota'); }
+        }
+"""
+
+SIMPLE_SERVER_JS = """
+        import http from 'node:http';
+        export function validateBody(b) { if (!b) throw new Error('Invalid JSON'); }
+        export const OLLAMA = 'http://127.0.0.1:11434';
 """
 
 GOOD_SIMPLE = {
@@ -47,19 +70,30 @@ GOOD_SIMPLE = {
     "package.json": json.dumps({"dependencies": {"react": "^19", "react-markdown": "^10",
                                                 "rehype-highlight": "^7"}}),
     "README.md": "## Quick start\nnpm run dev",
-    "src/App.tsx": SIMPLE_TOKENS,
+    "server.js": SIMPLE_SERVER_JS,
+    "src/lib/storage.ts": SIMPLE_STORAGE_TS,
+    "src/components/MessageItem.tsx": "export const MessageItem = () => <div />;\n" * 10,
+    "src/App.tsx": SIMPLE_APP_TSX,
     "src/styles.css": "@media (max-width: 600px) { .x { color: red } }",
 }
 
 FULL_SIMPLE = dict(GOOD_SIMPLE)
-FULL_SIMPLE["src/App.test.tsx"] = "test('x', () => {})"
+FULL_SIMPLE["src/App.test.tsx"] = "\n".join([
+    "test('chat works', () => {",
+    "  expect(1).toBe(1);",
+    "  expect(2).toBe(2);",
+    "  expect(3).toBe(3);",
+    "  expect(4).toBe(4);",
+    "  expect(5).toBe(5);",
+    "});",
+])
 FULL_SIMPLE["package.json"] = json.dumps({
     "dependencies": {"react": "^19", "react-markdown": "^10", "rehype-highlight": "^7"},
     "scripts": {"test": "vitest run"},
 })
 
 # The complex roadmap's extras, on top of a good simple app.
-COMPLEX_TOKENS = SIMPLE_TOKENS + """
+COMPLEX_TOKENS = SIMPLE_APP_TSX + """
         fetch('/api/ps'); fetch('/api/pull'); fetch('/api/delete');
         onEditUserMessage(); onDeleteMessage(); onDeleteChat(); images.map();
         systemPrompt: ''; exportConversation(); downloadFile();
@@ -119,6 +153,17 @@ class SimpleJudge(unittest.TestCase):
         self.assertGreater(with_tests, without, "verification tier earns nothing")
         self.assertLess(without, 100, "an unverified run must not score 100")
 
+    def test_empty_test_stub_does_not_earn_full_verified_marks(self):
+        stub = dict(GOOD_SIMPLE)
+        stub["src/App.test.tsx"] = "test('empty', () => {});"
+        stub["package.json"] = json.dumps({
+            "dependencies": {"react": "^19"},
+            "scripts": {"test": "vitest run"},
+        })
+        verified = next(c for c in score(build(stub), rubric_simple())["categories"]
+                        if c["id"] == "verified")
+        self.assertLess(verified["points"], verified["weight"])
+
     def test_every_category_reachable(self):
         for cat in rubric_simple():
             earned, maximum, _ = cat.score(build(FULL_SIMPLE))
@@ -136,6 +181,45 @@ class ComplexJudge(unittest.TestCase):
         for cat in rubric_complex():
             earned, maximum, _ = cat.score(build(COMPLEX_APP))
             self.assertEqual(earned, maximum, f"{cat.id} cannot reach full marks")
+
+
+class ArchitectureAndMetrics(unittest.TestCase):
+    def test_single_file_monolith_scores_zero_on_modularity_items(self):
+        ctx = build({
+            "server.js": "export const x = 1;\n" * 40,
+            "public/index.html": "<!doctype html><script>const a = 1;</script>",
+        })
+        self.assertTrue(ctx.server_or_api_seam())
+        self.assertEqual(ctx.modular_frontend(), "")
+        self.assertEqual(ctx.decoupled_storage(), "")
+        self.assertEqual(ctx.no_god_file(), "")
+
+    def test_god_file_over_600_loc_fails_no_god_file(self):
+        ctx = build({
+            "server.js": "const a = 1;\n" * 100,
+            "src/lib/storage.ts": "export const s = 1;\n" * 200,
+            "src/components/A.tsx": "export const A = 1;\n" * 200,
+            "src/App.tsx": "export const App = 1;\n" * 650,
+        })
+        self.assertEqual(ctx.no_god_file(), "")
+
+    def test_god_file_over_50_percent_share_fails(self):
+        ctx = build({
+            "server.js": "const a = 1;\n" * 50,
+            "public/markdown.js": "export const m = 1;\n" * 50,
+            "public/app.js": "const x = 1;\n" * 400,
+        })
+        self.assertEqual(ctx.no_god_file(), "")
+
+    def test_balanced_modules_pass_architecture(self):
+        ctx = build(GOOD_SIMPLE)
+        self.assertTrue(ctx.server_or_api_seam())
+        self.assertTrue(ctx.modular_frontend())
+        self.assertTrue(ctx.decoupled_storage())
+        self.assertTrue(ctx.no_god_file())
+        m = ctx.metrics()
+        self.assertEqual(m["app_js_ts_files"], 4)
+        self.assertEqual(m["frontend_js_ts_files"], 3)
 
 
 class Identification(unittest.TestCase):
@@ -209,7 +293,7 @@ class RealWorldVariants(unittest.TestCase):
 
     def test_dom_building_is_rendering(self):
         ctx = build({"pub/index.html": "function addMsg(r,c){ const d=document.createElement('div'); }"})
-        self.assertTrue(ctx.first(r"messages\.map|MessageItem|createElement\(|innerHTML\s*=|appendChild\("))
+        self.assertTrue(ctx.renders_messages())
 
     def test_plain_form_submit_is_a_composer(self):
         ctx = build({"pub/index.html": "document.getElementById('form').addEventListener('submit', fn)"})
@@ -227,7 +311,7 @@ class RealWorldVariants(unittest.TestCase):
 
     def test_msg_thinking_property_is_reasoning_support(self):
         ctx = build({"pub/app.js": "if (msg.thinking) { el.textContent = msg.thinking; }"})
-        self.assertTrue(ctx.first(r"think>|message\.thinking|msg\.thinking|\.thinking\b"))
+        self.assertTrue(ctx.reasoning_blocks())
 
     def test_writing_error_into_dom_surfaces_it(self):
         ctx = build({"pub/index.html": "status.textContent = 'Error: ' + e.message;"})
@@ -249,8 +333,7 @@ class RealWorldVariants(unittest.TestCase):
 
 
 class JudgeIdentification(unittest.TestCase):
-    """Picking the wrong judge is a silent category error, so the markers must be
-    of the prompt text, not of whatever the implementation happens to mention."""
+    """Picking the wrong judge is a silent category error."""
 
     def _ident(self, readme: str):
         root = Path(tempfile.mkdtemp()) / "r"
@@ -259,7 +342,6 @@ class JudgeIdentification(unittest.TestCase):
         return identify_run(Ctx(root))
 
     def test_one_incidental_hit_does_not_pick_complex(self):
-        """A simple run that happens to say 'roadmap' is still a simple run."""
         ident = self._ident("## Ollama chat\nRuns in the browser. Future roadmap: maybe forks.")
         self.assertNotEqual(ident["bench"], "complex")
 
@@ -273,7 +355,27 @@ class JudgeIdentification(unittest.TestCase):
 
 
 class NoFalsePositives(unittest.TestCase):
-    """Each of these was a real near-miss during development."""
+    """Each of these was a real bug caught against the actual benchmark runs."""
+
+    def test_unused_abort_controller_cannot_stop_stream(self):
+        """Regression: beam instantiated AbortController with zero .abort() calls."""
+        ctx = build({"public/index.html": "abortCtrl = new AbortController(); fetch('/api/chat', { signal: abortCtrl.signal });"})
+        self.assertEqual(ctx.abort_stream(), "")
+
+    def test_css_thinking_class_is_not_reasoning_support(self):
+        """Regression: beam's `.thinking { opacity: .6 }` matched reasoning blocks."""
+        ctx = build({"public/index.html": "<style>.thinking { opacity: .6; }</style><script>el.classList.add('thinking');</script>"})
+        self.assertEqual(ctx.reasoning_blocks(), "")
+
+    def test_dom_node_is_connected_is_not_ollama_connection_state(self):
+        """Regression: `if (!node.isConnected) return;` matched Ollama connection state."""
+        ctx = build({"public/app.js": "function removeToast(node) { if (!node.isConnected) return; node.remove(); }"})
+        self.assertEqual(ctx.connection_state(), "")
+
+    def test_html_meta_interface_prose_is_not_typescript(self):
+        """Regression: `<meta content='A local chat interface for Ollama'>` matched `interface \\w+`."""
+        ctx = build({"public/index.html": '<meta name="description" content="A local chat interface for your Ollama models." />'})
+        self.assertEqual(ctx.typed_or_validated(), "")
 
     def test_css_filter_is_not_a_search_box(self):
         ctx = build({"src/App.tsx": "messages.filter(m => m.id !== id);"})
@@ -308,6 +410,38 @@ class NoFalsePositives(unittest.TestCase):
         ctx = build({"dist/bundle.js": "parentId: x; onFork(); CanvasPanel; mcp"})
         self.assertEqual(ctx.fork_schema(), "")
         self.assertEqual(ctx.mcp_client(), "")
+
+
+class SmokeGateAndLeaderboard(unittest.TestCase):
+    def test_failed_runtime_gate_caps_score(self):
+        ctx = build(FULL_SIMPLE)
+        report = evaluate(ctx.root, smoke={"boot_ok": True, "chat_ok": False, "console_errors": []})
+        self.assertIn("gate_failed", report)
+        self.assertEqual(report["score"], RUNTIME_GATE_CAP)
+        self.assertGreater(report["raw_score"], 90.0)
+
+    def test_passing_runtime_gate_preserves_score(self):
+        ctx = build(FULL_SIMPLE)
+        report = evaluate(ctx.root, smoke={
+            "boot_ok": True, "models_ok": True, "chat_ok": True,
+            "reload_ok": True, "offline_ok": True, "console_errors": [],
+            "tests_ran": True, "tests_passed": True,
+        })
+        self.assertNotIn("gate_failed", report)
+        self.assertEqual(report["score"], 100.0)
+
+    def test_leaderboard_separates_quality_and_efficiency(self):
+        r1 = evaluate(build(FULL_SIMPLE).root)
+        r2 = evaluate(build(BARE).root)
+        eff = {
+            "app-a": {"entrant": "model-a", "total_tokens": 500_000, "cache_hit_pct": 90.0,
+                      "wall_time": "5m", "human_nudges": 0},
+        }
+        md = render_leaderboard([("app-b", r2), ("app-a", r1)], eff)
+        self.assertIn("Quality (100-point rubric)", md)
+        self.assertIn("Efficiency & Autonomy", md)
+        self.assertIn("500,000", md)
+        self.assertLess(md.index("`app-a`"), md.index("`app-b`"))
 
 
 class VerifiedButNotShipped(unittest.TestCase):

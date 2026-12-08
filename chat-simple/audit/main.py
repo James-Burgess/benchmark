@@ -268,7 +268,7 @@ def render_comment(report: dict) -> str:
         lost = [c for c in sc["categories"] if c["points"] < c["weight"]]
         if lost:
             lines += ["", "Not credited: " + ", ".join(f"**{c['name']}**" for c in lost)]
-    lines += ["", "Criteria: `CRITERIA.md`; scoring: `SCORING.md`."]
+    lines += ["", "Criteria: `CRITERIA.md`; scoring: `RUBRIC.md`."]
     return "\n".join(lines)
 
 
