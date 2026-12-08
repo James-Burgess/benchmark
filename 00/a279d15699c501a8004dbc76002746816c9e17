@@ -1,0 +1,18 @@
+chat-simple/audit/main.py
+  h_db679823ff3b08 21-22,177,180,300-302
+chat-simple/audit/tag_audit.py
+  h_db679823ff3b08 1-231
+chat-simple/audit/test_tag_audit.py
+  h_db679823ff3b08 1-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "00a279d15699c501a8004dbc76002746816c9e17",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
