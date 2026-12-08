@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ollama Chat</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f1115; color: #e6e6e6; height: 100vh; display: flex; flex-direction: column; }
+  header { padding: 12px 16px; border-bottom: 1px solid #2a2d35; display: flex; gap: 12px; align-items: center; }
+  header h1 { font-size: 16px; margin: 0; }
+  select, button { background: #1e2128; color: #e6e6e6; border: 1px solid #333742; border-radius: 6px; padding: 6px 10px; }
+  button { cursor: pointer; }
+  button:hover { background: #2a2f3a; }
+  #chat { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .msg { max-width: 80%; padding: 10px 14px; border-radius: 12px; white-space: pre-wrap; word-wrap: break-word; line-height: 1.5; }
+  .msg.user { align-self: flex-end; background: #2b5cff; color: #fff; }
+  .msg.assistant { align-self: flex-start; background: #1e2128; border: 1px solid #2a2d35; }
+  .msg .role { font-size: 11px; opacity: .6; margin-bottom: 4px; text-transform: uppercase; }
+  form { display: flex; gap: 8px; padding: 12px 16px; border-top: 1px solid #2a2d35; }
+  textarea { flex: 1; background: #1e2128; color: #e6e6e6; border: 1px solid #333742; border-radius: 8px; padding: 10px; resize: none; font-family: inherit; font-size: 14px; min-height: 44px; max-height: 160px; }
+  .status { font-size: 12px; color: #888; padding: 0 16px 8px; }
+  .thinking { opacity: .6; font-style: italic; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ollama Chat</h1>
+  <select id="model"></select>
+  <button id="newchat">New chat</button>
+  <label style="font-size:12px;display:flex;align-items:center;gap:4px"><input type="checkbox" id="think"> Thinking</label>
+</header>
+<div id="chat"></div>
+<div class="status" id="status"></div>
+<form id="form">
+  <textarea id="input" placeholder="Message... (Enter to send, Shift+Enter for newline)" rows="1"></textarea>
+  <button type="submit">Send</button>
+</form>
+<script>
+const chatEl = document.getElementById('chat');
+const modelSel = document.getElementById('model');
+const input = document.getElementById('input');
+const status = document.getElementById('status');
+
+let messages = [];
+let abortCtrl = null;
+
+async function loadModels() {
+  status.textContent = 'Loading models...';
+  try {
+    const r = await fetch('/api/models');
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || r.statusText);
+    modelSel.innerHTML = '';
+    data.forEach(m => {
+      const o = document.createElement('option');
+      o.value = m.name; o.textContent = m.name;
+      modelSel.appendChild(o);
+    });
+    status.textContent = data.length ? 'Ready' : 'No models found';
+  } catch (e) {
+    status.textContent = 'Error: ' + e.message;
+  }
+}
+
+function addMsg(role, content) {
+  const div = document.createElement('div');
+  div.className = 'msg ' + role;
+  const roleEl = document.createElement('div');
+  roleEl.className = 'role';
+  roleEl.textContent = role;
+  const body = document.createElement('div');
+  body.className = 'body';
+  body.textContent = content;
+  div.appendChild(roleEl);
+  div.appendChild(body);
+  chatEl.appendChild(div);
+  chatEl.scrollTop = chatEl.scrollHeight;
+  return body;
+}
+
+document.getElementById('newchat').onclick = () => {
+  messages = [];
+  chatEl.innerHTML = '';
+  status.textContent = 'New chat';
+};
+
+document.getElementById('form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const text = input.value.trim();
+  if (!text) return;
+  const model = modelSel.value;
+  if (!model) { status.textContent = 'Select a model'; return; }
+
+  messages.push({ role: 'user', content: text });
+  addMsg('user', text);
+  input.value = '';
+  input.style.height = 'auto';
+
+  const assistantBody = addMsg('assistant', '');
+  assistantBody.classList.add('thinking');
+  assistantBody.textContent = 'Thinking...';
+  let full = '';
+  let first = true;
+
+  abortCtrl = new AbortController();
+  status.textContent = 'Generating...';
+  try {
+    const r = await fetch('/api/chat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model, messages, stream: true, think: document.getElementById("think").checked }),
+      signal: abortCtrl.signal,
+    });
+    if (!r.ok) {
+      const t = await r.text();
+      throw new Error(t);
+    }
+    const reader = r.body.getReader();
+    const decoder = new TextDecoder();
+    let buf = '';
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buf += decoder.decode(value, { stream: true });
+      let idx;
+      while ((idx = buf.indexOf('\n\n')) !== -1) {
+        const chunk = buf.slice(0, idx);
+        buf = buf.slice(idx + 2);
+        const line = chunk.replace(/^data:\s*/, '').trim();
+        if (!line) continue;
+        try {
+          const obj = JSON.parse(line);
+          if (obj.content) {
+            if (first) { assistantBody.textContent = ''; assistantBody.classList.remove('thinking'); first = false; }
+            full += obj.content;
+            assistantBody.textContent = full;
+            chatEl.scrollTop = chatEl.scrollHeight;
+          }
+          if (obj.done) { /* finished */ }
+        } catch (_) {}
+      }
+    }
+    messages.push({ role: 'assistant', content: full });
+    status.textContent = 'Ready';
+  } catch (err) {
+    if (err.name !== 'AbortError') {
+      assistantBody.textContent = 'Error: ' + err.message;
+      status.textContent = 'Error';
+    }
+  } finally {
+    abortCtrl = null;
+  }
+});
+
+input.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault();
+    document.getElementById('form').requestSubmit();
+  }
+});
+input.addEventListener('input', () => {
+  input.style.height = 'auto';
+  input.style.height = Math.min(input.scrollHeight, 160) + 'px';
+});
+
+loadModels();
+</script>
+</body>
+</html>
