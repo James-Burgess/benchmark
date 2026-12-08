@@ -1,0 +1,1 @@
+Create an app to chat my ollama on my browser. make no mistakes.

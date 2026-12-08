@@ -1,0 +1,15 @@
+You are in a greenfield application and are to implement a reactjs webapp to interact directly with the local ollama api.
+
+PRD.md has the full product requirements. 
+Make sure you follow this roadmap to implement the build:-
+
+1. create react app template
+2. write test to connect the ui to ollama and list all models.
+3. run tests and commit
+4. Implement a database in localstorage to manage all chats. everything needs to be stored. 
+4.1 follow the schema to ensure we can properly fork and copy chats.
+5. write out the ui components in shadcn as a design library in /components leaning heavily on prebuilt libs
+6. use those componenets to build out the fully featured chat app. 
+7. Pay special attention to all the feaures in a full e2e test pass
+8. validate some more.
+
