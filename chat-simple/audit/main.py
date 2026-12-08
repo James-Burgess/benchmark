@@ -18,6 +18,8 @@ import urllib.request
 from audit_rules import PullRequest, audit
 from scorecard import evaluate
 
+import tag_audit
+
 GITHUB_API = "https://api.github.com"
 MAX_TEXT_FILE_BYTES = 200_000
 TEXT_SUFFIXES = (".md", ".txt", ".json", ".js", ".mjs", ".cjs", ".ts", ".tsx", ".jsx",
@@ -172,10 +174,10 @@ class GitHub:
             return set()
         return {t["path"] for t in tree.get("tree", []) if t.get("type") == "blob"}
 
-    def upsert_comment(self, number: int, body: str) -> str:
+    def upsert_comment(self, number: int, body: str, marker: str = COMMENT_MARKER) -> str:
         """Create or refresh this automation's single comment on the PR."""
         comments = self.pages(f"/repos/{self.repo}/issues/{number}/comments")
-        existing = next((c for c in comments if COMMENT_MARKER in (c.get("body") or "")), None)
+        existing = next((c for c in comments if marker in (c.get("body") or "")), None)
         if existing:
             self._request(f"{GITHUB_API}/repos/{self.repo}/issues/comments/{existing['id']}",
                           method="PATCH", payload={"body": body})
@@ -294,6 +296,9 @@ def run() -> int:
 
     token = get_secret(config.get("github_token_secret", "GITHUB_PERSONAL_ACCESS_TOKEN"))
     gh = GitHub(token, repo)
+
+    if config.get("mode") == "tags":
+        return tag_audit.run(config, gh, kv_get, kv_set)
 
     numbers = gh.open_prs()
     if not numbers:
