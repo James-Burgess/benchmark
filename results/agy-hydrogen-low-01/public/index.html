@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ollama Chat</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <button class="btn btn-primary new-chat-btn" id="newChatBtn" type="button">
+          <span aria-hidden="true">+</span> New Chat
+        </button>
+      </div>
+
+      <div class="chat-list" id="chatList" aria-label="Conversation history"></div>
+
+      <div class="sidebar-footer">
+        <div class="status-row" id="statusRow">
+          <span class="status-dot" id="statusDot"></span>
+          <span class="status-text" id="statusText">Checking Ollama...</span>
+          <button class="btn-icon" id="retryConnBtn" type="button" title="Retry connection" aria-label="Retry connection">↻</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="btn-icon mobile-menu-btn" id="menuToggleBtn" type="button" aria-label="Toggle sidebar">☰</button>
+          <div class="model-picker">
+            <label for="modelSelect" class="sr-only">Model</label>
+            <select id="modelSelect" class="model-select">
+              <option value="">Loading models...</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button class="btn-icon" id="themeToggleBtn" type="button" title="Toggle theme" aria-label="Toggle theme">◐</button>
+          <button class="btn btn-ghost" id="settingsBtn" type="button">Settings</button>
+        </div>
+      </header>
+
+      <main class="chat-container" id="chatContainer">
+        <div class="empty-state" id="emptyState">
+          <div class="empty-icon">🦙</div>
+          <h1>Chat with Ollama</h1>
+          <p>Select a local model above and start a conversation. Everything runs locally.</p>
+          <div class="suggestions">
+            <button class="suggestion-chip" type="button" data-prompt="Explain how async/await works in JavaScript with a short example.">Explain async/await in JS</button>
+            <button class="suggestion-chip" type="button" data-prompt="Write a Python function to merge two sorted lists in O(n) time.">Merge sorted lists in Python</button>
+            <button class="suggestion-chip" type="button" data-prompt="Give me 5 concise tips for writing cleaner SQL queries.">5 tips for cleaner SQL</button>
+          </div>
+        </div>
+
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </main>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea
+            id="promptInput"
+            class="prompt-input"
+            rows="1"
+            placeholder="Message Ollama... (Enter to send, Shift+Enter for newline)"
+            aria-label="Message input"
+          ></textarea>
+          <button class="btn btn-primary send-btn" id="sendBtn" type="submit">Send</button>
+          <button class="btn btn-danger stop-btn hidden" id="stopBtn" type="button">Stop</button>
+        </form>
+      </footer>
+    </div>
+  </div>
+
+  <dialog class="settings-dialog" id="settingsDialog">
+    <form method="dialog" class="settings-form" id="settingsForm">
+      <div class="dialog-header">
+        <h2>Settings</h2>
+        <button class="btn-icon" id="closeSettingsBtn" type="button" aria-label="Close settings">✕</button>
+      </div>
+
+      <div class="field">
+        <label for="ollamaUrlInput">Ollama URL</label>
+        <input id="ollamaUrlInput" type="url" placeholder="http://127.0.0.1:11434" />
+        <small>Proxied through the local server to avoid CORS issues.</small>
+      </div>
+
+      <div class="field">
+        <label for="systemPromptInput">System Prompt</label>
+        <textarea id="systemPromptInput" rows="3" placeholder="You are a helpful assistant."></textarea>
+      </div>
+
+      <div class="field">
+        <label for="temperatureInput">Temperature: <span id="temperatureValue">0.7</span></label>
+        <input id="temperatureInput" type="range" min="0" max="2" step="0.1" value="0.7" />
+      </div>
+
+      <div class="dialog-actions">
+        <button class="btn btn-ghost" id="resetSettingsBtn" type="button">Reset Defaults</button>
+        <button class="btn btn-primary" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="/app.js"></script>
+</body>
+</html>
