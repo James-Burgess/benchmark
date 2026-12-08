@@ -1,0 +1,44 @@
+README.md
+  h_db679823ff3b08 11-26
+chat-simple/audit/.gitignore
+  h_db679823ff3b08 1-2
+chat-simple/audit/CRITERIA.md
+  h_db679823ff3b08 1-56
+chat-simple/audit/FINDINGS.md
+  h_db679823ff3b08 1-118
+chat-simple/audit/README.md
+  h_db679823ff3b08 1-89
+chat-simple/audit/RUBRIC.md
+  h_db679823ff3b08 1-166
+chat-simple/audit/audit_rules.py
+  h_db679823ff3b08 1-368
+chat-simple/audit/main.py
+  h_db679823ff3b08 1-339
+chat-simple/audit/results/agy-neon-high.json
+  h_db679823ff3b08 1-273
+chat-simple/audit/results/yaah-beam-free-01.json
+  h_db679823ff3b08 1-273
+chat-simple/audit/results/yaah-dsf-02.json
+  h_db679823ff3b08 1-273
+chat-simple/audit/results/yaas-0001.json
+  h_db679823ff3b08 1-274
+chat-simple/audit/scorecard.py
+  h_db679823ff3b08 1-625
+chat-simple/audit/test_audit_rules.py
+  h_db679823ff3b08 1-185
+chat-simple/audit/test_main.py
+  h_db679823ff3b08 1-132
+chat-simple/audit/test_scorecard.py
+  h_db679823ff3b08 1-360
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b722b74aa68a68f53670bdf799f209ce0f3a04cd",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
