@@ -1,0 +1,159 @@
+{ printf '\033]7420;%s;%s\007\n' 'S' 'c92260e8dd3e521a4c2dcfc14f9f22e2'; {
+setopt INTERACTIVE_COMMENTS NO_NOMATCH NO_HIST_EXPAND 2>/dev/null || true
+}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'c92260e8dd3e521a4c2dcfc14f9f22e2' "$__yaah_ec"; }
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-dsf-02/results/yaah-dsf-02]1;..s/yaah-dsf-02[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-dsf-02/results/yaah-dsf-02 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-dsf-02 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'c92260e8dd3e521a4c2dcfc14f9f22e2'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssetopt INTERACTIVE_COMMENTS NO_NOMATCH NO_HIST_EXPAND 2>/dev/null || true[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'c92260e8dd3e521a4c2dcfc14f9f22e2' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'c92260e8dd3e521a4c2dcfc14f9f22e2'; {   }]1;{]7420;S;c92260e8dd3e521a4c2dcfc14f9f22e2
+
+]7420;E;c92260e8dd3e521a4c2dcfc14f9f22e2;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-dsf-02/results/yaah-dsf-02]1;..s/yaah-dsf-02[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-dsf-02/results/yaah-dsf-02 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-dsf-02 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-dsf-02/results/yaah-dsf-02 && node serv [K[Keer.js[?1l>[?2004l
+]2;cd  && node server.js]1;cd[2026-12-08T18:38:50.240Z] ollama-web-chat listening on http://127.0.0.1:8080
+[2026-12-08T18:38:50.244Z] proxying Ollama at http://127.0.0.1:11434
+[2026-12-08T18:39:01.491Z] GET /api/health 200 96ms
+[2026-12-08T18:39:01.502Z] GET /api/models 200 4ms
+[2026-12-08T18:39:12.491Z] POST /api/chat 400 3ms
+[2026-12-08T18:39:12.501Z] POST /api/chat 400 1ms
+[2026-12-08T18:39:12.524Z] POST /api/chat 502 14ms
+[2026-12-08T18:39:16.777Z] POST /api/chat 200 4243ms
+[2026-12-08T18:39:58.002Z] GET /api/health 200 14ms
+[2026-12-08T18:39:58.036Z] GET /api/models 200 8ms
+^C[2026-12-08T18:41:14.162Z] SIGINT received, shutting down
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-dsf-02/results/yaah-dsf-02]1;..s/yaah-dsf-02[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-dsf-02/results/yaah-dsf-02 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-dsf-02 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1   v3.14.4 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:41 [0m[38;2;180;190;254m [0m in 2m24s119ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-dsf-02/results/yaah-dsf-02 && node serv [K[Keer.js[?1l>[?2004l
+]2;cd  && node server.js]1;cd[2026-12-08T18:41:16.001Z] ollama-web-chat listening on http://127.0.0.1:8080
+[2026-12-08T18:41:16.006Z] proxying Ollama at http://127.0.0.1:11434
+[2026-12-08T18:41:21.726Z] GET /api/health 200 120ms
+[2026-12-08T18:41:21.738Z] GET /api/models 200 7ms
+[2026-12-08T18:42:02.662Z] POST /api/chat 200 40249ms
+[2026-12-08T18:46:14.590Z] POST /api/chat 200 59145ms
+[2026-12-08T18:48:15.317Z] GET /api/health 200 7ms
+[2026-12-08T18:48:15.343Z] GET /api/models 200 9ms
+[2026-12-08T18:48:45.386Z] GET /api/health 200 25ms
+[2026-12-08T18:48:51.935Z] GET /api/health 200 5ms
+[2026-12-08T18:48:51.942Z] GET /api/models 200 2ms
+[2026-12-08T18:49:23.413Z] POST /api/chat 200 30110ms
+[2026-12-08T18:49:54.418Z] POST /api/chat 200 30562ms
+[2026-12-08T18:50:21.952Z] GET /api/health 200 2ms
+[2026-12-08T18:50:51.953Z] GET /api/health 200 3ms
+[2026-12-08T18:51:21.952Z] GET /api/health 200 2ms
+[2026-12-08T18:51:51.952Z] GET /api/health 200 2ms
+[2026-12-08T18:52:21.952Z] GET /api/health 200 2ms
+[2026-12-08T18:53:08.129Z] GET /api/health 200 8ms
+[2026-12-08T18:53:08.148Z] GET /api/models 200 5ms
+[2026-12-08T18:53:37.182Z] POST /api/chat 200 27670ms
+[2026-12-08T18:54:14.644Z] POST /api/chat 200 37031ms
+[2026-12-08T18:54:42.980Z] POST /api/chat 200 28020ms
+[2026-12-08T18:54:44.449Z] GET /api/health 200 2ms
+[2026-12-08T18:54:44.456Z] GET /api/models 200 2ms
+[2026-12-08T18:55:14.464Z] GET /api/health 200 2ms
+[2026-12-08T18:55:57.778Z] GET /api/health 200 3ms
+[2026-12-08T18:55:57.792Z] GET /api/models 200 2ms
+[2026-12-08T18:56:01.009Z] POST /api/chat 200 1853ms
+[2026-12-08T18:56:02.877Z] POST /api/chat 200 1504ms
+[2026-12-08T18:56:12.084Z] POST /api/chat 200 8795ms
+[2026-12-08T18:56:50.951Z] POST /api/chat 200 38545ms
+[2026-12-08T18:56:52.402Z] GET /api/health 200 2ms
+[2026-12-08T18:56:52.408Z] GET /api/models 200 2ms
+[2026-12-08T18:57:01.273Z] POST /api/chat 400 1ms
+[2026-12-08T18:57:01.282Z] POST /api/chat 400 0ms
+[2026-12-08T18:57:01.287Z] GET /api/nope 404 0ms
+[2026-12-08T18:59:08.025Z] GET /api/health 200 3ms
+[2026-12-08T18:59:08.041Z] GET /api/models 200 3ms
+[2026-12-08T18:59:25.710Z] POST /api/chat 200 13263ms
+[2026-12-08T18:59:25.960Z] GET /api/health 200 2ms
+[2026-12-08T18:59:25.971Z] GET /api/models 200 4ms
+[2026-12-08T18:59:41.060Z] GET /api/health 200 3ms
+[2026-12-08T18:59:41.081Z] GET /api/models 200 3ms
+[2026-12-08T18:59:47.260Z] POST /api/chat 200 1821ms
+[2026-12-08T18:59:47.508Z] GET /api/health 200 3ms
+[2026-12-08T18:59:47.516Z] GET /api/models 200 2ms
+[2026-12-08T18:59:49.631Z] GET /api/health 200 2ms
+[2026-12-08T18:59:49.637Z] GET /api/models 200 2ms
+[2026-12-08T18:59:51.289Z] GET /api/health 200 2ms
+[2026-12-08T18:59:51.294Z] GET /api/models 200 2ms
+[2026-12-08T19:00:55.442Z] POST /api/chat 200 62311ms
+[2026-12-08T19:01:03.273Z] POST /api/chat 200 6760ms
+[2026-12-08T19:01:14.313Z] GET /api/health 200 4ms
+[2026-12-08T19:01:14.327Z] GET /api/models 200 3ms
+[2026-12-08T19:01:22.245Z] POST /api/chat 200 3552ms
+[2026-12-08T19:01:22.483Z] GET /api/health 200 2ms
+[2026-12-08T19:01:22.491Z] GET /api/models 200 2ms
+[2026-12-08T19:01:24.603Z] GET /api/health 200 2ms
+[2026-12-08T19:01:24.609Z] GET /api/models 200 2ms
+[2026-12-08T19:01:26.258Z] GET /api/health 200 2ms
+[2026-12-08T19:01:26.263Z] GET /api/models 200 2ms
+[2026-12-08T19:02:01.227Z] POST /api/chat 200 33133ms
+[2026-12-08T19:02:04.429Z] POST /api/chat 200 2136ms
+[2026-12-08T19:02:26.271Z] GET /api/health 200 2ms
+[2026-12-08T19:03:02.782Z] GET /api/health 200 3ms
+[2026-12-08T19:03:02.798Z] GET /api/models 200 2ms
+[2026-12-08T19:03:06.875Z] POST /api/chat 200 1586ms
+[2026-12-08T19:03:07.109Z] GET /api/health 200 2ms
+[2026-12-08T19:03:07.118Z] GET /api/models 200 2ms
+[2026-12-08T19:03:09.247Z] GET /api/health 200 2ms
+[2026-12-08T19:03:09.253Z] GET /api/models 200 2ms
+[2026-12-08T19:03:10.910Z] GET /api/health 200 2ms
+[2026-12-08T19:03:10.914Z] GET /api/models 200 2ms
+[2026-12-08T19:03:50.688Z] POST /api/chat 200 37928ms
+[2026-12-08T19:03:54.752Z] POST /api/chat 200 2996ms
+[2026-12-08T19:04:05.072Z] POST /api/chat 200 5496ms
+[2026-12-08T19:04:06.844Z] POST /api/chat 200 1375ms
+[2026-12-08T19:04:11.847Z] POST /api/chat 200 4494ms
+[2026-12-08T19:04:18.881Z] POST /api/chat 200 5894ms
+[2026-12-08T19:04:19.645Z] GET /api/health 200 2ms
+[2026-12-08T19:04:19.650Z] GET /api/models 200 2ms
+[2026-12-08T19:04:24.979Z] POST /api/chat 400 0ms
+[2026-12-08T19:04:24.987Z] POST /api/chat 400 1ms
+[2026-12-08T19:04:24.991Z] POST /api/chat 400 0ms
+[2026-12-08T19:04:24.995Z] POST /api/chat 400 0ms
+[2026-12-08T19:04:25.001Z] POST /api/chat 502 3ms
+[2026-12-08T19:04:25.006Z] GET /api/nope 404 0ms
+[2026-12-08T19:04:25.040Z] GET /api/models 200 2ms
+[2026-12-08T19:04:25.046Z] GET /api/models 200 2ms
+[2026-12-08T19:07:15.496Z] GET /api/health 200 3ms
+[2026-12-08T19:07:15.518Z] GET /api/models 200 3ms
+[2026-12-08T19:07:19.621Z] POST /api/chat 200 1675ms
+[2026-12-08T19:07:19.870Z] GET /api/health 200 2ms
+[2026-12-08T19:07:19.880Z] GET /api/models 200 3ms
+[2026-12-08T19:07:21.990Z] GET /api/health 200 1ms
+[2026-12-08T19:07:21.995Z] GET /api/models 200 2ms
+[2026-12-08T19:07:23.652Z] GET /api/health 200 2ms
+[2026-12-08T19:07:23.660Z] GET /api/models 200 2ms
+[2026-12-08T19:08:06.679Z] POST /api/chat 200 41182ms
+[2026-12-08T19:08:11.054Z] POST /api/chat 200 3309ms
+[2026-12-08T19:08:18.977Z] POST /api/chat 200 3166ms
+[2026-12-08T19:08:20.656Z] POST /api/chat 200 1278ms
+[2026-12-08T19:08:24.747Z] POST /api/chat 200 3587ms
+[2026-12-08T19:08:29.984Z] POST /api/chat 200 3659ms
+[2026-12-08T19:08:30.716Z] GET /api/health 200 2ms
+[2026-12-08T19:08:30.720Z] GET /api/models 200 2ms
+[2026-12-08T19:08:36.051Z] POST /api/chat 400 1ms
+[2026-12-08T19:08:36.058Z] POST /api/chat 400 0ms
+[2026-12-08T19:08:36.063Z] POST /api/chat 400 1ms
+[2026-12-08T19:08:36.067Z] POST /api/chat 400 1ms
+[2026-12-08T19:08:36.073Z] POST /api/chat 502 3ms
+[2026-12-08T19:08:36.077Z] GET /api/nope 404 0ms
+[2026-12-08T19:08:36.151Z] GET /api/models 200 2ms
+[2026-12-08T19:08:36.156Z] GET /api/models 200 2ms
+[2026-12-08T19:08:52.273Z] GET /api/health 200 2ms
+[2026-12-08T19:09:09.236Z] GET /api/health; 404 1ms
+[2026-12-08T19:09:31.254Z] POST /api/chat 200 21967ms
+[2026-12-08T19:09:40.122Z] GET /api/health 200 3ms
+[2026-12-08T19:09:40.148Z] GET /api/models 200 2ms
+^C[2026-12-08T19:09:50.507Z] SIGINT received, shutting down
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-dsf-02/results/yaah-dsf-02]1;..s/yaah-dsf-02[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-dsf-02/results/yaah-dsf-02 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-dsf-02 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1   v3.14.4 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  19:09 [0m[38;2;180;190;254m [0m in 28m34s685ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-dsf-02/results/yaah-dsf-02 && node serv [K[Keer.js[?1l>[?2004l
+]2;cd  && node server.js]1;cd[2026-12-08T19:09:52.884Z] ollama-web-chat listening on http://127.0.0.1:8080
+[2026-12-08T19:09:52.889Z] proxying Ollama at http://127.0.0.1:11434
+[2026-12-08T19:10:05.947Z] POST /api/chat cancelled after 6997ms
+^C[2026-12-08T19:11:14.234Z] SIGINT received, shutting down
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-dsf-02/results/yaah-dsf-02]1;..s/yaah-dsf-02[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-dsf-02/results/yaah-dsf-02 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-dsf-02 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1   v3.14.4 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  19:11 [0m[38;2;180;190;254m [0m in 1m21s573ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h
