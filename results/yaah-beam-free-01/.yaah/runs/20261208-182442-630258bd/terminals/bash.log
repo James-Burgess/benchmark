@@ -1,0 +1,1304 @@
+{ printf '\033]7420;%s;%s\007\n' 'S' '8871840de593c3810ed6f4f14c836e70'; {
+setopt INTERACTIVE_COMMENTS NO_NOMATCH NO_HIST_EXPAND 2>/dev/null || true
+}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '8871840de593c3810ed6f4f14c836e70' "$__yaah_ec"; }
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:24 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '8871840de593c3810ed6f4f14c836e70'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssetopt INTERACTIVE_COMMENTS NO_NOMATCH NO_HIST_EXPAND 2>/dev/null || true[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '8871840de593c3810ed6f4f14c836e70' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '8871840de593c3810ed6f4f14c836e70'; {   }]1;{]7420;S;8871840de593c3810ed6f4f14c836e70
+
+]7420;E;8871840de593c3810ed6f4f14c836e70;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:24 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:25 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'd6f6424eef7e1729a2cc12ffd9d042ce'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hlls -la && echo "---" && cat README* 2>/dev/null | head -50; echo "---node---"; node --version; python3 --version; olla [K[Kmma --version 2>/dev/null[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'd6f6424eef7e1729a2cc12ffd9d042ce' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'd6f6424eef7e1729a2cc12ffd9d042ce'; { ls}]1;{]7420;S;d6f6424eef7e1729a2cc12ffd9d042ce
+total 12
+drwxrwxrwx 3 jimmy jimmy 4096 Dec  8 18:24 .
+drwxrwxrwx 3 jimmy jimmy 4096 Dec  8 18:18 ..
+drwx------ 3 jimmy jimmy 4096 Dec  8 18:24 .yaah
+---
+---node---
+v22.22.1
+Python 3.14.4
+]11;?\[6nollama version is 0.30.10
+
+]7420;E;d6f6424eef7e1729a2cc12ffd9d042ce;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:25 [0m[38;2;180;190;254m [0m in 5s120ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:25 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '7cac6735bb693a46672a342638b6951f'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hoollama list 2>/dev/null; echo "---"; curl -s http://localhost:11434/api/tags 2>/dev/null | head -c 500; echo; echo "-- [K[K--env---"; env | grep -i ollama[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '7cac6735bb693a46672a342638b6951f' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '7cac6735bb693a46672a342638b6951f'; {   }]1;{]7420;S;7cac6735bb693a46672a342638b6951f
+]11;?\[6nNAME          ID              SIZE      MODIFIED          
+qwen3.5:4b    d8b0f5e9760c    3.3 GB    About an hour ago    
+---
+{"models":[{"name":"qwen3.5:4b","model":"qwen3.5:4b","modified_at":"2026-12-08T17:09:24.543610307Z","size":3324173934,"digest":"d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04","details":{"parent_model":"model.gguf","format":"gguf","family":"qwen35","families":["qwen35"],"parameter_size":"4.2B","quantization_level":"Q4_K_M","context_length":262144,"embedding_length":2560},"capabilities":["completion","tools","thinking","vision"]}]}
+---env---
+
+]7420;E;7cac6735bb693a46672a342638b6951f;1
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:25 [0m[38;2;180;190;254m [0m in 5s61ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:25 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '84849ac034de9aac0e8f273f2e1105a7'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hffind . -maxdepth 3 -type f 2>/dev/null | head -100; echo "---"; ls -la .yaah[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '84849ac034de9aac0e8f273f2e1105a7' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '84849ac034de9aac0e8f273f2e1105a7'; {  .}]1;{]7420;S;84849ac034de9aac0e8f273f2e1105a7
+---
+total 12
+drwx------ 3 jimmy jimmy 4096 Dec  8 18:24 .
+drwxrwxrwx 3 jimmy jimmy 4096 Dec  8 18:24 ..
+drwx------ 3 jimmy jimmy 4096 Dec  8 18:24 runs
+
+]7420;E;84849ac034de9aac0e8f273f2e1105a7;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:25 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:25 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'dbb7f9e5cf6ea9d56e9c43ebf4540755'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hmmkdir -p public[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'dbb7f9e5cf6ea9d56e9c43ebf4540755' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'dbb7f9e5cf6ea9d56e9c43ebf4540755'; {  -}]1;{]7420;S;dbb7f9e5cf6ea9d56e9c43ebf4540755
+
+]7420;E;dbb7f9e5cf6ea9d56e9c43ebf4540755;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'fd3acac1e5aaa8d866a4d3ca2a0d89bd'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /tmp/scratchpad 2>/dev/null || mkdir -p /tmp/scratchpad && cd /tmp/scratchpad; npm ls -g 2>/dev/null | head -40; ec [K[Khho "---"; which express 2>/dev/null; find / -name "express" -type d 2>/dev/null | head[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'fd3acac1e5aaa8d866a4d3ca2a0d89bd' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'fd3acac1e5aaa8d866a4d3ca2a0d89bd'; { cd}]1;{]7420;S;fd3acac1e5aaa8d866a4d3ca2a0d89bd
+/usr/local/lib
+├── @openhands/agent-canvas@
+├── bun@1.4.4
+├── firecrawl-cli@1.19.27
+├── nvm@0.0.4
+└── wrangler@4.105.0
+
+---
+express not found
+/home/jimmy/projects/Ingwe/ingwe-docs/docs/node_modules/express
+/home/jimmy/projects/Ingwe/ingwe-docs/docs/node_modules/@types/express
+/home/jimmy/projects/field-company/fieldlog-docs/node_modules/express
+/home/jimmy/projects/field-company/fieldlog-docs/node_modules/@types/express
+/home/jimmy/.openhands/agent-canvas/dev_conversations/npm-cache/_npx/e123f968897835b4/node_modules/express
+
+]7420;E;fd3acac1e5aaa8d866a4d3ca2a0d89bd;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/scratchpad]1;/tmp/scratchpad[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/scratchpad [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m in 5s968ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/scratchpad]1;/tmp/scratchpad[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/scratchpad [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/scratchpad]1;/tmp/scratchpad[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/scratchpad [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'a44bfaae4597bd479ff8f8f4b18981ac'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /tmp/scratchpad && mkdir -p test && cd test && npm init -y >/dev/null 2>&1 && npm install express cors 2>&1 | tail  [K[K--5; echo "---"; ls node_modules/.bin | grep -E 'express|nodemon'[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'a44bfaae4597bd479ff8f8f4b18981ac' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'a44bfaae4597bd479ff8f8f4b18981ac'; { cd}]1;{]7420;S;a44bfaae4597bd479ff8f8f4b18981ac
+
+32 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+---
+ls: cannot access 'node_modules/.bin': No such file or directory
+
+]7420;E;a44bfaae4597bd479ff8f8f4b18981ac;1
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/scratchpad/test]1;..ratchpad/test[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/scratchpad/test [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m in 5s892ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/scratchpad/test]1;..ratchpad/test[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/scratchpad/test [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/scratchpad/test]1;..ratchpad/test[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/scratchpad/test [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'c3b806bfb19647bc5d1e4273b3d4eb03'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hlls /tmp/scratchpad/test; echo "---"; find /tmp/scratchpad -name "express" -type d 2>/dev/null | head[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'c3b806bfb19647bc5d1e4273b3d4eb03' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'c3b806bfb19647bc5d1e4273b3d4eb03'; { ls}]1;{]7420;S;c3b806bfb19647bc5d1e4273b3d4eb03
+node_modules  package-lock.json	 package.json
+---
+/tmp/scratchpad/test/node_modules/express
+
+]7420;E;c3b806bfb19647bc5d1e4273b3d4eb03;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/scratchpad/test]1;..ratchpad/test[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/scratchpad/test [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/scratchpad/test]1;..ratchpad/test[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/scratchpad/test [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:26 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/scratchpad/test]1;..ratchpad/test[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/scratchpad/test [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'fb02026bf31f7a71d83d252df0a4343c'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& cp -r /tmp/scratchpad/test/node_modules . && ls node_modules | head && echo "---package.json---" && cat /tmp/scratchp [K[Kaad/test/package.json[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'fb02026bf31f7a71d83d252df0a4343c' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'fb02026bf31f7a71d83d252df0a4343c'; { cd}]1;{]7420;S;fb02026bf31f7a71d83d252df0a4343c
+accepts
+body-parser
+bytes
+call-bind-apply-helpers
+call-bound
+content-disposition
+content-type
+cookie
+cookie-signature
+cors
+---package.json---
+{
+  "name": "test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
+
+]7420;E;fb02026bf31f7a71d83d252df0a4343c;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'b236366f738f41d7ec423b27d0440de0'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& cat > package.json <<'EOF'[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h{[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   "name": "ollama-browser-chat",[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   "version": "1.0.0",[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   "description": "Chat with your local Ollama models in the browser",[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   "main": "server.js",[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   "scripts": {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     "start": "node server.js"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   },[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   "dependencies": {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     "cors": "^2.8.6",[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     "express": "^5.3.0"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hEEOF[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho ok[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'b236366f738f41d7ec423b27d0440de0' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'b236366f738f41d7ec423b27d0440de0'; { cd}]1;{]7420;S;b236366f738f41d7ec423b27d0440de0
+ok
+
+]7420;E;b236366f738f41d7ec423b27d0440de0;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '06abd2f5f1be209802e9bcb8fb1cf7db'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& cat > server.js <<'EOF'[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst express = require('express');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst cors = require('cors');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst path = require('path');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst OLLAMA = process.env.OLLAMA_HOST || 'http://localhost:11434'\;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst PORT = process.env.PORT || 3000;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst app = express();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004haapp.use(cors());[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004haapp.use(express.json({ limit: '50mb' }));[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004haapp.use(express.static(path.join(__dirname, 'public')));[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h/// List models[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004haapp.get('/api/models', async (req, res) => {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   try {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     const r = await fetch(`${OLLAMA}/api/tags`);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     if (!r.ok) throw new Error(`Ollama ${r.status}`);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     const data = await r.json();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     res.json(data.models || []);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   } catch (e) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     res.status(502).json({ error: e.message });[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}});[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h/// Chat (non-streaming + streaming via ?stream=1)[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004haapp.post('/api/chat', async (req, res) => {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   const { model, messages, stream } = req.body || {};[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   if (!model || !Array.isArray(messages)) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     return res.status(400).json({ error: 'model and messages required' });[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   try {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     const r = await fetch(`${OLLAMA}/api/chat`, {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       method: 'POST',[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       headers: { 'Content-Type': 'application/json' },[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       body: JSON.stringify({ model, messages, stream: !!stream }),[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     });[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     if (!r.ok) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       const txt = await r.text();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       return res.status(r.status).send(txt);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     if (stream) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       res.setHeader('Content-Type', 'text/event-stream');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       res.setHeader('Cache-Control', 'no-cache');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       res.setHeader('Connection', 'keep-alive');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       const reader = r.body.getReader();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       const decoder = new TextDecoder();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       let buf = '';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       while (true) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         const { done, value } = await reader.read();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         if (done) break;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         buf += decoder.decode(value, { stream: true });[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         // Ollama streams newline-delimited JSON objects[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         let idx;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         while ((idx = buf.indexOf('\n')) !== -1) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h           const line = buf.slice(0, idx).trim();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h           buf = buf.slice(idx + 1);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h           if (!line) continue;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h           try {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h             const obj = JSON.parse(line);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h             if (obj.message && obj.message.content) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h               res.write(`data: ${JSON.stringify({ content: obj.message.content })}\n\n`);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h             }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h             if (obj.done) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h               res.write(`data: ${JSON.stringify({ done: true })}\n\n`);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h             }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h           } catch (_) { /* partial */ }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       res.end();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     } else {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       const data = await r.json();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       res.json(data);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   } catch (e) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     res.status(502).json({ error: e.message });[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}});[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h/// Generate embeddings-ish not needed. Pull model proxy optional.[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004haapp.listen(PORT, () => {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   console.log(`Ollama chat running at http://localhost:${PORT}`);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   console.log(`Ollama backend: ${OLLAMA}`);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}});[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hEEOF[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho ok[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '06abd2f5f1be209802e9bcb8fb1cf7db' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '06abd2f5f1be209802e9bcb8fb1cf7db'; { cd}]1;{]7420;S;06abd2f5f1be209802e9bcb8fb1cf7db
+ok
+
+]7420;E;06abd2f5f1be209802e9bcb8fb1cf7db;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'eee372178d0290ef2ed508a78dd2c8a4'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& cat > public/index.html <<'EOF'[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<!DOCTYPE html>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<html lang="en">[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<head>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<meta charset="UTF-8" />[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<meta name="viewport" content="width=device-width, initial-scale=1.0" />[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<title>Ollama Chat</title>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<style>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   :root { color-scheme: dark; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   * { box-sizing: border-box; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f1115; color: #e6e6e6; height: 10 [K[K00vh; display: flex; flex-direction: column; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   header { padding: 12px 16px; border-bottom: 1px solid #2a2d35; display: flex; gap: 12px; align-items: center; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   header h1 { font-size: 16px; margin: 0; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   select, button { background: #1e2128; color: #e6e6e6; border: 1px solid #333742; border-radius: 6px; padding: 6px 10 [K[Kppx; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   button { cursor: pointer; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   button:hover { background: #2a2f3a; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   #chat { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 12px; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   .msg { max-width: 80%; padding: 10px 14px; border-radius: 12px; white-space: pre-wrap; word-wrap: break-word; line-h [K[Keeight: 1.5; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   .msg.user { align-self: flex-end; background: #2b5cff; color: #fff; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   .msg.assistant { align-self: flex-start; background: #1e2128; border: 1px solid #2a2d35; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   .msg .role { font-size: 11px; opacity: .6; margin-bottom: 4px; text-transform: uppercase; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   form { display: flex; gap: 8px; padding: 12px 16px; border-top: 1px solid #2a2d35; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   textarea { flex: 1; background: #1e2128; color: #e6e6e6; border: 1px solid #333742; border-radius: 8px; padding: 10p [K[Kxx; resize: none; font-family: inherit; font-size: 14px; min-height: 44px; max-height: 160px; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   .status { font-size: 12px; color: #888; padding: 0 16px 8px; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   .thinking { opacity: .6; font-style: italic; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<</style>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<</head>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<body>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<header>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   <h1>Ollama Chat</h1>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   <select id="model"></select>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   <button id="newchat">New chat</button>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<</header>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<div id="chat"></div>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<div class="status" id="status"></div>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<form id="form">[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   <textarea id="input" placeholder="Message... (Enter to send, Shift+Enter for newline)" rows="1"></textarea>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   <button type="submit">Send</button>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<</form>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<<script>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst chatEl = document.getElementById('chat');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst modelSel = document.getElementById('model');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst input = document.getElementById('input');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst status = document.getElementById('status');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hllet messages = [];[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hllet abortCtrl = null;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004haasync function loadModels() {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   status.textContent = 'Loading models...';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   try {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     const r = await fetch('/api/models');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     const data = await r.json();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     if (!r.ok) throw new Error(data.error || r.statusText);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     modelSel.innerHTML = '';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     data.forEach(m => {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       const o = document.createElement('option');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       o.value = m.name; o.textContent = m.name;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       modelSel.appendChild(o);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     });[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     status.textContent = data.length ? 'Ready' : 'No models found';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   } catch (e) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     status.textContent = 'Error: ' + e.message;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hffunction addMsg(role, content) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   const div = document.createElement('div');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   div.className = 'msg ' + role;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   const roleEl = document.createElement('div');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   roleEl.className = 'role';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   roleEl.textContent = role;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   const body = document.createElement('div');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   body.className = 'body';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   body.textContent = content;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   div.appendChild(roleEl);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   div.appendChild(body);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   chatEl.appendChild(div);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   chatEl.scrollTop = chatEl.scrollHeight;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   return body;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hddocument.getElementById('newchat').onclick = () => {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   messages = [];[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   chatEl.innerHTML = '';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   status.textContent = 'New chat';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}};[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hddocument.getElementById('form').addEventListener('submit', async (e) => {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   e.preventDefault();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   const text = input.value.trim();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   if (!text) return;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   const model = modelSel.value;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   if (!model) { status.textContent = 'Select a model'; return; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   messages.push({ role: 'user', content: text });[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   addMsg('user', text);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   input.value = '';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   input.style.height = 'auto';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   const assistantBody = addMsg('assistant', '');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   assistantBody.classList.add('thinking');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   assistantBody.textContent = 'Thinking...';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   let full = '';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   let first = true;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   abortCtrl = new AbortController();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   status.textContent = 'Generating...';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   try {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     const r = await fetch('/api/chat', {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       method: 'POST',[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       headers: { 'Content-Type': 'application/json' },[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       body: JSON.stringify({ model, messages, stream: true }),[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       signal: abortCtrl.signal,[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     });[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     if (!r.ok) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       const t = await r.text();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       throw new Error(t);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     const reader = r.body.getReader();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     const decoder = new TextDecoder();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     let buf = '';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     while (true) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       const { done, value } = await reader.read();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       if (done) break;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       buf += decoder.decode(value, { stream: true });[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       let idx;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       while ((idx = buf.indexOf('\n\n')) !== -1) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         const chunk = buf.slice(0, idx);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         buf = buf.slice(idx + 2);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         const line = chunk.replace(/^data:\s*/, '').trim();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         if (!line) continue;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         try {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h           const obj = JSON.parse(line);[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h           if (obj.content) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h             if (first) { assistantBody.textContent = ''; assistantBody.classList.remove('thinking'); first = false; }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h             full += obj.content;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h             assistantBody.textContent = full;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h             chatEl.scrollTop = chatEl.scrollHeight;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h           }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h           if (obj.done) { /* finished */ }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h         } catch (_) {}[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     messages.push({ role: 'assistant', content: full });[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     status.textContent = 'Ready';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   } catch (err) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     if (err.name !== 'AbortError') {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       assistantBody.textContent = 'Error: ' + err.message;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h       status.textContent = 'Error';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   } finally {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     abortCtrl = null;[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}});[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hiinput.addEventListener('keydown', (e) => {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   if (e.key === 'Enter' && !e.shiftKey) {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     e.preventDefault();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h     document.getElementById('form').requestSubmit();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   }[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}});[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hiinput.addEventListener('input', () => {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   input.style.height = 'auto';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h   input.style.height = Math.min(input.scrollHeight, 160) + 'px';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}});[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hlloadModels();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<</script>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<</body>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h<</html>[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hEEOF[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho ok[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'eee372178d0290ef2ed508a78dd2c8a4' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'eee372178d0290ef2ed508a78dd2c8a4'; { cd}]1;{]7420;S;eee372178d0290ef2ed508a78dd2c8a4
+ok
+
+]7420;E;eee372178d0290ef2ed508a78dd2c8a4;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '72d1a4ebf51f86991c969482549a6ec0'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& node server.js &[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 2[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -s http://localhost:3000/api/models | head -c 200; echo[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho "---chat test---"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -s -X POST http://localhost:3000/api/chat -H 'Content-Type: application/json' -d '{"model":"qwen3.5:4b","messages [K[K"":[{"role":"user","content":"say hi in 3 words"}],"stream":false}' | head -c 300[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '72d1a4ebf51f86991c969482549a6ec0' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '72d1a4ebf51f86991c969482549a6ec0'; { cd}]1;{]7420;S;72d1a4ebf51f86991c969482549a6ec0
+[2] 2515100
+/home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01/server.js:5
+const OLLAMA = process.env.OLLAMA_HOST || 'http://localhost:11434'\;
+                                                                  ^
+
+SyntaxError: Invalid or unexpected token
+[90m    at wrapSafe (node:internal/modules/cjs/loader:1637:18)[39m
+[90m    at Module._compile (node:internal/modules/cjs/loader:1679:20)[39m
+[90m    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)[39m
+[90m    at Module.load (node:internal/modules/cjs/loader:1441:32)[39m
+[90m    at Module._load (node:internal/modules/cjs/loader:1263:12)[39m
+[90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+[90m    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)[39m
+[90m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)[39m
+[90m    at node:internal/main/run_main_module:36:49[39m
+
+Node.js v22.22.1
+[2]  + 2515100 exit 1     node server.js
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /api/models</pre>
+</body>
+</html>
+
+---chat test---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /api/chat</pre>
+</body>
+</html>
+
+]7420;E;72d1a4ebf51f86991c969482549a6ec0;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m in 2s64ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'f0a47a2e040828a48b28a334f1231547'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& sed -n '4,6p' server.js | cat -A[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'f0a47a2e040828a48b28a334f1231547' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'f0a47a2e040828a48b28a334f1231547'; { cd}]1;{]7420;S;f0a47a2e040828a48b28a334f1231547
+$
+const OLLAMA = process.env.OLLAMA_HOST || 'http://localhost:11434'\;$
+const PORT = process.env.PORT || 3000;$
+
+]7420;E;f0a47a2e040828a48b28a334f1231547;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'ed9e9731a5aa2d5e0325e6e41af4a088'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& sed -i "s#'http://localhost:11434'\\\\;#'http://localhost:11434'#" server.js && sed -n '5p' server.js | cat -A[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'ed9e9731a5aa2d5e0325e6e41af4a088' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'ed9e9731a5aa2d5e0325e6e41af4a088'; { cd}]1;{]7420;S;ed9e9731a5aa2d5e0325e6e41af4a088
+const OLLAMA = process.env.OLLAMA_HOST || 'http://localhost:11434'$
+
+]7420;E;ed9e9731a5aa2d5e0325e6e41af4a088;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '90ae33cb24dbc6a9d60d81e93778761e'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& node server.js &[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 2[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -s http://localhost:3000/api/models | head -c 200; echo[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho "---chat test---"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -s -X POST http://localhost:3000/api/chat -H 'Content-Type: application/json' -d '{"model":"qwen3.5:4b","messages [K[K"":[{"role":"user","content":"say hi in 3 words"}],"stream":false}' | head -c 300[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '90ae33cb24dbc6a9d60d81e93778761e' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '90ae33cb24dbc6a9d60d81e93778761e'; { cd}]1;{]7420;S;90ae33cb24dbc6a9d60d81e93778761e
+[2] 2515813
+Ollama chat running at http://localhost:3000
+Ollama backend: http://localhost:11434
+[2]  + 2515813 done       node server.js
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /api/models</pre>
+</body>
+</html>
+
+---chat test---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot POST /api/chat</pre>
+</body>
+</html>
+
+]7420;E;90ae33cb24dbc6a9d60d81e93778761e;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m in 2s54ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '4eb8e7ace2043d624d2a7dbfee33eae6'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& cat server.js | head -40[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '4eb8e7ace2043d624d2a7dbfee33eae6' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '4eb8e7ace2043d624d2a7dbfee33eae6'; { cd}]1;{]7420;S;4eb8e7ace2043d624d2a7dbfee33eae6
+const express = require('express');
+const cors = require('cors');
+const path = require('path');
+
+const OLLAMA = process.env.OLLAMA_HOST || 'http://localhost:11434'
+const PORT = process.env.PORT || 3000;
+
+const app = express();
+app.use(cors());
+app.use(express.json({ limit: '50mb' }));
+app.use(express.static(path.join(__dirname, 'public')));
+
+// List models
+app.get('/api/models', async (req, res) => {
+  try {
+    const r = await fetch(`${OLLAMA}/api/tags`);
+    if (!r.ok) throw new Error(`Ollama ${r.status}`);
+    const data = await r.json();
+    res.json(data.models || []);
+  } catch (e) {
+    res.status(502).json({ error: e.message });
+  }
+});
+
+// Chat (non-streaming + streaming via ?stream=1)
+app.post('/api/chat', async (req, res) => {
+  const { model, messages, stream } = req.body || {};
+  if (!model || !Array.isArray(messages)) {
+    return res.status(400).json({ error: 'model and messages required' });
+  }
+  try {
+    const r = await fetch(`${OLLAMA}/api/chat`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model, messages, stream: !!stream }),
+    });
+
+    if (!r.ok) {
+      const txt = await r.text();
+      return res.status(r.status).send(txt);
+
+]7420;E;4eb8e7ace2043d624d2a7dbfee33eae6;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '516008a214e44ba07b85a769d4e66336'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& node -e "const e=require('express'); console.log(e().get)" ; node -c server.js && echo "syntax ok"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '516008a214e44ba07b85a769d4e66336' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '516008a214e44ba07b85a769d4e66336'; { cd}]1;{]7420;S;516008a214e44ba07b85a769d4e66336
+[36m[Function (anonymous)][39m
+syntax ok
+
+]7420;E;516008a214e44ba07b85a769d4e66336;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '69c1e9400320d450be5481b52cf90c8c'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& node server.js > /tmp/scratchpad/srv.log 2>&1 &[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 3[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccat /tmp/scratchpad/srv.log[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho "=== curl ==="[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -sv http://localhost:3000/api/models 2>&1 | head -20[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '69c1e9400320d450be5481b52cf90c8c' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '69c1e9400320d450be5481b52cf90c8c'; { cd}]1;{]7420;S;69c1e9400320d450be5481b52cf90c8c
+[2] 2516483
+[2]  + 2516483 done       node server.js > /tmp/scratchpad/srv.log 2>&1
+Ollama chat running at http://localhost:3000
+Ollama backend: http://localhost:11434
+=== curl ===
+* Host localhost:3000 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:3000...
+* Established connection to localhost (::1 port 3000) from ::1 port 56222 
+* using HTTP/1.x
+> GET /api/models HTTP/1.1
+> Host: localhost:3000
+> User-Agent: curl/8.18.0
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 404 Not Found
+< X-Powered-By: Express
+< Content-Security-Policy: default-src 'none'
+< X-Content-Type-Options: nosniff
+< Content-Type: text/html; charset=utf-8
+< Content-Length: 149
+< Date: Tue, 08 Dec 2026 18:31:12 GMT
+< Connection: keep-alive
+
+]7420;E;69c1e9400320d450be5481b52cf90c8c;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m in 3s66ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'ceef084395768b45a281dc1f16d01276'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& node -e "[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst express = require('express');[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst app = express();[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004haapp.get('/api/models', (req,res)=>res.json({ok:true}));[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hcconst s = app.listen(3001, ()=>console.log('listening'));[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h"" &[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 2[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -s http://localhost:3001/api/models\; echo[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hppkill -f "node -e" 2>/dev/null[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'ceef084395768b45a281dc1f16d01276' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'ceef084395768b45a281dc1f16d01276'; { cd}]1;{]7420;S;ceef084395768b45a281dc1f16d01276
+[2] 2516746
+listening
+[2]  + 2516746 done       node -e 
+{"detail":"Not Found"}
+]7420;E;ceef084395768b45a281dc1f16d01276;1
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m in 2s87ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '2e2cd7cf52726236b2af0a0f14a15736'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& node -e "const e=require('express'); console.log('version', e.version || require('express/package.json').version)"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '2e2cd7cf52726236b2af0a0f14a15736' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '2e2cd7cf52726236b2af0a0f14a15736'; { cd}]1;{]7420;S;2e2cd7cf52726236b2af0a0f14a15736
+version 5.3.0
+
+]7420;E;2e2cd7cf52726236b2af0a0f14a15736;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:31 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'e97fd51329841e546f8b25a72d7ba766'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& pkill -f "node server.js" 2>/dev/null; sleep 1; nohup node server.js > /tmp/scratchpad/srv.log 2>&1 &[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho "started pid $!"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 3[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccat /tmp/scratchpad/srv.log[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho "=== curl ==="[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -s http://localhost:3000/api/models\; echo[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'e97fd51329841e546f8b25a72d7ba766' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'e97fd51329841e546f8b25a72d7ba766'; { cd}]1;{]7420;S;e97fd51329841e546f8b25a72d7ba766
+[2] 2519402
+started pid 2519402
+[2]  + 2519402 done       nohup node server.js > /tmp/scratchpad/srv.log 2>&1
+Ollama chat running at http://localhost:3000
+Ollama backend: http://localhost:11434
+=== curl ===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /api/models;</pre>
+</body>
+</html>
+
+]7420;E;e97fd51329841e546f8b25a72d7ba766;6
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m in 4s241ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '8cb31c7dc8d4ba9e188a0f09dd600848'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hpps aux | grep node | grep -v grep; echo "---"; ss -ltnp | grep 3000[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '8cb31c7dc8d4ba9e188a0f09dd600848' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '8cb31c7dc8d4ba9e188a0f09dd600848'; { ps}]1;{]7420;S;8cb31c7dc8d4ba9e188a0f09dd600848
+ollama      6967  0.0  0.0   2652    84 ?        S    Sep16   0:00 dumb-init -- node ./build/index.js
+ollama      6968  0.4  0.2 11464400 104728 ?     Rsl  Sep16 532:55 node ./build/index.js
+jimmy    1784353  0.0  0.1 10047912 64240 ?      Ssl  11:34   0:02 /home/jimmy/.local/share/nodejs/24/bin/node /home/jimmy/.local/lib/node_modules/@openhands/agent-canvas/bin/agent-canvas.mjs --public --host 0.0.0.0 --port 8001
+jimmy    1785535  0.0  0.1 1521896 70116 ?       Ssl  11:34   0:00 node /home/jimmy/.local/lib/node_modules/@openhands/agent-canvas/scripts/static-server.mjs --dir /home/jimmy/.local/lib/node_modules/@openhands/agent-canvas/build --port 3001 --host 0.0.0.0 --auth-required --runtime-services-info {"mode":"agent-canvas","agent_host_alias":"localhost","services":{"agent_server":{"description":"The OpenHands Agent Server this agent is running inside. Tool calls (terminal, file_editor, browser, etc.) execute here.","url_from_agent":"http://localhost:18000"},"ingress":{"description":"Unified entry point. Routes /api/automation/* to the automation backend, /api/* and /sockets to the agent-server, and /* to the frontend.","url_from_agent":"http://localhost:8001"},"frontend":{"kind":"static","description":"Static-file server hosting the agent-canvas production build.","url_from_agent":"http://localhost:3001"},"automation":{"description":"OpenHands Automations service. All routes are mounted under '/api/automation'. Authenticate with header 'X-Session-API-Key: $OPENHANDS_AUTOMATION_API_KEY'.","url_from_agent":"http://localhost:18001","api_prefix":"/api/automation","docs_url":"http://localhost:18001/api/automation/docs","openapi_url":"http://localhost:18001/api/automation/openapi.json","auth_env_var":"OPENHANDS_AUTOMATION_API_KEY"}}} --route /api/automation=http://127.0.0.1:18001 --route /api=http://127.0.0.1:18000 --route /sockets=http://127.0.0.1:18000 --route /server_info=http://127.0.0.1:18000 --route /health=http://127.0.0.1:18000 --route /ready=http://127.0.0.1:18000 --route /alive=http://127.0.0.1:18000 --route /docs=http://127.0.0.1:18000 --route /redoc=http://127.0.0.1:18000 --route /openapi.json=http://127.0.0.1:18000 --route /vscode=http://127.0.0.1:19000 --vscode-base-path /vscode --no-referrer-prefix /vscode
+jimmy    1785609  0.0  0.2 1733444 87812 ?       Ssl  11:34   0:07 node /home/jimmy/.local/lib/node_modules/@openhands/agent-canvas/scripts/ingress.mjs --port 8001 --host 0.0.0.0 --runtime-services-info {"mode":"agent-canvas","agent_host_alias":"localhost","services":{"agent_server":{"description":"The OpenHands Agent Server this agent is running inside. Tool calls (terminal, file_editor, browser, etc.) execute here.","url_from_agent":"http://localhost:18000"},"ingress":{"description":"Unified entry point. Routes /api/automation/* to the automation backend, /api/* and /sockets to the agent-server, and /* to the frontend.","url_from_agent":"http://localhost:8001"},"frontend":{"kind":"static","description":"Static-file server hosting the agent-canvas production build.","url_from_agent":"http://localhost:3001"},"automation":{"description":"OpenHands Automations service. All routes are mounted under '/api/automation'. Authenticate with header 'X-Session-API-Key: $OPENHANDS_AUTOMATION_API_KEY'.","url_from_agent":"http://localhost:18001","api_prefix":"/api/automation","docs_url":"http://localhost:18001/api/automation/docs","openapi_url":"http://localhost:18001/api/automation/openapi.json","auth_env_var":"OPENHANDS_AUTOMATION_API_KEY"}}} --route /api/automation=http://127.0.0.1:18001 --route /api=http://127.0.0.1:18000 --route /sockets=http://127.0.0.1:18000 --route /server_info=http://127.0.0.1:18000 --route /health=http://127.0.0.1:18000 --route /ready=http://127.0.0.1:18000 --route /alive=http://127.0.0.1:18000 --route /docs=http://127.0.0.1:18000 --route /redoc=http://127.0.0.1:18000 --route /openapi.json=http://127.0.0.1:18000 --route /vscode=http://127.0.0.1:19000 --no-referrer-prefix /vscode --default http://localhost:3001
+jimmy    1927382  0.0  0.0 1138412 6696 ?        Ssl  Oct09   4:02 node /home/jimmy/.local/share/nvim/mason/bin/typescript-language-server --stdio
+jimmy    1927400  0.0  0.0 1120124  376 ?        Sl   Oct09   0:02 /usr/bin/node /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic --useInferredProjectPerProjectRoot --disableAutomaticTypingAcquisition --cancellationPipeName /tmp/433f50e7267b0528de5ef804de52126d/tscancellation* --locale en --validateDefaultNpmLocation --useNodeIpc
+jimmy    1927401  0.0  0.0 1236716 11000 ?       Sl   Oct09  36:37 /usr/bin/node /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProjectRoot --cancellationPipeName /tmp/bb0585a7cf1a7490bee028e57771d650/tscancellation* --locale en --validateDefaultNpmLocation --useNodeIpc
+jimmy    1927414  0.0  0.0 1075588  336 ?        Sl   Oct09   0:00 /usr/bin/node /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /home/jimmy/.cache/typescript/6.0 --typesMapLocation /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/typesMap.json --validateDefaultNpmLocation
+root     2006993  0.0  0.0   2792   260 ?        Ss   Oct09   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+jimmy    2185632  0.0  0.1 1522192 55884 ?       SNl  15:27   0:00 node /home/jimmy/rev/ow122/site/node_modules/.bin/next dev -p 3458
+jimmy    2186178  0.0  0.1 2052464 61916 ?       SNl  15:27   0:00 node /home/jimmy/rev/ow122/site/.next/dev/build/chunks/pool_entry-[turbopack-node]_transforms_webpack-loaders_ts_21971j8nic2qx._.js 40979
+jimmy    2302838  0.0  0.0 1138668 7736 ?        Ssl  Oct10   3:58 node /home/jimmy/.local/share/nvim/mason/bin/typescript-language-server --stdio
+jimmy    2302852  0.0  0.1 1128060 48012 ?       Sl   Oct10   0:03 /usr/bin/node /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic --useInferredProjectPerProjectRoot --disableAutomaticTypingAcquisition --cancellationPipeName /tmp/4ad2f9235cc3953221b850fa2fd095b9/tscancellation* --locale en --validateDefaultNpmLocation --useNodeIpc
+jimmy    2302853  0.0  0.4 1344528 167540 ?      Sl   Oct10  70:49 /usr/bin/node /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProjectRoot --cancellationPipeName /tmp/ed28bfd7e937e979cb08635c61bf505f/tscancellation* --locale en --validateDefaultNpmLocation --useNodeIpc
+jimmy    2302889  0.0  0.0 1077896 7076 ?        Sl   Oct10   0:01 /usr/bin/node /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /home/jimmy/.cache/typescript/6.0 --typesMapLocation /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/typesMap.json --validateDefaultNpmLocation
+jimmy    2431217  0.0  0.2 1505920 90396 ?       Sl   17:49   0:00 node /home/jimmy/.npm/_npx/12b05d58670d8359/node_modules/.bin/firecrawl-mcp
+jimmy    2481500  0.0  0.0 1182600 23276 pts/19  Sl+  Oct10   5:08 node /home/jimmy/.cache/opencode/packages/pyright/node_modules/.bin/pyright-langserver --stdio
+jimmy    2993132  0.0  0.0 1138412 30840 ?       Ssl  Nov14   1:43 node /home/jimmy/.local/share/nvim/mason/bin/typescript-language-server --stdio
+jimmy    2993150  0.0  0.3 1121152 119908 ?      Sl   Nov14   0:03 /usr/bin/node /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/tsserver.js --serverMode partialSemantic --useInferredProjectPerProjectRoot --disableAutomaticTypingAcquisition --cancellationPipeName /tmp/ad167fafd8746bca0c53ecf827c32e10/tscancellation* --locale en --validateDefaultNpmLocation --useNodeIpc
+jimmy    2993151  0.0  0.5 1232124 206040 ?      Sl   Nov14  22:45 /usr/bin/node /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/tsserver.js --useInferredProjectPerProjectRoot --cancellationPipeName /tmp/58396a6aaf8a4ed7559ee21f4b068de0/tscancellation* --locale en --validateDefaultNpmLocation --useNodeIpc
+jimmy    2993165  0.0  0.1 1075592 60784 ?       Sl   Nov14   0:00 /usr/bin/node /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation /home/jimmy/.cache/typescript/6.0 --typesMapLocation /home/jimmy/.local/share/nvim/mason/packages/typescript-language-server/node_modules/typescript/lib/typesMap.json --validateDefaultNpmLocation
+jimmy    3493337  0.0  0.0 1081044 6748 pts/4    Sl+  Sep24   4:49 node /home/jimmy/.cache/opencode/packages/yaml-language-server/node_modules/.bin/yaml-language-server --stdio
+jimmy    3493345  0.0  0.0 1302444 11900 pts/4   Sl+  Sep24   5:31 node /home/jimmy/.cache/opencode/packages/pyright/node_modules/.bin/pyright-langserver --stdio
+jimmy    3502136  0.0  0.0 1244900 10216 pts/4   Sl+  Sep24   5:10 node /home/jimmy/.cache/opencode/packages/pyright/node_modules/.bin/pyright-langserver --stdio
+jimmy    3574803  0.0  0.0 22316724 6792 pts/4   Sl+  Sep24   4:40 node /home/jimmy/.cache/opencode/packages/bash-language-server/node_modules/.bin/bash-language-server start
+jimmy    4130990  0.0  0.2 1126508 85968 ?       SNl  Nov12   0:13 node /home/jimmy/projects/field-company/fieldlog-docs/node_modules/.bin/docusaurus serve --port 3012 --host 0.0.0.0
+jimmy    4139329  0.0  0.2 1122428 92460 ?       SNl  Nov12   0:14 node /home/jimmy/projects/field-company/fieldlog-docs/node_modules/.bin/docusaurus serve --port 3013 --host 0.0.0.0
+jimmy    4146888  0.0  0.2 1123784 98880 ?       SNl  Nov12   0:14 node /home/jimmy/projects/field-company/fieldlog-docs/node_modules/.bin/docusaurus serve --port 3002 --host 0.0.0.0
+---
+LISTEN 0      4096                                  0.0.0.0:3000       0.0.0.0:*                                                 
+LISTEN 0      4096                                     [::]:3000          [::]:*                                                 
+
+]7420;E;8cb31c7dc8d4ba9e188a0f09dd600848;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '150e0aa170873ba69c0515110fbeaeda'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -s http://localhost:3000/ ; echo; echo "---what is on 3000?---"; curl -sI http://localhost:3000/api/models[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '150e0aa170873ba69c0515110fbeaeda' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '150e0aa170873ba69c0515110fbeaeda'; {  -}]1;{]7420;S;150e0aa170873ba69c0515110fbeaeda
+<!doctype html><html><head><meta charset="utf-8"/><title>browserless debugger</title><script defer="defer" src="app.bundle.js"></script><script defer="defer" src="editor.worker.bundle.js"></script><script defer="defer" src="ts.worker.bundle.js"></script></head><body><header><svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32"><defs><linearGradient id="g1" x1="6.9" y1="26.7" x2="23.8" y2="16.2" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff3c95"/><stop offset="1" stop-color="#ffc550"/></linearGradient></defs><style>.s0 { fill: url(#g1); }</style><path id="Path 0" class="s0" d="m7.6 0c0 0 0.8 0.5 3.6 2.1v12.8c0 12.3 0 12.9 0.1 12.9 0 0 2.2-1.1 9.5-4.7v-1.9c0-1.5 0-1.9-0.1-1.9 0 0-1.3 0.6-2.9 1.4-1.7 0.7-3 1.3-3 1.3 0 0 0-4 0-17.8l3.6 2.1v8.1l6 3.4v7.7l-6.6 3.2c-3.7 1.8-6.7 3.3-6.7 3.3-0.1 0-0.9-0.5-3.5-2.3v-9.3c0-5.1 0-11.7 0-14.8 0-3.1 0-5.6 0-5.6z"/></svg><div class="group"><button id="download"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button> <button id="run-button"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 -5 24 30" height="20px" width="20px" xmlns="http://www.w3.org/2000/svg"><path fill="none" stroke="#fff" stroke-width="2" d="M3,22.0000002 L21,12 L3,2 L3,22.0000002 Z M5,19 L17.5999998,11.9999999 L5,5 L5,19 Z M7,16 L14.1999999,12 L7,8 L7,16 Z M9,13 L10.8,12 L9,11 L9,13 Z"></path></svg></button></div></header><main><ul id="side-nav"><input value="editor" type="radio" name="open-panel" id="editor-button-radio" class="active" title="Code Editor" checked="checked"><label for="editor-button-radio" id="editor-button"><svg viewBox="0 0 24 24" width="24" height="24" stroke="#ccc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></label> <input value="sessions" type="radio" name="open-panel" id="sessions-button-radio" title="Session viewer"><label for="sessions-button-radio" id="sessions-button"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"></path><line x1="2" y1="20" x2="2.01" y2="20"></line></svg></label> <input value="settings" type="radio" name="open-panel" id="settings-button-radio" title="Settings"><label for="settings-button-radio" id="settings-button"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></label></ul><div id="editor"><ol id="editor-tabs"></ol><div id="code"></div><div id="sessions"></div><div id="settings"></div></div><div id="resize-main" class="resizer-horizontal"></div><div id="runner"><div class="fixed-message"><code>Click the ► button to run your code.</code></div></div></main></body></html>
+---what is on 3000?---
+HTTP/1.1 404 Not Found
+[1mX-Powered-By[0m: Express
+[1mContent-Security-Policy[0m: default-src 'none'
+[1mX-Content-Type-Options[0m: nosniff
+[1mContent-Type[0m: text/html; charset=utf-8
+[1mContent-Length[0m: 150
+[1mDate[0m: Tue, 08 Dec 2026 18:32:16 GMT
+[1mConnection[0m: keep-alive
+[1mKeep-Alive[0m: timeout=5
+
+
+]7420;E;150e0aa170873ba69c0515110fbeaeda;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '226e0a314a5e65ce1e432757b6bad3c9'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h## Something else already on port 3000 (browserless debugger). Use different port.[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hPPORT=3005 node /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-b [K[Keeam-free-01/server.js &[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 2[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -s http://localhost:3005/api/models | head -c 200; echo[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '226e0a314a5e65ce1e432757b6bad3c9' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '226e0a314a5e65ce1e432757b6bad3c9'; { = }]1;{]7420;S;226e0a314a5e65ce1e432757b6bad3c9
+[2] 2520213
+Ollama chat running at http://localhost:3005
+Ollama backend: http://localhost:11434
+[{"name":"qwen3.5:4b","model":"qwen3.5:4b","modified_at":"2026-12-08T17:09:24.543610307Z","size":3324173934,"digest":"d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04","details":{"pare
+
+]7420;E;226e0a314a5e65ce1e432757b6bad3c9;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m in 2s244ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:32 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '80fbfc9568a5b4fa3338db4c51ae3822'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& curl -s -X POST http://localhost:3005/api/chat -H 'Content-Type: application/json' -d '{"model":"qwen3.5:4b","message [K[Kss":[{"role":"user","content":"say hi in 3 words"}],"stream":false}' | head -c 400[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '80fbfc9568a5b4fa3338db4c51ae3822' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '80fbfc9568a5b4fa3338db4c51ae3822'; { cd}]1;{]7420;S;80fbfc9568a5b4fa3338db4c51ae3822
+^C[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:33 [0m[38;2;180;190;254m [0m in 59s866ms 
+[1;38;2;243;139;168m❯[0m [K[?1h=[?2004h[?2004l
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:33 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:33 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '59f692604c18f67445d6f2de5b6b71f6'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hppkill -f "PORT=3005" 2>/dev/null; pkill -f "server.js" 2>/dev/null; sleep 1; echo killed[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '59f692604c18f67445d6f2de5b6b71f6' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '59f692604c18f67445d6f2de5b6b71f6'; {  -}]1;{]7420;S;59f692604c18f67445d6f2de5b6b71f6
+[2]  + 2520213 terminated  PORT=3005 node 
+killed
+
+]7420;E;59f692604c18f67445d6f2de5b6b71f6;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:33 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:33 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:33 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'bcb01cea97629957c8e0c99b963b6f79'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& timeout 90 curl -s -X POST http://localhost:11434/api/chat -H 'Content-Type: application/json' -d '{"model":"qwen3.5: [K[K44b","messages":[{"role":"user","content":"say hi in 3 words"}],"stream":false}' 2>&1 | head -c 400; echo; echo "exit $?" [K[K[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'bcb01cea97629957c8e0c99b963b6f79' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'bcb01cea97629957c8e0c99b963b6f79'; { cd}]1;{]7420;S;bcb01cea97629957c8e0c99b963b6f79
+^C[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m in 59s707ms 
+[1;38;2;243;139;168m❯[0m [K[?1h=[?2004h[?2004l
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '86241dc5fce7072527488e0bbf2cceba'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& timeout 30 curl -s http://localhost:11434/api/tags\; echo "exit $?"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '86241dc5fce7072527488e0bbf2cceba' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '86241dc5fce7072527488e0bbf2cceba'; { cd}]1;{]7420;S;86241dc5fce7072527488e0bbf2cceba
+404 page not found
+]7420;E;86241dc5fce7072527488e0bbf2cceba;3
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '978e09d7dd0f25bf8c5c5748beea104a'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -sv http://localhost:11434/ 2>&1 | head -20; echo "==="; ps aux | grep -i ollama | grep -v grep | head[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '978e09d7dd0f25bf8c5c5748beea104a' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '978e09d7dd0f25bf8c5c5748beea104a'; {   }]1;{]7420;S;978e09d7dd0f25bf8c5c5748beea104a
+* Host localhost:11434 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:11434...
+* connect to ::1 port 11434 from ::1 port 45914 failed: Connection refused
+*   Trying 127.0.0.1:11434...
+* Established connection to localhost (127.0.0.1 port 11434) from 127.0.0.1 port 49664 
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: localhost:11434
+> User-Agent: curl/8.18.0
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+< Content-Type: text/plain; charset=utf-8
+< Date: Tue, 08 Dec 2026 18:34:34 GMT
+< Content-Length: 17
+< 
+{ [17 bytes data]
+===
+ollama      6836  0.0  0.0   4792   220 ?        Ss   Sep16   0:00 /bin/bash ./start.sh
+ollama      6966  0.0  0.0 206612 16640 ?        S    Sep16   0:00 Xvfb :99 -screen 0 1024x768x16 -nolisten tcp -nolisten unix
+ollama      6967  0.0  0.0   2652    84 ?        S    Sep16   0:00 dumb-init -- node ./build/index.js
+ollama      6968  0.4  0.2 11464400 105028 ?     Ssl  Sep16 532:56 node ./build/index.js
+ollama   1303452  0.0  0.1 2920992 50984 ?       Ssl  Nov13   2:58 /usr/local/bin/ollama serve
+jimmy    2518725  0.1  0.0 1864664 17324 pts/49  Ssl+ 18:31   0:00 /home/jimmy/projects/james-burgess/yaah/yaah agent 20261208-183124-62fba8b4 --model deepseek-v4.1-flash --max-steps 80 -- Create an app to chat my ollama on my browser. make no mistakes.
+ollama   2519143  626 10.4 5530140 3963344 ?     Sl   18:31  16:05 /usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50 --port 36261 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj /usr/share/ollama/.ollama/models/blobs/sha256-e56a899b1540860385465756dd308c84417410b94dbc1c380adffd20a921ca60 --no-mmap --flash-attn auto -b 512 -ub 512 --context-shift --keep 4
+ollama   3378997  0.7  0.2 918928 93264 ?        Ssl  Dec04  48:42 mongod --replSet rs0 --bind_ip_all
+ollama   3379029  0.0  0.0 217620 13368 ?        Ss   Dec04   1:16 postgres -c wal_level=logical
+ollama   3379259  0.2  0.0  45728  5228 ?        Sl   Dec04  17:24 valkey-server *:6379
+
+]7420;E;978e09d7dd0f25bf8c5c5748beea104a;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '25161df45d596c8e03ce9e482d687bd1'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -s http://localhost:11434/ ; echo "---tags on correct port?---"; curl -s http://127.0.0.1:11434/api/tags | head - [K[Kcc 100; echo[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '25161df45d596c8e03ce9e482d687bd1' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '25161df45d596c8e03ce9e482d687bd1'; {  -}]1;{]7420;S;25161df45d596c8e03ce9e482d687bd1
+Ollama is running---tags on correct port?---
+{"models":[{"name":"qwen3.5:4b","model":"qwen3.5:4b","modified_at":"2026-12-08T17:09:24.543610307Z",
+
+]7420;E;25161df45d596c8e03ce9e482d687bd1;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '6c9def37116148d98bbd510b26ba0fa1'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h## Earlier /api/tags returned 404 page not found? Actually curl localhost:11434/api/tags gave 404 page not found earlie [K[Krr. Let me retest properly[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:11434/api/tags[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -s http://127.0.0.1:11434/api/tags | python3 -c "import sys,json; d=json.load(sys.stdin); print([m['name'] for m  [K[Kiin d['models']])"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '6c9def37116148d98bbd510b26ba0fa1' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '6c9def37116148d98bbd510b26ba0fa1'; {  -}]1;{]7420;S;6c9def37116148d98bbd510b26ba0fa1
+200
+['qwen3.5:4b']
+
+]7420;E;6c9def37116148d98bbd510b26ba0fa1;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:34 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'f4ee5eddd3a6ce3870e721483f988fd1'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& timeout 60 curl -s -X POST http://127.0.0.1:11434/api/chat -H 'Content-Type: application/json' -d '{"model":"qwen3.5: [K[K44b","messages":[{"role":"user","content":"say hi in 3 words"}],"stream":false}' 2>&1 | head -c 400; echo "exit ${PIPESTA [K[KTTUS[0]}"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'f4ee5eddd3a6ce3870e721483f988fd1' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'f4ee5eddd3a6ce3870e721483f988fd1'; { cd}]1;{]7420;S;f4ee5eddd3a6ce3870e721483f988fd1
+{"model":"qwen3.5:4b","created_at":"2026-12-08T18:35:23.845259163Z","message":{"role":"assistant","content":"Hello, how are you doing?","thinking":"Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Task: Say \"hi\" (greet).\n    *   Constraint: Exactly 3 words.\n    *   Input language: English.\n\n2.  **Determine appropriate content:**\n    *   Goal is a greeting that feels natural but adexit 
+
+]7420;E;f4ee5eddd3a6ce3870e721483f988fd1;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m in 42s519ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '7e2d0015a1225cb3779a51fce724d12d'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h## So Ollama works on 127.0.0.1 but localhost resolved IPv6 first and failed; curl retried IPv4 and worked. fetch in no [K[Kdde: localhost may resolve to ::1 first? Node fetch might try IPv6 and fail? Actually node fetch follows... Let me make O [K[KLLLAMA default to 127.0.0.1. Also model generates long (thinking). Need to disable thinking or set think:false. qwen3.5 s [K[Kuupports thinking. Let's add "think": false option? Ollama /api/chat supports "think": false. Also maybe num_predict. Let [K[K''s update server to use 127.0.0.1 and support think toggle. Also streaming test.[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssed -i "s#'http://localhost:11434'#'http://127.0.0.1:11434'#" server.js[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hggrep OLLAMA server.js[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '7e2d0015a1225cb3779a51fce724d12d' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '7e2d0015a1225cb3779a51fce724d12d'; { se}]1;{]7420;S;7e2d0015a1225cb3779a51fce724d12d
+const OLLAMA = process.env.OLLAMA_HOST || 'http://127.0.0.1:11434'
+    const r = await fetch(`${OLLAMA}/api/tags`);
+    const r = await fetch(`${OLLAMA}/api/chat`, {
+  console.log(`Ollama backend: ${OLLAMA}`);
+
+]7420;E;7e2d0015a1225cb3779a51fce724d12d;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'a9a3f21d4c46cf1e5d9736e1471752fe'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& python3 - <<'PY'[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hiimport re[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hpp='server.js'[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hss=open(p).read()[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h## add think param support in chat body[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hss=s.replace([?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h""""  const { model, messages, stream } = req.body || {};""",[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h""""  const { model, messages, stream, think } = req.body || {};""")[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hss=s.replace([?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h""""      body: JSON.stringify({ model, messages, stream: !!stream }),""",[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h""""      body: JSON.stringify({ model, messages, stream: !!stream, think: !!think, options: { num_predict: 512 } }),"" [K[K"")[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hoopen(p,'w').write(s)[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hpprint('done')[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hPPY[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hggrep -n "think\|num_predict\|body: JSON" server.js[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'a9a3f21d4c46cf1e5d9736e1471752fe' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'a9a3f21d4c46cf1e5d9736e1471752fe'; { cd}]1;{]7420;S;a9a3f21d4c46cf1e5d9736e1471752fe
+done
+27:  const { model, messages, stream, think } = req.body || {};
+35:      body: JSON.stringify({ model, messages, stream: !!stream, think: !!think, options: { num_predict: 512 } }),
+
+]7420;E;a9a3f21d4c46cf1e5d9736e1471752fe;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '0c7bdd53adbba4ee28252a19ea7eb458'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h## Make think default false in UI? Let's keep think false by default in server? User may want thinking. qwen3.5 thinkin [K[Kgg can be long. Better default think:false for chat speed, but allow toggle. Simpler: default think false. Change server  [K[Kddefault: think: think === true.[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& sed -i 's/think: !!think,/think: think === true,/' server.js && grep think server.js[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '0c7bdd53adbba4ee28252a19ea7eb458' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '0c7bdd53adbba4ee28252a19ea7eb458'; { cd}]1;{]7420;S;0c7bdd53adbba4ee28252a19ea7eb458
+  const { model, messages, stream, think } = req.body || {};
+      body: JSON.stringify({ model, messages, stream: !!stream, think: think === true, options: { num_predict: 512 } }),
+
+]7420;E;0c7bdd53adbba4ee28252a19ea7eb458;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '6ff007cba00aea7986326a3b78eef2bc'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h## Now test streaming endpoint[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& PORT=3006 node server.js > /tmp/scratchpad/srv2.log 2>&1 &[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 2[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccat /tmp/scratchpad/srv2.log[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho "=== streaming test ==="[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004httimeout 60 curl -sN -X POST http://127.0.0.1:3006/api/chat -H 'Content-Type: application/json' -d '{"model":"qwen3.5:4 [K[Kbb","messages":[{"role":"user","content":"say hi in 3 words"}],"stream":true}' | head -c 400[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hppkill -f "PORT=3006" 2>/dev/null; pkill -f "server.js" 2>/dev/null[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '6ff007cba00aea7986326a3b78eef2bc' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '6ff007cba00aea7986326a3b78eef2bc'; { cd}]1;{]7420;S;6ff007cba00aea7986326a3b78eef2bc
+[2] 2532846
+Ollama chat running at http://localhost:3006
+Ollama backend: http://127.0.0.1:11434
+=== streaming test ===
+data: {"content":"Hello"}
+
+data: {"content":" there"}
+
+data: {"content":" friend"}
+
+data: {"content":"."}
+
+data: {"done":true}
+
+
+
+]7420;E;6ff007cba00aea7986326a3b78eef2bc;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[2]  + 2532846 terminated  PORT=3006 node server.js > /tmp/scratchpad/srv2.log 2>&1
+[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m in 5s941ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '69ea71e7bb669d37e69120917017de0f'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h## Now add think toggle to UI? Optional. Add checkbox in header and pass think. Let's update index.html header + fetch  [K[Kbbody.[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& python3 - <<'PY'[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hpp='public/index.html'[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hss=open(p).read()[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hss=s.replace([?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h''<button id="newchat">New chat</button>',[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h''<button id="newchat">New chat</button>\n  <label style="font-size:12px;display:flex;align-items:center;gap:4px"><inpu [K[Ktt type="checkbox" id="think"> Thinking</label>')[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hss=s.replace([?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h''body: JSON.stringify({ model, messages, stream: true }),',[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h''body: JSON.stringify({ model, messages, stream: true, think: document.getElementById("think").checked }),')[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hoopen(p,'w').write(s)[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hpprint('done')[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hPPY[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hggrep -n "think\|Thinking" public/index.html[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '69ea71e7bb669d37e69120917017de0f' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '69ea71e7bb669d37e69120917017de0f'; { cd}]1;{]7420;S;69ea71e7bb669d37e69120917017de0f
+done
+24:  .thinking { opacity: .6; font-style: italic; }
+32:  <label style="font-size:12px;display:flex;align-items:center;gap:4px"><input type="checkbox" id="think"> Thinking</label>
+102:  assistantBody.classList.add('thinking');
+103:  assistantBody.textContent = 'Thinking...';
+113:      body: JSON.stringify({ model, messages, stream: true, think: document.getElementById("think").checked }),
+136:            if (first) { assistantBody.textContent = ''; assistantBody.classList.remove('thinking'); first = false; }
+
+]7420;E;69ea71e7bb669d37e69120917017de0f;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '224cbf7544dfb0b98fd1837cd2253688'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h## Also handle images/vision? qwen3.5 has vision. Keep simple. Ensure README and run instructions.[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& cat > README.md <<'EOF'[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h## Ollama Browser Chat[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hCChat with your local Ollama models from the browser.[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h### Run[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h````bash[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hnnpm install   # if needed (deps included)[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hnnpm start[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h````[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hTThen open http://localhost:3000 (or the printed port).[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hEEnvironment variables:[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h-- `PORT` (default 3000)[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h-- `OLLAMA_HOST` (default http://127.0.0.1:11434)[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h### Features[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h-- Model selector (from Ollama)[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h-- Streaming responses[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h-- New chat[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h-- Optional "Thinking" toggle[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hEEOF[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hlls -la[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '224cbf7544dfb0b98fd1837cd2253688' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '224cbf7544dfb0b98fd1837cd2253688'; { cd}]1;{]7420;S;224cbf7544dfb0b98fd1837cd2253688
+total 32
+drwxrwxrwx  5 jimmy jimmy 4096 Dec  8 18:35 .
+drwxrwxrwx  3 jimmy jimmy 4096 Dec  8 18:18 ..
+drwx------  3 jimmy jimmy 4096 Dec  8 18:24 .yaah
+-rw-rw-r--  1 jimmy jimmy  408 Dec  8 18:35 README.md
+drwxrwxr-x 69 jimmy jimmy 4096 Dec  8 18:30 node_modules
+-rw-rw-r--  1 jimmy jimmy  272 Dec  8 18:30 package.json
+drwxrwxr-x  2 jimmy jimmy 4096 Dec  8 18:30 public
+-rw-rw-r--  1 jimmy jimmy 2732 Dec  8 18:35 server.js
+
+]7420;E;224cbf7544dfb0b98fd1837cd2253688;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'e74d9101f0cad83c803ea86d21924ef2'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& node -c server.js && node -e "JSON.parse(require('fs').readFileSync('package.json','utf8'))" && echo "ok" && ls publi [K[Kc[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'e74d9101f0cad83c803ea86d21924ef2' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'e74d9101f0cad83c803ea86d21924ef2'; { cd}]1;{]7420;S;e74d9101f0cad83c803ea86d21924ef2
+ok
+index.html
+
+]7420;E;e74d9101f0cad83c803ea86d21924ef2;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:35 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:36 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'df017c6f411f614c0146feb1c6d6cea4'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h## Final smoke: start on free port and fetch index + models[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01  [K[K&&& PORT=3099 node server.js > /tmp/scratchpad/final.log 2>&1 &[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 2[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho "index:"; curl -s http://127.0.0.1:3099/ | head -c 60; echo[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho "models:"; curl -s http://127.0.0.1:3099/api/models | python3 -c "import sys,json;print([m['name'] for m in json. [K[Klload(sys.stdin)])"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hppkill -f "server.js" 2>/dev/null; echo done[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'df017c6f411f614c0146feb1c6d6cea4' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'df017c6f411f614c0146feb1c6d6cea4'; { cd}]1;{]7420;S;df017c6f411f614c0146feb1c6d6cea4
+[2] 2533924
+index:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8
+models:
+['qwen3.5:4b']
+done
+
+]7420;E;df017c6f411f614c0146feb1c6d6cea4;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[2]  + 2533924 terminated  PORT=3099 node server.js > /tmp/scratchpad/final.log 2>&1
+[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:36 [0m[38;2;180;190;254m [0m in 2s212ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:36 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h

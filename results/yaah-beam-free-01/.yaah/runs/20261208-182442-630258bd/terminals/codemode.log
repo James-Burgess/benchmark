@@ -1,0 +1,14 @@
+{ printf '\033]7420;%s;%s\007\n' 'S' '4634a920afb5cadef2659eac76bdaca0'; {
+setopt INTERACTIVE_COMMENTS NO_NOMATCH NO_HIST_EXPAND 2>/dev/null || true
+}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '4634a920afb5cadef2659eac76bdaca0' "$__yaah_ec"; }
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:24 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '4634a920afb5cadef2659eac76bdaca0'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssetopt INTERACTIVE_COMMENTS NO_NOMATCH NO_HIST_EXPAND 2>/dev/null || true[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '4634a920afb5cadef2659eac76bdaca0' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '4634a920afb5cadef2659eac76bdaca0'; {   }]1;{]7420;S;4634a920afb5cadef2659eac76bdaca0
+
+]7420;E;4634a920afb5cadef2659eac76bdaca0;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01]1;..-beam-free-01[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/yaah-beam-free-01/results/yaah-beam-free-01 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaah-beam-free-01 ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  18:24 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h

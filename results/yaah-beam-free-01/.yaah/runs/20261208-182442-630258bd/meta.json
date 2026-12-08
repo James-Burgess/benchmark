@@ -1,0 +1,60 @@
+{
+  "run_id": "20261208-182442-630258bd",
+  "workdir": "/home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark-worktrees/yaah-beam-free-01/results/yaah-beam-free-01",
+  "status": "stopped",
+  "terminals": [
+    {
+      "name": "bash",
+      "runner": "shell",
+      "shell": "/usr/bin/zsh",
+      "state": "exited",
+      "cols": 120,
+      "rows": 40,
+      "exit_code": 1,
+      "has_exit_code": true,
+      "log_bytes": 197075
+    },
+    {
+      "name": "codemode",
+      "runner": "shell",
+      "shell": "/usr/bin/zsh",
+      "state": "exited",
+      "cols": 120,
+      "rows": 40,
+      "exit_code": 1,
+      "has_exit_code": true,
+      "log_bytes": 2411
+    },
+    {
+      "name": "app",
+      "runner": "shell",
+      "shell": "/usr/bin/zsh",
+      "state": "exited",
+      "cols": 120,
+      "rows": 40,
+      "exit_code": 1,
+      "has_exit_code": true,
+      "log_bytes": 2411
+    }
+  ],
+  "last_event_seq": 137,
+  "created_at": "2026-12-08T18:24:42.013950182Z",
+  "stopped_at": "2026-12-08T18:36:23.023718801Z",
+  "usage": {
+    "models": [
+      "beam-contributor"
+    ],
+    "turns": 3,
+    "steps": 43,
+    "tool_calls": 40,
+    "tool_errors": 7,
+    "prompt_tokens": 478775,
+    "completion_tokens": 9053,
+    "cached_tokens": 416000,
+    "total_tokens": 487828,
+    "cost_usd": 0,
+    "llm_duration_ms": 121382,
+    "tool_duration_ms": 225412,
+    "agent_duration_ms": 346958
+  }
+}
