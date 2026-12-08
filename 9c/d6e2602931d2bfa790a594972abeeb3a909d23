@@ -1,0 +1,48 @@
+results/yaah-dsf-02/.yaah/runs/20261208-183124-62fba8b4/agent.json
+  h_db679823ff3b08 1-1478
+results/yaah-dsf-02/.yaah/runs/20261208-183124-62fba8b4/events.jsonl
+  h_db679823ff3b08 1-289
+results/yaah-dsf-02/.yaah/runs/20261208-183124-62fba8b4/harpoon.jsonl
+  h_db679823ff3b08 1-11
+results/yaah-dsf-02/.yaah/runs/20261208-183124-62fba8b4/meta.json
+  h_db679823ff3b08 1-60
+results/yaah-dsf-02/.yaah/runs/20261208-183124-62fba8b4/terminals/app.log
+  h_db679823ff3b08 1-159
+results/yaah-dsf-02/.yaah/runs/20261208-183124-62fba8b4/terminals/bash.log
+  h_db679823ff3b08 1-3336
+results/yaah-dsf-02/.yaah/runs/20261208-183124-62fba8b4/terminals/codemode.log
+  h_db679823ff3b08 1-14
+results/yaah-dsf-02/README.md
+  h_db679823ff3b08 1-112
+results/yaah-dsf-02/e2e_test.py
+  h_db679823ff3b08 1-600
+results/yaah-dsf-02/package.json
+  h_db679823ff3b08 1-18
+results/yaah-dsf-02/public/app.js
+  h_db679823ff3b08 1-1335
+results/yaah-dsf-02/public/favicon.svg
+  h_db679823ff3b08 1-7
+results/yaah-dsf-02/public/index.html
+  h_db679823ff3b08 1-264
+results/yaah-dsf-02/public/markdown.js
+  h_db679823ff3b08 1-312
+results/yaah-dsf-02/public/package.json
+  h_db679823ff3b08 1-3
+results/yaah-dsf-02/public/styles.css
+  h_db679823ff3b08 1-1674
+results/yaah-dsf-02/server.js
+  h_db679823ff3b08 1-387
+results/yaah-dsf-02/test_markdown.mjs
+  h_db679823ff3b08 1-226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9cd6e2602931d2bfa790a594972abeeb3a909d23",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
