@@ -1,0 +1,18 @@
+❯ agy --model gemini-4-hydrogen-low --dangerously-skip-permissions -p "Create an app to chat my ollama on my browser. make no mistakes."
+
+I created a zero-dependency browser chat app for your local Ollama instance.
+
+### What Was Built
+- **Local Proxy & Static Server** (`server.js`): Serves the frontend on `http://127.0.0.1:3000` and proxies `/api/*` requests to Ollama (`http://127.0.0.1:11434` by default, or any URL configured in Settings via `X-Ollama-Url`), avoiding browser CORS issues and streaming NDJSON responses directly.
+- **Frontend UI** (`public/index.html`, `public/styles.css`, `public/app.js`):
+  - Model selector populated from `/api/tags` with live connection status.
+  - Streaming chat responses with **Stop**, **Regenerate**, and **Copy** actions.
+  - Safe Markdown & fenced code block rendering with per-block copy buttons.
+  - Conversation history persisted in `localStorage`, dark/light theme toggle, and a Settings dialog (Ollama URL, system prompt, temperature).
+- **Tests** (`test.js`): Verified with `npm test` — all 3 tests pass (static file serving & `/health`, `/api/tags` + streaming `/api/chat` proxy, and `502` error handling when Ollama is unreachable).
+
+### How to Run
+```bash
+npm start
+```
+Then open `http://127.0.0.1:3000` in your browser.
