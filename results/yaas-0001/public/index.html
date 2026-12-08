@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Ollama Chat</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app" id="app">
+      <aside class="sidebar" id="sidebar" aria-label="Conversations">
+        <div class="sidebar-head">
+          <div class="brand">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span class="brand-name">Ollama Chat</span>
+            <button id="close-sidebar" class="btn btn-ghost icon-btn sidebar-close" type="button" aria-label="Close sidebar">
+              ×
+            </button>
+          </div>
+          <button id="new-chat" class="btn btn-primary btn-block" type="button">
+            <span aria-hidden="true">+</span> New chat
+          </button>
+        </div>
+
+        <nav class="conv-list" id="conv-list" aria-label="Chat history"></nav>
+
+        <div class="sidebar-foot">
+          <div class="status" id="status" data-state="checking">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="status-text" id="status-text">Checking Ollama…</span>
+          </div>
+          <div class="foot-actions">
+            <button id="toggle-theme" class="btn btn-ghost btn-sm" type="button" title="Toggle theme">
+              Theme
+            </button>
+            <button id="export-chat" class="btn btn-ghost btn-sm" type="button" title="Export as Markdown">
+              Export
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <button id="toggle-sidebar" class="btn btn-ghost icon-btn" type="button" aria-label="Toggle sidebar">
+            <span aria-hidden="true">☰</span>
+          </button>
+
+          <div class="model-picker">
+            <label for="model-select" class="sr-only">Model</label>
+            <select id="model-select" class="select"></select>
+            <button id="refresh-models" class="btn btn-ghost icon-btn" type="button" title="Refresh models" aria-label="Refresh models">
+              ⟳
+            </button>
+            <button
+              id="toggle-think"
+              class="btn btn-ghost btn-sm think-btn"
+              type="button"
+              aria-pressed="true"
+              title="Let the model show its reasoning (supported models only)"
+            >
+              Think
+            </button>
+          </div>
+
+          <div class="topbar-right">
+            <input id="system-prompt" class="input system-input" type="text" placeholder="System prompt (optional)" />
+          </div>
+        </header>
+
+        <section id="messages" class="messages" aria-live="polite" aria-label="Messages"></section>
+
+        <div class="composer-wrap">
+          <form id="composer" class="composer" autocomplete="off">
+            <textarea
+              id="input"
+              class="input textarea"
+              rows="1"
+              placeholder="Send a message…  (Enter to send, Shift+Enter for newline)"
+              aria-label="Message"
+            ></textarea>
+            <div class="composer-buttons">
+              <button id="stop" class="btn btn-ghost btn-stop" type="button" hidden>Stop</button>
+              <button id="send" class="btn btn-primary send-btn" type="submit" aria-label="Send">
+                Send
+              </button>
+            </div>
+          </form>
+          <p class="hint" id="hint">Runs entirely against your local Ollama daemon.</p>
+        </div>
+      </main>
+    </div>
+
+    <div class="scrim" id="scrim" hidden></div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <template id="tpl-message">
+      <article class="msg">
+        <div class="msg-avatar" aria-hidden="true"></div>
+        <div class="msg-body">
+          <div class="msg-meta">
+            <span class="msg-role"></span>
+            <span class="msg-stat"></span>
+          </div>
+          <div class="msg-content"></div>
+          <div class="msg-actions">
+            <button class="btn btn-ghost btn-xs act-copy" type="button">Copy</button>
+            <button class="btn btn-ghost btn-xs act-retry" type="button">Regenerate</button>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

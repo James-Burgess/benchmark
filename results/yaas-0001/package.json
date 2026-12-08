@@ -1,0 +1,15 @@
+{
+  "name": "ollama-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local browser chat UI for Ollama, with a zero-dependency streaming proxy.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

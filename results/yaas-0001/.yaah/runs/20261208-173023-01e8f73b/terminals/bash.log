@@ -1,0 +1,757 @@
+{ printf '\033]7420;%s;%s\007\n' 'S' '8b051fa22e5a55ef853ebc3f7a8a091b'; {
+setopt INTERACTIVE_COMMENTS NO_NOMATCH NO_HIST_EXPAND 2>/dev/null || true
+}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '8b051fa22e5a55ef853ebc3f7a8a091b' "$__yaah_ec"; }
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '8b051fa22e5a55ef853ebc3f7a8a091b'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssetopt INTERACTIVE_COMMENTS NO_NOMATCH NO_HIST_EXPAND 2>/dev/null || true[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '8b051fa22e5a55ef853ebc3f7a8a091b' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '8b051fa22e5a55ef853ebc3f7a8a091b'; {   }]1;{]7420;S;8b051fa22e5a55ef853ebc3f7a8a091b
+
+]7420;E;8b051fa22e5a55ef853ebc3f7a8a091b;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:30 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:33 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '54b0783f2f494fcc58c40748eb46b7b1'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hlls -la; echo "---"; node --version 2>/dev/null; python3 --version 2>/dev/null; echo "---"; curl -s --max-time 3 http:/ [K[K//localhost:11434/api/tags | head -c 500[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '54b0783f2f494fcc58c40748eb46b7b1' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '54b0783f2f494fcc58c40748eb46b7b1'; { ls}]1;{]7420;S;54b0783f2f494fcc58c40748eb46b7b1
+total 12
+drwxrwxrwx 3 jimmy jimmy 4096 Dec  8 17:30 .
+drwxrwxr-x 4 jimmy jimmy 4096 Dec  8 17:29 ..
+drwx------ 3 jimmy jimmy 4096 Dec  8 17:30 .yaah
+---
+v22.22.1
+Python 3.14.4
+---
+{"models":[{"name":"qwen3.5:4b","model":"qwen3.5:4b","modified_at":"2026-12-08T17:09:24.543610307Z","size":3324173934,"digest":"d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04","details":{"parent_model":"model.gguf","format":"gguf","family":"qwen35","families":["qwen35"],"parameter_size":"4.2B","quantization_level":"Q4_K_M","context_length":262144,"embedding_length":2560},"capabilities":["completion","tools","thinking","vision"]}]}
+]7420;E;54b0783f2f494fcc58c40748eb46b7b1;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:33 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:33 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:38 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '0495879b9bc35e58e358824a58cb4d4d'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 1.5; echo "== health =="; curl -s --max-time 5 http://127.0.0.1:3000/api/health\; echo; echo "== models =="; cur [K[Kll -s --max-time 8 http://127.0.0.1:3000/api/models\; echo; echo "== index =="; curl -s -o /dev/null -w "index:%{http_cod [K[Kee} type:%{content_type}\n" http://127.0.0.1:3000/\; curl -s -o /dev/null -w "app.js:%{http_code} type:%{content_type}\n" [K[K[1C http://127.0.0.1:3000/app.js\; curl -s -o /dev/null -w "css:%{http_code} type:%{content_type}\n" http://127.0.0.1:3000/ [K[Ksstyles.css\; echo "== traversal guard =="; curl -s -o /dev/null -w "%{http_code}\n" "http://127.0.0.1:3000/../server.js" [K[K\; curl -s "http://127.0.0.1:3000/%2e%2e/server.js"\; echo[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '0495879b9bc35e58e358824a58cb4d4d' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '0495879b9bc35e58e358824a58cb4d4d'; {  ;}]1;{]7420;S;0495879b9bc35e58e358824a58cb4d4d
+== health ==
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /api/health;</pre>
+</body>
+</html>
+== models ==
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /api/models;</pre>
+</body>
+</html>
+== index ==
+css:404 type:text/html; charset=utf-8
+css:000 type:
+css:404 type:text/html; charset=utf-8
+css:000 type:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /styles.css;</pre>
+</body>
+</html>
+css:404 type:text/html; charset=utf-8
+css:000 type:
+css:000 type:
+404
+000
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /server.js;</pre>
+</body>
+</html>
+404
+000
+
+]7420;E;0495879b9bc35e58e358824a58cb4d4d;6
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:39 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:39 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:39 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'cfeec38d7d1c39350881fc63190132e7'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 2; echo "== health =="; curl -s --max-time 5 http://127.0.0.1:3001/api/health\; echo; echo "== models =="; curl  [K[K--s --max-time 8 http://127.0.0.1:3001/api/models\; echo; echo "== static =="; for f in / /app.js /styles.css /favicon.sv [K[Kgg; do curl -s -o /dev/null -w "$f -> %{http_code} %{content_type} %{size_download}b\n" "http://127.0.0.1:3001$f"\; done[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'cfeec38d7d1c39350881fc63190132e7' "$__yaah_ec"; }[?1l>[?2004l
+zsh: parse error near `}'
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:39 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:39 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h[?2004l
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:40 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h[?2004l
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:40 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:40 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'a4cb082f48580690c75a3165cb84ca87'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hBB=http://127.0.0.1:3003; echo "== health =="; curl -s --max-time 5 $B/api/health; echo; echo "== models =="; curl -s - [K[K--max-time 8 $B/api/models; echo; echo "== static =="; for f in / /app.js /styles.css /favicon.svg; do curl -s --max-time [K[K[1C 5 -o /dev/null -w "$f -> %{http_code} %{content_type} %{size_download}b\n" "$B$f"; done; echo "== guards =="; curl -s - [K[K--max-time 5 -o /dev/null -w "traversal -> %{http_code}\n" "$B/../server.js"; curl -s --max-time 5 -o /dev/null -w "encod [K[Keed-traversal -> %{http_code}\n" "$B/%2e%2e%2fserver.js"; curl -s --max-time 5 -o /dev/null -w "GET /api/chat -> %{http_c [K[Koode}\n" "$B/api/chat"; curl -s --max-time 5 -X POST -H 'content-type: application/json' -d '{"model":"x"}' -o /dev/null  [K[K--w "bad-body -> %{http_code}\n" "$B/api/chat"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'a4cb082f48580690c75a3165cb84ca87' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'a4cb082f48580690c75a3165cb84ca87'; { B=}]1;{]7420;S;a4cb082f48580690c75a3165cb84ca87
+== health ==
+{"ok":true,"ollama":"http://127.0.0.1:11434","detail":""}
+== models ==
+{"models":[{"name":"qwen3.5:4b","model":"qwen3.5:4b","size":3324173934,"details":{"parent_model":"model.gguf","format":"gguf","family":"qwen35","families":["qwen35"],"parameter_size":"4.2B","quantization_level":"Q4_K_M","context_length":262144,"embedding_length":2560},"capabilities":["completion","tools","thinking","vision"]}]}
+== static ==
+/ -> 200 text/html; charset=utf-8 4035b
+/app.js -> 200 text/javascript; charset=utf-8 32061b
+/styles.css -> 200 text/css; charset=utf-8 17673b
+/favicon.svg -> 200 image/svg+xml 303b
+== guards ==
+traversal -> 404
+encoded-traversal -> 404
+GET /api/chat -> 405
+bad-body -> 400
+
+]7420;E;a4cb082f48580690c75a3165cb84ca87;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:40 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:40 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:40 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'b8847445499157c8af6d90fe0e91c4c7'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hBB=http://127.0.0.1:3003; time curl -sN --max-time 120 -X POST "$B/api/chat" -H 'content-type: application/json' -d '{" [K[Kmmodel":"qwen3.5:4b","messages":[{"role":"user","content":"Say exactly: HELLO-STREAM-TEST"}],"system":"You are terse."}'  [K[K|| tail -c 1500; echo; echo "--- exit:$? ---"[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'b8847445499157c8af6d90fe0e91c4c7' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'b8847445499157c8af6d90fe0e91c4c7'; { B=}]1;{]7420;S;b8847445499157c8af6d90fe0e91c4c7
+27.893610883Z","message":{"role":"assistant","content":"","thinking":"Output"},"done":false}
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:28.097540145Z","message":{"role":"assistant","content":"","thinking":" Generation"},"done":false}
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:28.288486201Z","message":{"role":"assistant","content":"","thinking":":**"},"done":false}
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:28.469402862Z","message":{"role":"assistant","content":"","thinking":" HEL"},"done":false}
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:28.614546668Z","message":{"role":"assistant","content":"","thinking":"LO"},"done":false}
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:28.77043264Z","message":{"role":"assistant","content":"","thinking":"-"},"done":false}
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:28.930949136Z","message":{"role":"assistant","content":"","thinking":"STREAM"},"done":false}
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:29.125398027Z","message":{"role":"assistant","content":"","thinking":"-"},"done":false}
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:29.293242106Z","message":{"role":"assistant","content":"","thinking":"TEST"},"done":false}
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:30.037890749Z","message":{"role":"assistant","content":"HEL"},"done":false}
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:30.23119749Z","message":{"role":"assistant","content":"LO"},"done":false}
+curl -sN --max-time 120 -X POST "$B/api/chat" -H  -d   0.03s user 0.03s system 0% cpu 2:00.01 total
+tail -c 1500  0.01s user 0.01s system 0% cpu 2:00.01 total
+
+--- exit:0 ---
+
+]7420;E;b8847445499157c8af6d90fe0e91c4c7;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:42 [0m[38;2;180;190;254m [0m in 2m0s53ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:42 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:42 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'f3d6c52eb4a6c4158284cb247534ef3c'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004heecho "=== DIRECT to Ollama ==="; time curl -sN --max-time 90 -X POST http://127.0.0.1:11434/api/chat -H 'content-type: [K[K[1C application/json' -d '{"model":"qwen3.5:4b","messages":[{"role":"user","content":"Reply with exactly: OK"}],"stream":tr [K[Kuue,"think":false}' | tail -c 600[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'f3d6c52eb4a6c4158284cb247534ef3c' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'f3d6c52eb4a6c4158284cb247534ef3c'; {  ;}]1;{]7420;S;f3d6c52eb4a6c4158284cb247534ef3c
+=== DIRECT to Ollama ===
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:39.622058219Z","message":{"role":"assistant","content":"OK"},"done":false}
+{"model":"qwen3.5:4b","created_at":"2026-12-08T17:42:39.773216763Z","message":{"role":"assistant","content":""},"done":true,"done_reason":"stop","total_duration":1853207096,"load_duration":459700986,"prompt_eval_count":17,"prompt_eval_duration":1137244000,"eval_count":2,"eval_duration":150955000}
+curl -sN --max-time 90 -X POST http://127.0.0.1:11434/api/chat -H  -d   0.00s user 0.01s system 0% cpu 1.863 total
+tail -c 600  0.00s user 0.00s system 0% cpu 1.863 total
+
+]7420;E;f3d6c52eb4a6c4158284cb247534ef3c;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:42 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:42 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:42 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '68434d743d3ca3897df9b08fd553d5e4'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hnnode --check server.js && echo "server.js OK"; node --check public/app.js 2>&1 && echo "app.js OK (cjs parse)"; echo " [K[K----"; ls node_modules 2>/dev/null | head -3; command -v playwright chromium google-chrome chromium-browser 2>/dev/null;  [K[Knnpm ls -g --depth=0 2>/dev/null | head[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '68434d743d3ca3897df9b08fd553d5e4' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '68434d743d3ca3897df9b08fd553d5e4'; {   }]1;{]7420;S;68434d743d3ca3897df9b08fd553d5e4
+server.js OK
+app.js OK (cjs parse)
+---
+/home/jimmy/.local/bin/playwright
+/usr/bin/google-chrome
+/usr/local/lib
+├── @openhands/agent-canvas@
+├── bun@1.4.4
+├── firecrawl-cli@1.19.27
+├── nvm@0.0.4
+└── wrangler@4.105.0
+
+
+]7420;E;68434d743d3ca3897df9b08fd553d5e4;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:42 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:42 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '175dda87708c809c6d1df01340657cb4'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 2; for p in 3000 3001 3002 3003 3004 3005; do code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 2 http:// [K[K1127.0.0.1:$p/api/health); body=$(curl -s --max-time 2 http://127.0.0.1:$p/api/health); case "$body" in *'"ollama"'*) ech [K[Koo "OURS: $p -> $body";; esac; done[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '175dda87708c809c6d1df01340657cb4' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '175dda87708c809c6d1df01340657cb4'; {  2}]1;{]7420;S;175dda87708c809c6d1df01340657cb4
+OURS: 3003 -> {"ok":true,"ollama":"http://127.0.0.1:11434","detail":""}
+
+]7420;E;175dda87708c809c6d1df01340657cb4;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m in 2s178ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '8e303135645a454a95c58d1fb2877e62'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccat > /tmp/e2e.mjs <<'EOF'[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hiimport { chromium } from '/home/jimmy/.local/lib/node_modules/playwright-core/index.mjs';[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hEEOF[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hlls /home/jimmy/.local/lib/node_modules 2>/dev/null | head -20; echo "---"; ls /home/jimmy/.local/bin | head -20; echo  [K[K""--- try npx playwright ---"; npx --no-install playwright --version 2>&1 | head -3[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '8e303135645a454a95c58d1fb2877e62' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '8e303135645a454a95c58d1fb2877e62'; { ca}]1;{]7420;S;8e303135645a454a95c58d1fb2877e62
+@openhands
+---
+__pycache__
+afm2tfm
+agent-browser
+agent-canvas
+agy
+allcm
+allec
+allneeded
+art
+atuin
+atuin-update
+behave
+bibtex
+black
+blackd
+browser
+browser-use
+browser-use-tui
+browseruse
+browsr
+--- try npx playwright ---
+Version 1.64.1
+
+]7420;E;8e303135645a454a95c58d1fb2877e62;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m in 2s561ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '128b24d217f95158f23c6679604f1212'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /tmp && npm root -g 2>/dev/null; node -e "console.log(require.resolve('playwright'))" 2>&1 | head -2; npm ls -g pla [K[Kyywright 2>&1 | head -3[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '128b24d217f95158f23c6679604f1212' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '128b24d217f95158f23c6679604f1212'; { cd}]1;{]7420;S;128b24d217f95158f23c6679604f1212
+/usr/local/lib/node_modules
+node:internal/modules/cjs/loader:1386
+  throw err;
+/usr/local/lib
+└── (empty)
+
+
+]7420;E;128b24d217f95158f23c6679604f1212;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp]1;/tmp[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp]1;/tmp[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp]1;/tmp[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '65e80d2982970210353bbd9b0ecbb802'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hmmkdir -p /tmp/e2e && cd /tmp/e2e && npm init -y >/dev/null 2>&1 && timeout 120 npm i playwright-core@1.64.1 --no-audit [K[K[1C --no-fund 2>&1 | tail -3[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '65e80d2982970210353bbd9b0ecbb802' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '65e80d2982970210353bbd9b0ecbb802'; {  -}]1;{]7420;S;65e80d2982970210353bbd9b0ecbb802
+
+added 1 package in 1s
+
+]7420;E;65e80d2982970210353bbd9b0ecbb802;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m in 2s594ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:43 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:44 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'e252ab5ea1274d71b8e351b75fe2e6d9'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /tmp/e2e && node test.mjs 2>&1 | tail -50[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'e252ab5ea1274d71b8e351b75fe2e6d9' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'e252ab5ea1274d71b8e351b75fe2e6d9'; { cd}]1;{]7420;S;e252ab5ea1274d71b8e351b75fe2e6d9
+[2m      - done scrolling[22m
+[2m      - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events[22m
+[2m    - retrying click action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events[22m
+[2m    - retrying click action[22m
+[2m      - waiting 100ms[22m
+[2m    56 × waiting for element to be visible, enabled and stable[22m
+[2m       - element is visible, enabled and stable[22m
+[2m       - scrolling into view if needed[22m
+[2m       - done scrolling[22m
+[2m       - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events[22m
+[2m     - retrying click action[22m
+[2m       - waiting 500ms[22m
+
+    at /tmp/e2e/test.mjs:149:12 {
+  log: [
+    "  - waiting for locator('#toggle-sidebar')",
+    '    - locator resolved to <button type="button" id="toggle-sidebar" aria-label="Toggle sidebar" class="btn btn-ghost icon-btn">…</button>',
+    '  - attempting click action',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events',
+    '    - retrying click action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events',
+    '    - retrying click action',
+    '      - waiting 100ms',
+    '    56 × waiting for element to be visible, enabled and stable',
+    '       - element is visible, enabled and stable',
+    '       - scrolling into view if needed',
+    '       - done scrolling',
+    '       - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events',
+    '     - retrying click action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.22.1
+
+]7420;E;e252ab5ea1274d71b8e351b75fe2e6d9;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:44 [0m[38;2;180;190;254m [0m in 51s798ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:44 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'a361540b515273f5aaa41970872384f4'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001 && node --check public/app.js && ech [K[Koo "syntax OK" && grep -n "setSidebar\|syncSidebar\|body.dataset.sidebar" public/app.js[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'a361540b515273f5aaa41970872384f4' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'a361540b515273f5aaa41970872384f4'; { cd}]1;{]7420;S;a361540b515273f5aaa41970872384f4
+/home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001/public/app.js:1022
+});
+^
+
+SyntaxError: Unexpected token '}'
+[90m    at checkSyntax (node:internal/main/check_syntax:74:5)[39m
+
+Node.js v22.22.1
+
+]7420;E;a361540b515273f5aaa41970872384f4;1
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'fcf805acca3806bcd4f24805e2bab1f6'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001 && node --check public/app.js && ech [K[Koo "syntax OK"; echo "---"; grep -n "setSidebar\|syncSidebar\|el.scrim" public/app.js[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'fcf805acca3806bcd4f24805e2bab1f6' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'fcf805acca3806bcd4f24805e2bab1f6'; { cd}]1;{]7420;S;fcf805acca3806bcd4f24805e2bab1f6
+syntax OK
+---
+381:  if (window.matchMedia('(max-width: 860px)').matches) setSidebar(false);
+947:function setSidebar(open) {
+949:  el.scrim.hidden = !(open && window.matchMedia('(max-width: 860px)').matches);
+952:function syncSidebar() {
+959:  el.scrim.hidden = wide || document.body.dataset.sidebar !== 'open';
+999:  if (window.matchMedia('(max-width: 860px)').matches) setSidebar(false);
+1050:  setSidebar(document.body.dataset.sidebar !== 'open');
+1053:el.closeSidebar.addEventListener('click', () => setSidebar(false));
+1054:el.scrim.addEventListener('click', () => setSidebar(false));
+1083:      setSidebar(false);
+1090:  syncSidebar();
+1108:  el.scrim.hidden = true;
+
+]7420;E;fcf805acca3806bcd4f24805e2bab1f6;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '87951790cc92e825ae5a638309acda35'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 2; curl -s --max-time 5 http://127.0.0.1:3100/api/health\; echo; curl -s --max-time 5 -o /dev/null -w "index %{h [K[Ktttp_code}\n" http://127.0.0.1:3100/[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '87951790cc92e825ae5a638309acda35' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '87951790cc92e825ae5a638309acda35'; {  2}]1;{]7420;S;87951790cc92e825ae5a638309acda35
+{"error":"Unknown API endpoint"}index 200
+
+]7420;E;87951790cc92e825ae5a638309acda35;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m in 2s55ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '16b8dce4ce964876e33a94d5beb90fd1'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001 && grep -n "api/health\|api/models\| [K[Kaapi/chat\|pathname" server.js[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '16b8dce4ce964876e33a94d5beb90fd1' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '16b8dce4ce964876e33a94d5beb90fd1'; { cd}]1;{]7420;S;16b8dce4ce964876e33a94d5beb90fd1
+151:    upstream = await fetch(`${OLLAMA_URL}/api/chat`, {
+211:async function serveStatic(req, res, pathname) {
+214:    relative = decodeURIComponent(pathname);
+252:  const { pathname } = url;
+265:    if (pathname.startsWith('/api/')) {
+266:      if (pathname === '/api/health' && method === 'GET') return void handleHealth(res).catch(fail);
+267:      if (pathname === '/api/models' && method === 'GET') return void handleModels(res).catch(fail);
+268:      if (pathname === '/api/chat' && method === 'POST') return void handleChat(req, res).catch(fail);
+269:      if (pathname === '/api/chat' && method !== 'POST') {
+278:    return void serveStatic(req, res, pathname).catch(fail);
+
+]7420;E;16b8dce4ce964876e33a94d5beb90fd1;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'e5e112c2f47822566020d17e15892e1a'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hffor p in 3000 3001 3002 3003 3004 3100; do b=$(curl -s --max-time 2 "http://127.0.0.1:$p/api/models" | head -c 120); e [K[Kccho "$p => $b"; done[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'e5e112c2f47822566020d17e15892e1a' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'e5e112c2f47822566020d17e15892e1a'; { p }]1;{]7420;S;e5e112c2f47822566020d17e15892e1a
+3000 => <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /api/
+3001 => {"detail":"Not Found"}
+3002 => <!doctype html><html lang=en dir=ltr class="plugin-native plugin-id-default" data-has-hydrated=false><head><meta charset
+3003 => 
+3004 => 
+3100 => {"models":[{"name":"qwen3.5:4b","model":"qwen3.5:4b","size":3324173934,"details":{"parent_model":"model.gguf","format":"
+
+]7420;E;e5e112c2f47822566020d17e15892e1a;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:45 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:46 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'd72a9c9c520c1ac89727bd97bef044a0'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hBB=http://127.0.0.1:3100; for e in /api/health /api/models; do printf "%-14s -> " "$e"; curl -s --max-time 6 "$B$e" | h [K[Keead -c 160; echo; done; echo "--- static ---"; for f in / /app.js /styles.css /favicon.svg; do curl -s -o /dev/null -w " [K[K$$f %{http_code} %{content_type}\n" "$B$f"; done[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'd72a9c9c520c1ac89727bd97bef044a0' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'd72a9c9c520c1ac89727bd97bef044a0'; { B=}]1;{]7420;S;d72a9c9c520c1ac89727bd97bef044a0
+/api/health    -> {"ok":true,"ollama":"http://127.0.0.1:11434","detail":""}
+/api/models    -> {"models":[{"name":"qwen3.5:4b","model":"qwen3.5:4b","size":3324173934,"details":{"parent_model":"model.gguf","format":"gguf","family":"qwen35","families":["qwe
+--- static ---
+/ 200 text/html; charset=utf-8
+/app.js 200 text/javascript; charset=utf-8
+/styles.css 200 text/css; charset=utf-8
+/favicon.svg 200 image/svg+xml
+
+]7420;E;d72a9c9c520c1ac89727bd97bef044a0;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:46 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:46 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:47 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '75bfce042921a873ebfe13da14cf319e'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /tmp/e2e && BASE=http://127.0.0.1:3100 node test.mjs 2>&1 | grep -v "^ *-\|^ *[0-9]* ×\|retrying\|waiting for" | ta [K[Kiil -45[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '75bfce042921a873ebfe13da14cf319e' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '75bfce042921a873ebfe13da14cf319e'; { cd}]1;{]7420;S;75bfce042921a873ebfe13da14cf319e
+
+page.click: Timeout 30000ms exceeded.
+Call log:
+[2m    - locator resolved to <button type="button" id="toggle-sidebar" aria-label="Toggle sidebar" class="btn btn-ghost icon-btn">…</button>[22m
+[2m  - attempting click action[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events[22m
+[2m    - waiting 20ms[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events[22m
+[2m      - waiting 100ms[22m
+[2m       - element is visible, enabled and stable[22m
+[2m       - scrolling into view if needed[22m
+[2m       - done scrolling[22m
+[2m       - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events[22m
+[2m       - waiting 500ms[22m
+
+    at /tmp/e2e/test.mjs:151:12 {
+  log: [
+    '    - locator resolved to <button type="button" id="toggle-sidebar" aria-label="Toggle sidebar" class="btn btn-ghost icon-btn">…</button>',
+    '  - attempting click action',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events',
+    '    - waiting 20ms',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events',
+    '      - waiting 100ms',
+    '       - element is visible, enabled and stable',
+    '       - scrolling into view if needed',
+    '       - done scrolling',
+    '       - <div class="brand">…</div> from <aside id="sidebar" class="sidebar" aria-label="Conversations">…</aside> subtree intercepts pointer events',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.22.1
+
+]7420;E;75bfce042921a873ebfe13da14cf319e;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:48 [0m[38;2;180;190;254m [0m in 57s268ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:48 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:48 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '048a62dfd146e258dd4130a4f039fd7a'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001 && node --check public/app.js && ech [K[Koo "syntax OK" && cd /tmp/e2e && BASE=http://127.0.0.1:3100 node test.mjs 2>&1 | grep -E "^(PASS|FAIL)|passed|FAILED|Erro [K[Krr|TimeoutError" | tail -40[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '048a62dfd146e258dd4130a4f039fd7a' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '048a62dfd146e258dd4130a4f039fd7a'; { cd}]1;{]7420;S;048a62dfd146e258dd4130a4f039fd7a
+syntax OK
+PASS  page title
+PASS  welcome visible
+PASS  suggestion chips
+PASS  model auto-selected  → qwen3.5:4b
+PASS  status connected  → Connected · 1 model
+PASS  think toggle shown for thinking-capable model
+PASS  theme toggles  → dark → light
+PASS  think toggle turns off  → false
+PASS  user message rendered
+PASS  stop button visible while streaming
+PASS  assistant replied  → "PONG"
+PASS  reply finished < 90s  → 1274ms
+PASS  tok/s stat present
+PASS  conversation titled from prompt  → Reply with exactly: PONG
+PASS  user input escaped (no HTML injection)
+PASS  state persisted to localStorage
+PASS  messages persisted  → 4 messages
+PASS  conversation restored after reload
+PASS  messages restored after reload  → 4 msgs
+PASS  Ctrl+K starts new chat
+PASS  conversation deleted
+PASS  code block rendered in <pre><code>  → 1 blocks
+PASS  copy button on code block
+PASS  export produces a .md download  → Reply with exactly PONG.md
+PASS  sidebar hidden on mobile
+PASS  scrim hidden while drawer closed
+PASS  sidebar opens on mobile
+PASS  scrim visible while drawer open
+PASS  close button visible on mobile
+PASS  scrim closes drawer
+PASS  close button closes drawer
+PASS  selecting chat closes drawer
+PASS  sidebar returns on desktop
+PASS  scrim hidden on desktop
+FAIL  no page errors  → reqfail http://127.0.0.1:3100/api/chat net::ERR_ABORTED | reqfail http://127.0.0.1:3100/api/chat net::ERR_ABORTED | reqfail http://127.0.0.1:3100/api/chat net::ERR_ABORTED
+PASS  no console errors
+35/36 passed
+FAILED: no page errors
+
+]7420;E;048a62dfd146e258dd4130a4f039fd7a;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:48 [0m[38;2;180;190;254m [0m in 25s344ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:48 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:50 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '3def3da25af95a9537abe72e4df06d7d'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001 && node --check public/app.js && ech [K[Koo "app.js syntax OK" && node --check server.js && echo "server.js syntax OK"; curl -s --max-time 5 http://127.0.0.1:3100 [K[K//api/health\; echo[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '3def3da25af95a9537abe72e4df06d7d' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '3def3da25af95a9537abe72e4df06d7d'; { cd}]1;{]7420;S;3def3da25af95a9537abe72e4df06d7d
+app.js syntax OK
+server.js syntax OK
+{"error":"Unknown API endpoint"}
+]7420;E;3def3da25af95a9537abe72e4df06d7d;6
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:50 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:50 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:50 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'f918922bd1c62cff199e6aa7cf9cf591'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hssleep 1; echo "--- health ---"; curl -sS --max-time 6 http://127.0.0.1:3100/api/health\; echo; echo "--- models ---";  [K[Kccurl -sS --max-time 6 http://127.0.0.1:3100/api/models | head -c 100; echo; echo "--- index ---"; curl -sS -o /dev/null  [K[K--w "%{http_code}\n" --max-time 6 http://127.0.0.1:3100/[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'f918922bd1c62cff199e6aa7cf9cf591' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'f918922bd1c62cff199e6aa7cf9cf591'; {  1}]1;{]7420;S;f918922bd1c62cff199e6aa7cf9cf591
+--- health ---
+{"error":"Unknown API endpoint"}curl: (6) Could not resolve host: echo
+--- models ---
+{"models":[{"name":"qwen3.5:4b","model":"qwen3.5:4b","size":3324173934,"details":{"parent_model":"mo
+--- index ---
+200
+
+]7420;E;f918922bd1c62cff199e6aa7cf9cf591;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:50 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:50 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:50 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '1b8c00128346f0fc3a085553c9917ba4'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccurl -sS --max-time 6 "http://127.0.0.1:3100/api/health" > /tmp/h.txt 2>&1; printf 'health: '; cat /tmp/h.txt; printf  [K[K''\n'[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '1b8c00128346f0fc3a085553c9917ba4' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '1b8c00128346f0fc3a085553c9917ba4'; {   }]1;{]7420;S;1b8c00128346f0fc3a085553c9917ba4
+health: {"ok":true,"ollama":"http://127.0.0.1:11434","detail":""}
+
+]7420;E;1b8c00128346f0fc3a085553c9917ba4;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:50 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:50 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:50 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' '66e47ee0c289027096d93955fc254477'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /tmp/e2e && BASE=http://127.0.0.1:3100 node test.mjs 2>&1 | grep -E "^(PASS|FAIL)|passed|FAILED|Error:|TimeoutError [K[K"" | tail -45[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' '66e47ee0c289027096d93955fc254477' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' '66e47ee0c289027096d93955fc254477'; { cd}]1;{]7420;S;66e47ee0c289027096d93955fc254477
+PASS  page title
+PASS  welcome visible
+PASS  suggestion chips
+PASS  model auto-selected  → qwen3.5:4b
+PASS  status connected  → Connected · 1 model
+PASS  think toggle shown for thinking-capable model
+PASS  theme toggles  → dark → light
+PASS  think toggle turns off  → false
+PASS  user message rendered
+PASS  stop button visible while streaming
+PASS  assistant replied  → "PONG"
+PASS  reply finished < 90s  → 1509ms
+PASS  tok/s stat present
+PASS  conversation titled from prompt  → Reply with exactly: PONG
+PASS  user input escaped (no HTML injection)
+PASS  state persisted to localStorage
+PASS  messages persisted  → 4 messages
+PASS  conversation restored after reload
+PASS  messages restored after reload  → 4 msgs
+PASS  Ctrl+K starts new chat
+PASS  conversation deleted
+PASS  code block rendered in <pre><code>  → 1 blocks
+PASS  copy button on code block
+PASS  export produces a .md download  → Reply with exactly PONG.md
+PASS  sidebar hidden on mobile
+PASS  scrim hidden while drawer closed
+PASS  sidebar opens on mobile
+PASS  scrim visible while drawer open
+PASS  close button visible on mobile
+PASS  scrim closes drawer
+PASS  close button closes drawer
+PASS  selecting chat closes drawer
+PASS  sidebar returns on desktop
+PASS  scrim hidden on desktop
+PASS  no page errors
+PASS  no console errors
+36/36 passed
+
+]7420;E;66e47ee0c289027096d93955fc254477;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:51 [0m[38;2;180;190;254m [0m in 44s601ms 
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:51 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt NO_ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt NO_ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:/tmp/e2e]1;/tmp/e2e[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m /tmp/e2e [48;2;249;226;175;38;2;250;179;135m[48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:51 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h{{ printf '\033]7420;%s;%s\007\n' 'S' 'e607f2b74487bc221e43a62cbbff195f'; {[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004hccd /home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001 && printf '.DS_Store\nnode_modules/\ [K[Knn' > .gitignore && ls -la && printf '\n--- server still up? ---\n' && curl -sS --max-time 5 -o /dev/null -w "http://127. [K[K00.0.1:3100 -> %{http_code}\n" http://127.0.0.1:3100/[?1l>[?2004l
+[0m[27m[24m[J[90m∙[0m [K[?1h=[?2004h}}; __yaah_ec=$?; printf '\n\033]7420;%s;%s;%d\007\n' 'E' 'e607f2b74487bc221e43a62cbbff195f' "$__yaah_ec"; }[?1l>[?2004l
+]2;{ printf '\033]7420;%s;%s\007\n' 'S' 'e607f2b74487bc221e43a62cbbff195f'; { cd}]1;{]7420;S;e607f2b74487bc221e43a62cbbff195f
+total 40
+drwxrwxrwx 4 jimmy jimmy  4096 Dec  8 17:51 .
+drwxrwxr-x 4 jimmy jimmy  4096 Dec  8 17:29 ..
+-rw-rw-r-- 1 jimmy jimmy    24 Dec  8 17:51 .gitignore
+drwx------ 3 jimmy jimmy  4096 Dec  8 17:30 .yaah
+-rw-r--r-- 1 jimmy jimmy  3097 Dec  8 17:51 README.md
+-rw-r--r-- 1 jimmy jimmy   334 Dec  8 17:34 package.json
+drwxr-xr-x 2 jimmy jimmy  4096 Dec  8 17:37 public
+-rw-r--r-- 1 jimmy jimmy 10911 Dec  8 17:42 server.js
+
+--- server still up? ---
+http://127.0.0.1:3100 -> 200
+
+]7420;E;e607f2b74487bc221e43a62cbbff195f;0
+[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:51 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004hssetopt ALIASES 2>/dev/null[?1l>[?2004l
+]2;setopt ALIASES 2> /dev/null]1;setopt[1m[7m%[27m[1m[0m                                                                                                                        ]2;jimmy@stacey:~/projects/james-burgess/yaah/docs/repos/benchmark/results/yaas-0001]1;..lts/yaas-0001[0m[27m[24m[J
+[38;2;243;139;168m[48;2;243;139;168;38;2;17;17;27m󰕈 jimmy[48;2;250;179;135;38;2;243;139;168m[38;2;17;17;27m …/benchmark/results/yaas-0001 [48;2;249;226;175;38;2;250;179;135m[38;2;17;17;27m  yaas ? [48;2;166;227;161;38;2;249;226;175m[38;2;17;17;27m  v22.22.1 [48;2;116;199;236;38;2;166;227;161m[48;2;180;190;254;38;2;116;199;236m[38;2;17;17;27m  17:51 [0m[38;2;180;190;254m [0m
+[1;38;2;166;227;161m❯[0m [K[?1h=[?2004h
