@@ -1,0 +1,16 @@
+prompts/chat-complex/prompt.txt
+  h_db679823ff3b08 1-15
+prompts/chat-simple/prompt.txt
+  h_db679823ff3b08 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f77fdca4cfb17ee004467826085876c7f850625b",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
