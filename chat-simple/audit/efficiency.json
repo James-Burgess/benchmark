@@ -1,0 +1,49 @@
+{
+  "yaah-dsf-02": {
+    "entrant": "deepseek-v4.1-flash (yaah generalist)",
+    "total_tokens": 5240950,
+    "uncached_input_tokens": 790847,
+    "cached_input_tokens": 4356992,
+    "output_tokens": 93111,
+    "cache_hit_pct": 84.6,
+    "steps": 80,
+    "tool_calls": 89,
+    "wall_time": "39m25s",
+    "human_nudges": 0,
+    "notes": "Single turn; hit 80-step cap on final server restart"
+  },
+  "agy-neon-high": {
+    "entrant": "gemini-4-neon-high (agy -p)",
+    "total_tokens": 2315703,
+    "uncached_input_tokens": 137293,
+    "cached_input_tokens": 2113995,
+    "output_tokens": 64415,
+    "cache_hit_pct": 93.9,
+    "steps": 34,
+    "tool_calls": 66,
+    "wall_time": "11m26s",
+    "human_nudges": 0,
+    "notes": "Single autonomous turn; React 19 + TS + Vite"
+  },
+  "yaas-0001": {
+    "entrant": "deepseek-v4.1-flash (yaah early run)",
+    "total_tokens": null,
+    "cache_hit_pct": null,
+    "wall_time": "33m12s",
+    "human_nudges": 0,
+    "notes": "Recorded before token-usage rollup was added to run metadata"
+  },
+  "yaah-beam-free-01": {
+    "entrant": "beam-contributor (yaah generalist)",
+    "total_tokens": 487828,
+    "uncached_input_tokens": 62775,
+    "cached_input_tokens": 416000,
+    "output_tokens": 9053,
+    "cache_hit_pct": 86.9,
+    "steps": 43,
+    "tool_calls": 40,
+    "wall_time": "5m47s",
+    "human_nudges": 2,
+    "notes": "Required 2 manual 'continue' nudges after early prose-only stops"
+  }
+}

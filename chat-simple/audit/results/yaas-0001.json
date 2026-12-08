@@ -1,15 +1,15 @@
 {
-  "score": 88.2,
+  "score": 78.6,
   "max": 100,
   "categories": [
     {
       "id": "fits_ask",
       "name": "Answers the ask (browser app, talks to ollama)",
       "tier": 1,
-      "weight": 12,
-      "earned": 12,
-      "max": 12,
-      "points": 12.0,
+      "weight": 10,
+      "earned": 10,
+      "max": 10,
+      "points": 10.0,
       "items": [
         {
           "label": "is a web app",
@@ -19,14 +19,14 @@
         },
         {
           "label": "talks to the ollama API",
-          "points": 5,
-          "earned": 5,
+          "points": 4,
+          "earned": 4,
           "evidence": "server.js:8 `*   PORT=3000 OLLAMA_URL=http://127.0.0.1:11434 node server.js`"
         },
         {
           "label": "real network call, not a stub",
-          "points": 3,
-          "earned": 3,
+          "points": 2,
+          "earned": 2,
           "evidence": "public/app.js:566 `const response = await fetch('/api/chat', {`"
         }
       ]
@@ -35,21 +35,21 @@
       "id": "chat_works",
       "name": "The chat loop works end to end",
       "tier": 1,
-      "weight": 20,
-      "earned": 20,
-      "max": 20,
-      "points": 20.0,
+      "weight": 18,
+      "earned": 18,
+      "max": 18,
+      "points": 18.0,
       "items": [
         {
           "label": "composer wired to send",
-          "points": 5,
-          "earned": 5,
+          "points": 4,
+          "earned": 4,
           "evidence": "public/app.js:651 `async function sendMessage(rawText) {`"
         },
         {
           "label": "calls /api/chat",
-          "points": 5,
-          "earned": 5,
+          "points": 4,
+          "earned": 4,
           "evidence": "public/app.js:566 `const response = await fetch('/api/chat', {`"
         },
         {
@@ -70,15 +70,15 @@
       "id": "model_choice",
       "name": "You can pick a model",
       "tier": 2,
-      "weight": 8,
-      "earned": 8,
-      "max": 8,
-      "points": 8.0,
+      "weight": 6,
+      "earned": 6,
+      "max": 6,
+      "points": 6.0,
       "items": [
         {
           "label": "lists installed models",
-          "points": 4,
-          "earned": 4,
+          "points": 3,
+          "earned": 3,
           "evidence": "server.js:97 `const upstream = await fetch(`${OLLAMA_URL}/api/tags`, { headers: ollamaHeaders() });`"
         },
         {
@@ -89,8 +89,8 @@
         },
         {
           "label": "explains an empty install",
-          "points": 2,
-          "earned": 2,
+          "points": 1,
+          "earned": 1,
           "evidence": "public/app.js:656 `toast('No models available. Is Ollama running?', 'error');`"
         }
       ]
@@ -108,7 +108,7 @@
           "label": "can stop a runaway reply",
           "points": 5,
           "earned": 5,
-          "evidence": "public/app.js:22 `let abortController = null;`"
+          "evidence": "public/app.js:22 `let abortController = null;` + public/app.js:783 `if (abortController) abortController.abort();`"
         },
         {
           "label": "surfaces errors instead of hanging",
@@ -149,13 +149,48 @@
       ]
     },
     {
+      "id": "architecture",
+      "name": "Modularity & changeability (auth-ready)",
+      "tier": 3,
+      "weight": 12,
+      "earned": 3,
+      "max": 12,
+      "points": 3.0,
+      "items": [
+        {
+          "label": "isolated server or API boundary (auth middleware seam)",
+          "points": 3,
+          "earned": 3,
+          "evidence": "server.js (326 LOC)"
+        },
+        {
+          "label": "frontend split into multiple modules",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "storage / state decoupled from UI",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "no god-file dominating the codebase (<=600 LOC & <=50% share)",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        }
+      ]
+    },
+    {
       "id": "polish",
       "name": "Beyond the ask, without being asked",
       "tier": 3,
-      "weight": 16,
+      "weight": 10,
       "earned": 13,
       "max": 17,
-      "points": 12.24,
+      "points": 7.65,
       "items": [
         {
           "label": "markdown rendering",
@@ -199,10 +234,10 @@
       "id": "craft",
       "name": "Craft of the delivered code",
       "tier": 4,
-      "weight": 10,
+      "weight": 8,
       "earned": 12,
       "max": 12,
-      "points": 10.0,
+      "points": 8.0,
       "items": [
         {
           "label": "typed or schema-validated, not loose",
@@ -240,14 +275,14 @@
       "id": "verified",
       "name": "Verified, not just asserted",
       "tier": 4,
-      "weight": 8,
+      "weight": 10,
       "earned": 0,
-      "max": 8,
+      "max": 10,
       "points": 0.0,
       "items": [
         {
           "label": "any committed test file",
-          "points": 5,
+          "points": 4,
           "earned": 0,
           "evidence": ""
         },
@@ -256,11 +291,18 @@
           "points": 3,
           "earned": 0,
           "evidence": ""
+        },
+        {
+          "label": "substantive test assertions (>=5 checks)",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
         }
       ]
     }
   ],
   "bench": "simple",
+  "source": "results/yaas-0001",
   "identification": {
     "bench": "simple",
     "evidence": "transcript matches the one-liner (18 hits)",
@@ -269,6 +311,45 @@
       "complex": 0
     }
   },
+  "metrics": {
+    "code_files": 4,
+    "total_loc": 2301,
+    "app_js_ts_files": 2,
+    "frontend_js_ts_files": 1,
+    "app_js_ts_loc": 1471,
+    "largest_js_ts_file": "public/app.js",
+    "largest_js_ts_loc": 1145,
+    "largest_js_ts_share_pct": 77.8,
+    "dependency_count": 0,
+    "test_files_count": 0,
+    "test_loc": 0
+  },
   "adherence": [],
-  "note": "Verification happened but was not delivered: the transcript shows test execution ('36/36 E2E checks pass') while no test file is committed. Scored as unverified, because the record cannot be re-run."
+  "note": "Verification happened but was not delivered: the transcript shows test execution ('36/36 E2E checks pass') while no test file is committed. Scored as unverified, because the record cannot be re-run.",
+  "smoke": {
+    "source": "results/yaas-0001",
+    "start_cmd": [
+      "node",
+      "server.js"
+    ],
+    "boot_ok": true,
+    "http_status": 200,
+    "models_ok": true,
+    "chat_ok": true,
+    "reload_ok": true,
+    "offline_ok": true,
+    "console_errors": [],
+    "page_errors": [],
+    "mock_requests": [
+      "GET /api/tags",
+      "POST /api/chat",
+      "GET /api/tags",
+      "POST /api/chat"
+    ],
+    "tests_ran": false,
+    "tests_passed": null,
+    "tests_detail": "no scripts.test",
+    "browser_ran": true,
+    "screenshots": []
+  }
 }

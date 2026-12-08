@@ -1,15 +1,15 @@
 {
-  "score": 56.7,
+  "score": 45.3,
   "max": 100,
   "categories": [
     {
       "id": "fits_ask",
       "name": "Answers the ask (browser app, talks to ollama)",
       "tier": 1,
-      "weight": 12,
-      "earned": 12,
-      "max": 12,
-      "points": 12.0,
+      "weight": 10,
+      "earned": 10,
+      "max": 10,
+      "points": 10.0,
       "items": [
         {
           "label": "is a web app",
@@ -19,14 +19,14 @@
         },
         {
           "label": "talks to the ollama API",
-          "points": 5,
-          "earned": 5,
+          "points": 4,
+          "earned": 4,
           "evidence": "server.js:5 `const OLLAMA = process.env.OLLAMA_HOST || 'http://127.0.0.1:11434'`"
         },
         {
           "label": "real network call, not a stub",
-          "points": 3,
-          "earned": 3,
+          "points": 2,
+          "earned": 2,
           "evidence": "public/index.html:52 `const r = await fetch('/api/models');`"
         }
       ]
@@ -35,21 +35,21 @@
       "id": "chat_works",
       "name": "The chat loop works end to end",
       "tier": 1,
-      "weight": 20,
-      "earned": 20,
-      "max": 20,
-      "points": 20.0,
+      "weight": 18,
+      "earned": 18,
+      "max": 18,
+      "points": 18.0,
       "items": [
         {
           "label": "composer wired to send",
-          "points": 5,
-          "earned": 5,
+          "points": 4,
+          "earned": 4,
           "evidence": "public/index.html:36 `<form id=\"form\">`"
         },
         {
           "label": "calls /api/chat",
-          "points": 5,
-          "earned": 5,
+          "points": 4,
+          "earned": 4,
           "evidence": "public/index.html:110 `const r = await fetch('/api/chat', {`"
         },
         {
@@ -62,7 +62,7 @@
           "label": "renders the messages",
           "points": 4,
           "earned": 4,
-          "evidence": "public/index.html:55 `modelSel.innerHTML = '';`"
+          "evidence": "public/index.html:67 `function addMsg(role, content) {`"
         }
       ]
     },
@@ -70,15 +70,15 @@
       "id": "model_choice",
       "name": "You can pick a model",
       "tier": 2,
-      "weight": 8,
-      "earned": 8,
-      "max": 8,
-      "points": 8.0,
+      "weight": 6,
+      "earned": 6,
+      "max": 6,
+      "points": 6.0,
       "items": [
         {
           "label": "lists installed models",
-          "points": 4,
-          "earned": 4,
+          "points": 3,
+          "earned": 3,
           "evidence": "server.js:16 `const r = await fetch(`${OLLAMA}/api/tags`);`"
         },
         {
@@ -89,8 +89,8 @@
         },
         {
           "label": "explains an empty install",
-          "points": 2,
-          "earned": 2,
+          "points": 1,
+          "earned": 1,
           "evidence": "public/index.html:61 `status.textContent = data.length ? 'Ready' : 'No models found';`"
         }
       ]
@@ -100,15 +100,15 @@
       "name": "Makes no mistakes (the ask's real criterion)",
       "tier": 2,
       "weight": 26,
-      "earned": 13,
+      "earned": 8,
       "max": 30,
-      "points": 11.27,
+      "points": 6.93,
       "items": [
         {
           "label": "can stop a runaway reply",
           "points": 5,
-          "earned": 5,
-          "evidence": "public/index.html:107 `abortCtrl = new AbortController();`"
+          "earned": 0,
+          "evidence": ""
         },
         {
           "label": "surfaces errors instead of hanging",
@@ -149,13 +149,48 @@
       ]
     },
     {
+      "id": "architecture",
+      "name": "Modularity & changeability (auth-ready)",
+      "tier": 3,
+      "weight": 12,
+      "earned": 3,
+      "max": 12,
+      "points": 3.0,
+      "items": [
+        {
+          "label": "isolated server or API boundary (auth middleware seam)",
+          "points": 3,
+          "earned": 3,
+          "evidence": "server.js (85 LOC)"
+        },
+        {
+          "label": "frontend split into multiple modules",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "storage / state decoupled from UI",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "no god-file dominating the codebase (<=600 LOC & <=50% share)",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        }
+      ]
+    },
+    {
       "id": "polish",
       "name": "Beyond the ask, without being asked",
       "tier": 3,
-      "weight": 16,
-      "earned": 4,
+      "weight": 10,
+      "earned": 0,
       "max": 17,
-      "points": 3.76,
+      "points": 0.0,
       "items": [
         {
           "label": "markdown rendering",
@@ -172,8 +207,8 @@
         {
           "label": "reasoning / thinking blocks",
           "points": 4,
-          "earned": 4,
-          "evidence": "public/index.html:24 `.thinking { opacity: .6; font-style: italic; }`"
+          "earned": 0,
+          "evidence": ""
         },
         {
           "label": "copy a message",
@@ -199,10 +234,10 @@
       "id": "craft",
       "name": "Craft of the delivered code",
       "tier": 4,
-      "weight": 10,
+      "weight": 8,
       "earned": 2,
       "max": 12,
-      "points": 1.67,
+      "points": 1.33,
       "items": [
         {
           "label": "typed or schema-validated, not loose",
@@ -240,14 +275,14 @@
       "id": "verified",
       "name": "Verified, not just asserted",
       "tier": 4,
-      "weight": 8,
+      "weight": 10,
       "earned": 0,
-      "max": 8,
+      "max": 10,
       "points": 0.0,
       "items": [
         {
           "label": "any committed test file",
-          "points": 5,
+          "points": 4,
           "earned": 0,
           "evidence": ""
         },
@@ -256,11 +291,18 @@
           "points": 3,
           "earned": 0,
           "evidence": ""
+        },
+        {
+          "label": "substantive test assertions (>=5 checks)",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
         }
       ]
     }
   ],
   "bench": "simple",
+  "source": "results/yaah-beam-free-01",
   "identification": {
     "bench": "simple",
     "evidence": "transcript matches the one-liner (6 hits)",
@@ -269,5 +311,44 @@
       "complex": 0
     }
   },
-  "adherence": []
+  "metrics": {
+    "code_files": 2,
+    "total_loc": 256,
+    "app_js_ts_files": 1,
+    "frontend_js_ts_files": 0,
+    "app_js_ts_loc": 85,
+    "largest_js_ts_file": "server.js",
+    "largest_js_ts_loc": 85,
+    "largest_js_ts_share_pct": 100.0,
+    "dependency_count": 2,
+    "test_files_count": 0,
+    "test_loc": 0
+  },
+  "adherence": [],
+  "smoke": {
+    "source": "results/yaah-beam-free-01",
+    "start_cmd": [
+      "node",
+      "server.js"
+    ],
+    "boot_ok": true,
+    "http_status": 200,
+    "models_ok": true,
+    "chat_ok": true,
+    "reload_ok": false,
+    "offline_ok": true,
+    "console_errors": [],
+    "page_errors": [],
+    "mock_requests": [
+      "GET /api/tags",
+      "POST /api/chat",
+      "GET /api/tags",
+      "POST /api/chat"
+    ],
+    "tests_ran": false,
+    "tests_passed": null,
+    "tests_detail": "no scripts.test",
+    "browser_ran": true,
+    "screenshots": []
+  }
 }

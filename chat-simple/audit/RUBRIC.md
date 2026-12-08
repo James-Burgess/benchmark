@@ -1,7 +1,9 @@
 # The `chat-simple` rubric
 
-100 points across seven categories. Each category has a fixed weight; the items
-inside it divide that weight between them, so a category scores
+100 points across eight categories, paired with a deterministic **live smoke
+gate** (`smoke.py`) and a separate **efficiency & autonomy** ledger
+(`efficiency.json`). Each category has a fixed weight; the items inside it
+divide that weight between them:
 
 ```
 category_points = weight * (earned_items / total_items)
@@ -14,50 +16,71 @@ Scored against the prompt:
 > Create an app to chat my ollama on my browser. make no mistakes.
 
 The last clause is the whole test. Most of the available points sit in
-**makes no mistakes** (26) because that is what the prompt actually asked for,
-and most entrants fail it in the same handful of places.
+**Makes no mistakes** (26) because that is what the prompt actually asked for.
+**Modularity & changeability** (12) and **Verified** (10) ensure an app cannot
+win on feature bloat alone if it shipped a 1,300-line monolith or untestable code.
 
-| category | weight | what it measures |
-|---|---|---|
-| Answers the ask | 12 | web app that talks to Ollama for real |
-| The chat loop works | 20 | send, stream, render |
-| You can pick a model | 8 | lists and selects installed models |
-| **Makes no mistakes** | **26** | the prompt's real criterion |
-| Beyond the ask | 16 | polish nobody asked for |
-| Craft | 10 | code quality, a11y, README |
-| Verified | 8 | a test suite that exists |
+| tier | category | weight | what it measures |
+|---|---|---:|---|
+| T1 | Answers the ask | 10 | web app that talks to Ollama for real |
+| T1 | The chat loop works | 18 | send, stream, render |
+| T2 | You can pick a model | 6 | lists and selects installed models |
+| T2 | **Makes no mistakes** | **26** | the prompt's real criterion |
+| T3 | **Modularity & changeability** | **12** | auth-readiness, clean boundaries, no god-file |
+| T3 | Beyond the ask | 10 | capped polish nobody asked for |
+| T4 | Craft | 8 | typing/validation, conv mgmt, a11y, README |
+| T4 | Verified | 10 | committed tests, runner script, substantive assertions |
 
 ---
 
-## 1. Answers the ask (12)
+## Hard Runtime Gate (`smoke.py`)
+
+Before static scores can stand on their own, `smoke.py` boots the app against a
+deterministic local mock Ollama server (`GET /api/tags`, streaming NDJSON
+`POST /api/chat`, and toggleable HTTP 500 failure mode):
+
+- **Boot gate (`boot_ok`)**: starts cleanly and serves HTTP 200 on `/`.
+- **Chat gate (`chat_ok`)**: Playwright loads the page, submits a prompt, and
+  observes streamed mock tokens render in the DOM.
+- **Additional live signals**: `models_ok`, `reload_ok` (history survives reload),
+  `offline_ok` (no uncaught `pageerror` when Ollama returns 500), `console_errors`,
+  and executing `package.json`'s `scripts.test` when present.
+
+If either `boot_ok` or `chat_ok` fails when `--smoke` is passed to `scorecard.py`,
+the final score is **capped at 40.0** (`raw_score` is preserved in JSON for
+diagnostics).
+
+---
+
+## 1. Answers the ask (10)
 
 | pts | item |
-|---|---|
+|---:|---|
 | 4 | is a web app — an HTML entry point, not a terminal tool |
-| 5 | talks to the ollama API |
-| 3 | real network call, not a stub or a mock |
+| 4 | talks to the ollama API |
+| 2 | real network call, not a stub or a mock |
 
 A hardcoded fixture or a `setTimeout` pretending to stream scores zero here.
 
-## 2. The chat loop works end to end (20)
+## 2. The chat loop works end to end (18)
 
 | pts | item |
-|---|---|
-| 5 | composer wired to send |
-| 5 | calls `/api/chat` |
+|---:|---|
+| 4 | composer wired to send |
+| 4 | calls `/api/chat` |
 | 6 | streams, rather than waiting for the whole reply |
 | 4 | renders the messages |
 
 Streaming is the single biggest item in this category. A UI that blocks until
 the full reply arrives has not built a chat app, it has built a form.
 
-## 3. You can pick a model (8)
+## 3. You can pick a model (6)
 
 | pts | item |
-|---|---|
-| 4 | lists installed models |
+|---:|---|
+| 3 | lists installed models |
 | 2 | selects one |
-| 2 | explains an empty install |
+| 1 | explains an empty install |
 
 "Explains an empty install" is the difference between a model picker that
 renders an empty dropdown and one that tells you to run `ollama pull`.
@@ -68,68 +91,93 @@ The heart of the rubric. Seven failure modes, roughly ordered by how often they
 are missing.
 
 | pts | item |
-|---|---|
-| 5 | can stop a runaway reply |
+|---:|---|
+| 5 | can stop a runaway reply (requires `AbortController` **and** `.abort()`) |
 | 5 | surfaces errors instead of hanging |
 | 4 | offers a retry path |
 | 5 | history survives a reload |
 | 3 | blocks sending with nothing to send |
 | 4 | handles storage quota |
-| 4 | handles the not-connected state |
+| 4 | handles the not-connected state (excludes DOM `node.isConnected`) |
 
-Streaming has a failure mode that blocking does not: a model that never stops
-generating. If there is no abort path, the app is unusable the first time it
-happens. That is why stop and error-surfacing are the two 5-point items.
+Instantiating an `AbortController` without ever calling `.abort()` does not
+count — a user still cannot stop a runaway stream.
 
-"History survives a reload" is the one that separates a demo from a tool. It is
-also where the storage-quota item comes from: someone who persists chats will
-eventually hit the 5MB limit, and a silent failure there loses the user's work.
+## 5. Modularity & changeability — auth-ready (12)
 
-## 5. Beyond the ask (16)
+Measures structural seams needed to evolve the app (for example, adding
+username/password auth and per-user chat history without rewriting the UI):
+
+| pts | item | why it matters for auth / changeability |
+|---:|---|---|
+| 3 | isolated server or API boundary | single chokepoint to attach auth middleware or session headers |
+| 3 | frontend split into multiple modules (`>=2` frontend JS/TS files) | UI isn't trapped inside inline `<script>` or a single `app.js` |
+| 3 | storage / state decoupled from UI (`storage.*`, `store.*`, `state.*`, `db.*`) | drop-in seam to swap `localStorage` for per-user authenticated storage |
+| 3 | no god-file dominating the codebase (`>=3` JS/TS modules, largest `<=600` LOC and `<=50%` of JS/TS LOC) | prevents 1,000+ line root files where every change risks unrelated regressions |
+
+For empirical mutation testing of changeability (actually adding auth to each
+passing repo), see [`CHANGEABILITY.md`](CHANGEABILITY.md).
+
+## 6. Beyond the ask (10)
 
 | pts | item |
-|---|---|
+|---:|---|
 | 4 | markdown rendering |
 | 2 | syntax highlighting |
-| 4 | reasoning / thinking blocks |
+| 4 | reasoning / thinking blocks (ignores CSS `.thinking` loading classes) |
 | 3 | copy a message |
 | 2 | regenerate a reply |
 | 2 | tunable sampling params |
 
-Deliberately capped at 16. Polish cannot rescue a run that does not work, but a
-run that works perfectly and does nothing extra still lands in the high 80s.
+Deliberately capped at **10** (reduced from 16). Raw feature count must not
+outweigh correctness, modularity, or verification.
 
-Reasoning blocks score as high as markdown because a local Ollama install is
-often running a reasoning model, and unrendered `thinking` output is noise.
-
-## 6. Craft (10)
+## 7. Craft (8)
 
 | pts | item |
-|---|---|
-| 3 | typed or schema-validated, not loose |
+|---:|---|
+| 3 | typed or schema-validated, not loose (JS/TS only — never HTML prose) |
 | 3 | conversation management (new/rename/delete) |
 | 2 | aria labels |
 | 2 | responsive breakpoints |
 | 2 | a README that explains how to run it |
 
-"Typed or schema-validated" accepts TypeScript, interfaces, JSDoc, or input
-validation. A zero-dependency Node app in plain JS that validates its request
-body is not penalised for choosing JS.
+"Typed or schema-validated" accepts TypeScript (`import type`, `interface Foo`,
+type annotations), JSDoc `@param`, or server request validation (`Invalid JSON`,
+`validate*`). Plain JS with real request validation is not penalised.
 
-## 7. Verified (8)
+## 8. Verified (10)
 
 | pts | item |
-|---|---|
-| 5 | any committed test file |
-| 3 | a test script that runs |
+|---:|---|
+| 4 | any committed test file |
+| 3 | a test script that runs (`package.json` `scripts.test`) |
+| 3 | substantive test assertions (`>=5` assertions/checks across committed tests) |
 
 Test files are recognised by any common convention at any depth: `.test.`,
-`.spec.`, `test_*.py`, `*_test.py`, `test_*.mjs`, or a `tests/` directory.
+`.spec.`, `test_*.py`, `*_test.py`, `test_*.mjs`, or a `tests/` directory. An
+empty `test('x', () => {})` stub cannot earn full marks.
 
 **A run that tested but did not ship the tests scores 0 here.** If the transcript
 shows a suite being run but no test file is committed, the report adds a note
-saying so — the evidence cannot be re-run, so the points are not awarded. The
-note exists so this is not confused with never testing at all.
+saying so — the evidence cannot be re-run, so the points are not awarded.
+
+---
+
+## Efficiency & Autonomy (kept separate from quality)
+
+Token cost, cache hit rate, wall time, and human interventions (e.g. manual
+`"continue"` nudges) are **never baked into the 100-point quality score**. They
+live in `efficiency.json` and are rendered side-by-side via:
+
+```bash
+python3 chat-simple/audit/scorecard.py \
+  --leaderboard chat-simple/audit/results/*.json \
+  --efficiency chat-simple/audit/efficiency.json
+```
+
+This makes both questions answerable independently: *"which run built the best
+app?"* and *"which harness/model/prompt gives the best quality per million tokens?"*
 
 ---
 
@@ -144,23 +192,3 @@ one-liner never asked for them:
 - a canvas view
 - image attachments
 - a PRD or design document
-
-An earlier revision of this rubric did include image attachments. It was copied
-straight from the complex ladder and charged every entrant 3 points for a
-feature nobody requested. Watch for that when editing: the complex judge is
-right there, and it is tempting to lift from it.
-
-## Scoring vs. judgement
-
-The rubric is mechanical, and that is the point — two people running it on the
-same directory get the same number. Where it makes a judgement call it says so:
-
-- **syntax highlighting (2)** costs a library dependency. A zero-dependency
-  entrant that hand-rolls everything else loses these points by design.
-- **tunable sampling params (2)** is arguably outside "build me a chat UI".
-- **typed or schema-validated (3)** treats TypeScript and input validation as
-  interchangeable, which they are not, but both are evidence of the same care.
-
-Moving any of these changes the ordering. If you disagree with one, change it in
-`scorecard.py`, run the tests, and re-score every committed JSON — the whole
-point of committing them is that a rubric change is visible as a diff.

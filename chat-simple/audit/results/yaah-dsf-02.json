@@ -1,15 +1,15 @@
 {
-  "score": 94.7,
+  "score": 89.4,
   "max": 100,
   "categories": [
     {
       "id": "fits_ask",
       "name": "Answers the ask (browser app, talks to ollama)",
       "tier": 1,
-      "weight": 12,
-      "earned": 12,
-      "max": 12,
-      "points": 12.0,
+      "weight": 10,
+      "earned": 10,
+      "max": 10,
+      "points": 10.0,
       "items": [
         {
           "label": "is a web app",
@@ -19,14 +19,14 @@
         },
         {
           "label": "talks to the ollama API",
-          "points": 5,
-          "earned": 5,
+          "points": 4,
+          "earned": 4,
           "evidence": "server.js:13 `*   OLLAMA_HOST   (default http://127.0.0.1:11434)`"
         },
         {
           "label": "real network call, not a stub",
-          "points": 3,
-          "earned": 3,
+          "points": 2,
+          "earned": 2,
           "evidence": "public/app.js:656 `const res = await fetch('/api/chat', {`"
         }
       ]
@@ -35,21 +35,21 @@
       "id": "chat_works",
       "name": "The chat loop works end to end",
       "tier": 1,
-      "weight": 20,
-      "earned": 20,
-      "max": 20,
-      "points": 20.0,
+      "weight": 18,
+      "earned": 18,
+      "max": 18,
+      "points": 18.0,
       "items": [
         {
           "label": "composer wired to send",
-          "points": 5,
-          "earned": 5,
+          "points": 4,
+          "earned": 4,
           "evidence": "public/app.js:771 `async function sendMessage(text) {`"
         },
         {
           "label": "calls /api/chat",
-          "points": 5,
-          "earned": 5,
+          "points": 4,
+          "earned": 4,
           "evidence": "public/app.js:656 `const res = await fetch('/api/chat', {`"
         },
         {
@@ -70,15 +70,15 @@
       "id": "model_choice",
       "name": "You can pick a model",
       "tier": 2,
-      "weight": 8,
-      "earned": 8,
-      "max": 8,
-      "points": 8.0,
+      "weight": 6,
+      "earned": 6,
+      "max": 6,
+      "points": 6.0,
       "items": [
         {
           "label": "lists installed models",
-          "points": 4,
-          "earned": 4,
+          "points": 3,
+          "earned": 3,
           "evidence": "server.js:352 `return proxyJson(res, '/api/tags', { method: 'GET' });`"
         },
         {
@@ -89,8 +89,8 @@
         },
         {
           "label": "explains an empty install",
-          "points": 2,
-          "earned": 2,
+          "points": 1,
+          "earned": 1,
           "evidence": "public/app.js:924 `opt.textContent = state.healthy === false ? 'Ollama offline' : 'No models installed';`"
         }
       ]
@@ -108,7 +108,7 @@
           "label": "can stop a runaway reply",
           "points": 5,
           "earned": 5,
-          "evidence": "public/app.js:634 `const controller = new AbortController();`"
+          "evidence": "public/app.js:634 `const controller = new AbortController();` + public/app.js:811 `state.abort.abort();`"
         },
         {
           "label": "surfaces errors instead of hanging",
@@ -144,7 +144,42 @@
           "label": "handles the not-connected state",
           "points": 4,
           "earned": 4,
-          "evidence": "public/app.js:159 `if (!node.isConnected) return;`"
+          "evidence": "public/app.js:632 `setStatus('busy', `${state.model} is responding\u2026`);`"
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "name": "Modularity & changeability (auth-ready)",
+      "tier": 3,
+      "weight": 12,
+      "earned": 6,
+      "max": 12,
+      "points": 6.0,
+      "items": [
+        {
+          "label": "isolated server or API boundary (auth middleware seam)",
+          "points": 3,
+          "earned": 3,
+          "evidence": "server.js (387 LOC)"
+        },
+        {
+          "label": "frontend split into multiple modules",
+          "points": 3,
+          "earned": 3,
+          "evidence": "2 frontend modules (public/app.js, public/markdown.js)"
+        },
+        {
+          "label": "storage / state decoupled from UI",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "no god-file dominating the codebase (<=600 LOC & <=50% share)",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
         }
       ]
     },
@@ -152,10 +187,10 @@
       "id": "polish",
       "name": "Beyond the ask, without being asked",
       "tier": 3,
-      "weight": 16,
+      "weight": 10,
       "earned": 15,
       "max": 17,
-      "points": 14.12,
+      "points": 8.82,
       "items": [
         {
           "label": "markdown rendering",
@@ -199,16 +234,16 @@
       "id": "craft",
       "name": "Craft of the delivered code",
       "tier": 4,
-      "weight": 10,
+      "weight": 8,
       "earned": 12,
       "max": 12,
-      "points": 10.0,
+      "points": 8.0,
       "items": [
         {
           "label": "typed or schema-validated, not loose",
           "points": 3,
           "earned": 3,
-          "evidence": "public/index.html:7 `<meta name=\"description\" content=\"A local chat interface for your Ollama models.\" />`"
+          "evidence": "server.js:238 `return sendJson(res, 400, { error: 'Invalid JSON body' });`"
         },
         {
           "label": "conversation management (new/rename/delete)",
@@ -240,15 +275,15 @@
       "id": "verified",
       "name": "Verified, not just asserted",
       "tier": 4,
-      "weight": 8,
-      "earned": 8,
-      "max": 8,
-      "points": 8.0,
+      "weight": 10,
+      "earned": 10,
+      "max": 10,
+      "points": 10.0,
       "items": [
         {
           "label": "any committed test file",
-          "points": 5,
-          "earned": 5,
+          "points": 4,
+          "earned": 4,
           "evidence": "e2e_test.py"
         },
         {
@@ -256,11 +291,18 @@
           "points": 3,
           "earned": 3,
           "evidence": "package.json scripts.test = \"node test_markdown.mjs\""
+        },
+        {
+          "label": "substantive test assertions (>=5 checks)",
+          "points": 3,
+          "earned": 3,
+          "evidence": "209 assertions across e2e_test.py (147), test_markdown.mjs (62)"
         }
       ]
     }
   ],
   "bench": "simple",
+  "source": "results/yaah-dsf-02",
   "identification": {
     "bench": "simple",
     "evidence": "transcript matches the one-liner (18 hits)",
@@ -269,5 +311,46 @@
       "complex": 0
     }
   },
-  "adherence": []
+  "metrics": {
+    "code_files": 6,
+    "total_loc": 4198,
+    "app_js_ts_files": 3,
+    "frontend_js_ts_files": 2,
+    "app_js_ts_loc": 2034,
+    "largest_js_ts_file": "public/app.js",
+    "largest_js_ts_loc": 1335,
+    "largest_js_ts_share_pct": 65.6,
+    "dependency_count": 0,
+    "test_files_count": 2,
+    "test_loc": 826
+  },
+  "adherence": [],
+  "smoke": {
+    "source": "results/yaah-dsf-02",
+    "start_cmd": [
+      "node",
+      "server.js"
+    ],
+    "boot_ok": true,
+    "http_status": 200,
+    "models_ok": true,
+    "chat_ok": true,
+    "reload_ok": true,
+    "offline_ok": true,
+    "console_errors": [],
+    "page_errors": [],
+    "mock_requests": [
+      "GET /api/version",
+      "GET /api/tags",
+      "POST /api/chat",
+      "GET /api/version",
+      "GET /api/tags",
+      "POST /api/chat"
+    ],
+    "tests_ran": true,
+    "tests_passed": true,
+    "tests_detail": "exit 0: ============================================================ | PASSED: 78   FAILED: 0 | ALL MARKDOWN TESTS PASSED",
+    "browser_ran": true,
+    "screenshots": []
+  }
 }

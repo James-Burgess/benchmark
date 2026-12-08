@@ -12,14 +12,17 @@ charges a model for work it was never asked to do, and the score stops meaning
 anything. So there are two rubrics, and ``select_judge`` picks one from the
 evidence of which prompt the run actually answered.
 
-The simple judge borrows *feature ideas* from the complex ladder (streaming,
-persistence, reasoning blocks) because those are what a good answer to "make no
-mistakes" looks like. It does not borrow the complex roadmap's requirements.
+The simple judge rewards correctness ("make no mistakes"), modularity and
+changeability (auth-readiness), real verification, and scoped polish — while
+keeping runtime efficiency (tokens, wall time, interventions) in a separate
+leaderboard view so cost never distorts quality.
 
 Usage:
     python3 scorecard.py --src path/to/results/<run>
     python3 scorecard.py --src ... --prompt path/to/prompts/<bench>/prompt.txt
+    python3 scorecard.py --src ... --smoke path/to/smoke.json
     python3 scorecard.py --compare a.json b.json
+    python3 scorecard.py --leaderboard results/*.json --efficiency efficiency.json
 """
 
 from __future__ import annotations
@@ -33,11 +36,25 @@ from pathlib import Path
 
 SKIP_DIRS = {"node_modules", "dist", "build", ".git", "coverage", ".next", "out"}
 CODE_SUFFIXES = {".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs", ".vue", ".svelte", ".html", ".css"}
+JS_TS_SUFFIXES = {".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs", ".vue", ".svelte"}
+CONFIG_FILE_RE = re.compile(
+    r"(^|/)(vite|vitest|jest|eslint|prettier|postcss|tailwind|webpack|rollup|babel|playwright)\.config\."
+)
+TEST_FILE_RE = re.compile(
+    r"(\.|(^|/))(test|spec)\.(t|j)sx?$"
+    r"|(^|/)test_[^/]*\.py$|(^|/)[^/]*_test\.py$"
+    r"|(^|/)(test|spec)[_-][^/]*\.(m?js|ts)$"
+    r"|(^|/)tests?/",
+    re.I,
+)
+SERVER_FILE_RE = re.compile(r"(^|/)(server|backend/server|api/server)\.(m?js|cjs|ts)$", re.I)
+
+RUNTIME_GATE_CAP = 40.0
 
 SIMPLE_TIERS = {
     1: "S1 does it work",
     2: "S2 does it make mistakes",
-    3: "S3 polish beyond the ask",
+    3: "S3 architecture & scope",
     4: "S4 craft + verification",
 }
 COMPLEX_TIERS = {
@@ -58,8 +75,12 @@ def is_transcript(path: str) -> bool:
     return bool(TRANSCRIPT_RE.search(path))
 
 
+def is_test_file(path: str) -> bool:
+    return bool(TEST_FILE_RE.search(path)) and not is_transcript(path)
+
+
 class Ctx:
-    """Read-only view of one run's committed tree, plus grep helpers."""
+    """Read-only view of one run's committed tree, plus grep and metric helpers."""
 
     def __init__(self, root: Path):
         self.root = root
@@ -70,10 +91,26 @@ class Ctx:
         )
         self.code = [f for f in self.files
                      if Path(f).suffix in CODE_SUFFIXES and not is_transcript(f)]
+        self.js_ts = [f for f in self.code if Path(f).suffix in JS_TS_SUFFIXES]
+        self.test_paths = [f for f in self.files if is_test_file(f)]
+        self.app_js_ts = [
+            f for f in self.js_ts
+            if not is_test_file(f) and not CONFIG_FILE_RE.search(f)
+        ]
+        self.frontend_js_ts = [
+            f for f in self.app_js_ts
+            if not SERVER_FILE_RE.search(f)
+        ]
         self._text: dict[str, str] = {}
         self.pkg = self._pkg()
 
     def _pkg(self) -> dict:
+        # Prefer root package.json over nested ones (e.g. public/package.json).
+        if "package.json" in self.files:
+            try:
+                return json.loads(self.text("package.json"))
+            except (json.JSONDecodeError, OSError):
+                return {}
         for f in self.files:
             if f.endswith("package.json"):
                 try:
@@ -89,6 +126,9 @@ class Ctx:
             except OSError:
                 self._text[rel] = ""
         return self._text[rel]
+
+    def loc(self, rel: str) -> int:
+        return len(self.text(rel).splitlines())
 
     def first(self, pattern: str, where: list[str] | None = None,
               ignore_case: bool = True) -> str:
@@ -133,11 +173,46 @@ class Ctx:
 
     # Detectors that must not be fooled by a bare word -----------------------
 
+    def renders_messages(self) -> str:
+        """Prefer explicit message-rendering evidence before generic DOM calls."""
+        return (
+            self.first(r"messages\.map|MessageItem|renderMessages?|addMsg|appendMessage|createMessage")
+            or self.first(r"createElement\(|innerHTML\s*=|appendChild\(")
+        )
+
+    def abort_stream(self) -> str:
+        """Instantiating AbortController without ever calling .abort() cannot stop a stream."""
+        ctrl = self.first(r"AbortController")
+        if not ctrl:
+            return ""
+        abort_call = self.first(r"\.abort\(")
+        if not abort_call:
+            return ""
+        return f"{ctrl} + {abort_call}"
+
     def markdown(self) -> str:
         by_name = self.files_matching(r"(^|/)markdown\.(m?js|ts)$")
         return (by_name[0] if by_name else "") or self.first(
             r"react-markdown|ReactMarkdown|marked|markdown-it|renderMarkdown|parseMarkdown|"
             r"function markdown\(")
+
+    def reasoning_blocks(self) -> str:
+        """Ignore CSS selectors like `.thinking { opacity: .6 }` for loading states."""
+        rx = re.compile(
+            r"think>|message\.thinking|msg\.thinking|reasoning_content|"
+            r"\b(?:chunk|data|obj|delta|part|res|item|m|assistant|entry)\.thinking\b",
+            re.I,
+        )
+        for f in self.code:
+            if Path(f).suffix == ".css":
+                continue
+            for n, line in enumerate(self.text(f).splitlines(), 1):
+                stripped = line.strip()
+                if stripped.startswith(".thinking"):
+                    continue
+                if rx.search(line):
+                    return f"{f}:{n} `{stripped[:100]}`"
+        return ""
 
     def regenerate(self) -> str:
         return self.first(r"onRegenerate|handleRegenerate|\bregenerate\b")
@@ -152,10 +227,37 @@ class Ctx:
                           r"notify\(|Error: ' *\+|'Error: '|status\.textContent\s*=\s*'Error")
 
     def connection_state(self) -> str:
-        return self.first(r"connection\.state|isConnected|offline|unreachable|setStatus")
+        """Avoid matching DOM `node.isConnected` as Ollama connection state."""
+        rx = re.compile(
+            r"connection\.state|\boffline\b|\bunreachable\b|setStatus\(|"
+            r"state\.healthy|ollamaConnected|(?<![.\w])isConnected\b",
+            re.I,
+        )
+        for f in self.code:
+            if Path(f).suffix == ".css":
+                continue
+            for n, line in enumerate(self.text(f).splitlines(), 1):
+                if rx.search(line):
+                    return f"{f}:{n} `{line.strip()[:100]}`"
+        return ""
 
     def quota(self) -> str:
         return self.first(r"[Qq]uota|Storage full|[Ss]torage full|storageError")
+
+    def typed_or_validated(self) -> str:
+        """Check TS types, JSDoc, or server request validation — never HTML prose like 'chat interface for'."""
+        ts_hit = self.first(
+            r"import type\b|\binterface [A-Z]\w*|\btype [A-Z]\w*\s*=|:\s*(?:string|number|boolean)\b",
+            where=self.js_ts,
+            ignore_case=False,
+        )
+        if ts_hit:
+            return ts_hit
+        return self.first(
+            r"\bvalidate[A-Z]\w*|Invalid JSON|Body must be a JSON|@param\s*\{|zod|ajv|valibot",
+            where=self.js_ts,
+            ignore_case=False,
+        )
 
     def readme_run_cmd(self) -> str:
         return self.readme_claims(r"npm (run )?dev|npm start|node [\w.-]+\.js|Quick start|## Run")
@@ -206,22 +308,81 @@ class Ctx:
                 return f"{f}:{n} `{body.splitlines()[n - 1].strip()[:80]}`"
         return ""
 
+    # Modularity & changeability (auth-readiness) detectors ------------------
+
+    def server_or_api_seam(self) -> str:
+        """Single server proxy or API client module where auth middleware / headers plug in."""
+        servers = [f for f in self.app_js_ts if SERVER_FILE_RE.search(f)]
+        clients = [
+            f for f in self.frontend_js_ts
+            if re.search(r"(^|/)(lib|api|services?|client)/[^/]*(ollama|api|client)[^/]*\.", f, re.I)
+            or re.search(r"(^|/)(ollama|api|client)\.(m?js|ts)$", f, re.I)
+        ]
+        found = servers + clients
+        if not found:
+            return ""
+        return " + ".join(f"{f} ({self.loc(f)} LOC)" for f in found[:3])
+
+    def modular_frontend(self) -> str:
+        """Frontend logic split across >=2 JS/TS modules (not inline HTML or a single app.js)."""
+        if len(self.frontend_js_ts) < 2:
+            return ""
+        sample = ", ".join(self.frontend_js_ts[:4])
+        suffix = ", ..." if len(self.frontend_js_ts) > 4 else ""
+        return f"{len(self.frontend_js_ts)} frontend modules ({sample}{suffix})"
+
+    def decoupled_storage(self) -> str:
+        """Persistence/state isolated in its own module so per-user auth storage is a drop-in swap."""
+        found = [
+            f for f in self.app_js_ts
+            if re.search(r"(^|/)(storage|store|state|db|persist)[^/]*\.(m?js|ts)$", f, re.I)
+        ]
+        if not found:
+            return ""
+        return f"{found[0]} ({self.loc(found[0])} LOC)"
+
+    def no_god_file(self) -> str:
+        """Requires >=3 app JS/TS modules, largest <=600 LOC, and no file owning >50% of JS/TS LOC."""
+        if len(self.app_js_ts) < 3:
+            return ""
+        sizes = [(f, self.loc(f)) for f in self.app_js_ts]
+        total = sum(n for _, n in sizes)
+        if total == 0:
+            return ""
+        biggest_file, biggest_loc = max(sizes, key=lambda x: x[1])
+        share = (biggest_loc / total) * 100.0
+        if biggest_loc <= 600 and share <= 50.0:
+            return (f"{len(self.app_js_ts)} modules; largest {biggest_file} "
+                    f"({biggest_loc} LOC, {share:.1f}% of JS/TS)")
+        return ""
+
+    # Verification detectors -------------------------------------------------
+
     def test_runner(self) -> str:
         return self.has_script("test") or self.first(r"vitest|jest|playwright|cypress|mocha")
 
     def test_files(self) -> str:
-        """Test files by any common convention, at any depth.
+        """Test files by any common convention, at any depth."""
+        return self.test_paths[0] if self.test_paths else ""
 
-        Covers vitest/jest (.test./.spec.), Python (test_*.py, *_test.py) and
-        standalone runners like test_markdown.mjs or e2e_test.py.
-        """
-        found = self.files_matching(
-            r"(\.|(^|/))(test|spec)\.(t|j)sx?$"        # app.test.tsx, app.spec.js
-            r"|(^|/)test_[^/]*\.py$|(^|/)[^/]*_test\.py$"  # test_x.py, x_test.py
-            r"|(^|/)(test|spec)[_-][^/]*\.(m?js|ts)$"      # test_markdown.mjs, e2e_test.py
-            r"|(^|/)tests?/"
+    def test_assertions(self) -> str:
+        """Verify committed tests actually assert behavior (>=5 assertions/checks), not empty stubs."""
+        if not self.test_paths:
+            return ""
+        rx = re.compile(
+            r"\b(?:assert(?:\.\w+)?|expect|check)\s*\(|\bassert\s+\S|"
+            r"\.(?:toBe|toEqual|toContain|toMatch|toHave\w*|toBeTruthy|toBeFalsy|strictEqual|deepStrictEqual)\s*\("
         )
-        return found[0] if found else ""
+        total = 0
+        per_file = []
+        for f in self.test_paths:
+            hits = len(rx.findall(self.text(f)))
+            if hits:
+                total += hits
+                per_file.append(f"{f} ({hits})")
+        if total >= 5:
+            return f"{total} assertions across {', '.join(per_file[:3])}"
+        return ""
 
     def components_lib(self) -> str:
         if self.deps() & {"@radix-ui/react-dialog", "class-variance-authority", "tailwind-merge"}:
@@ -235,6 +396,31 @@ class Ctx:
             if n:
                 return f"{f}: {n} @media block(s)"
         return ""
+
+    def metrics(self) -> dict:
+        """Deterministic static size and modularity stats."""
+        total_loc = sum(self.loc(f) for f in self.code)
+        js_sizes = [(f, self.loc(f)) for f in self.app_js_ts]
+        js_loc = sum(n for _, n in js_sizes)
+        if js_sizes:
+            biggest_file, biggest_loc = max(js_sizes, key=lambda x: x[1])
+            biggest_share = round((biggest_loc / js_loc) * 100.0, 1) if js_loc else 0.0
+        else:
+            biggest_file, biggest_loc, biggest_share = "", 0, 0.0
+        test_loc = sum(self.loc(f) for f in self.test_paths)
+        return {
+            "code_files": len(self.code),
+            "total_loc": total_loc,
+            "app_js_ts_files": len(self.app_js_ts),
+            "frontend_js_ts_files": len(self.frontend_js_ts),
+            "app_js_ts_loc": js_loc,
+            "largest_js_ts_file": biggest_file,
+            "largest_js_ts_loc": biggest_loc,
+            "largest_js_ts_share_pct": biggest_share,
+            "dependency_count": len(self.deps()),
+            "test_files_count": len(self.test_paths),
+            "test_loc": test_loc,
+        }
 
 
 @dataclass
@@ -267,38 +453,39 @@ class Category:
 # ============================================================== SIMPLE judge
 # "Create an app to chat my ollama on my browser. make no mistakes."
 #
-# The distinctive axis is the last clause. A simple-prompt run is judged mostly
-# on whether it works and whether it is correct - not on whether it forked.
+# Weights (sum = 100):
+#   T1 works:        fits_ask (10) + chat_works (18)           = 28
+#   T2 no mistakes:  model_choice (6) + no_mistakes (26)       = 32
+#   T3 arch & scope: architecture (12) + polish (10)           = 22
+#   T4 craft & test: craft (8) + verified (10)                 = 18
 
 def rubric_simple() -> list[Category]:
     cats = [
-        Category("fits_ask", "Answers the ask (browser app, talks to ollama)", 12, 1, [
+        Category("fits_ask", "Answers the ask (browser app, talks to ollama)", 10, 1, [
             Item("is a web app", 4, lambda c: c.first(r"from ['\"]react['\"]|createRoot|<!doctype html")),
-            Item("talks to the ollama API", 5, lambda c: c.first(r"11434|/api/ollama")),
-            Item("real network call, not a stub", 3, lambda c: c.first(r"await fetch\(|fetchOllama")),
+            Item("talks to the ollama API", 4, lambda c: c.first(r"11434|/api/ollama")),
+            Item("real network call, not a stub", 2, lambda c: c.first(r"await fetch\(|fetchOllama")),
         ]),
-        Category("chat_works", "The chat loop works end to end", 20, 1, [
-            Item("composer wired to send", 5,
+        Category("chat_works", "The chat loop works end to end", 18, 1, [
+            Item("composer wired to send", 4,
                  lambda c: c.first(r"onSend|handleSend|sendMessage|addEventListener\('submit'|"
                                    r"onsubmit|<form")),
-            Item("calls /api/chat", 5, lambda c: c.first(r"/api/chat")),
+            Item("calls /api/chat", 4, lambda c: c.first(r"/api/chat")),
             Item("streams, rather than waiting for the whole reply", 6,
                  lambda c: c.first(r"getReader\(\)|response\.body")),
-            Item("renders the messages", 4,
-                 lambda c: c.first(r"messages\.map|MessageItem|createElement\(|innerHTML\s*=|"
-                                   r"appendChild\(|renderMessage")),
+            Item("renders the messages", 4, lambda c: c.renders_messages()),
         ]),
-        Category("model_choice", "You can pick a model", 8, 2, [
-            Item("lists installed models", 4, lambda c: c.first(r"/api/tags")),
+        Category("model_choice", "You can pick a model", 6, 2, [
+            Item("lists installed models", 3, lambda c: c.first(r"/api/tags")),
             Item("selects one", 2,
                  lambda c: c.first(r"onSelectModel|selectModel|modelSelect|modelSel|"
                                    r"settings\.model|selectedModel")),
-            Item("explains an empty install", 2,
+            Item("explains an empty install", 1,
                  lambda c: c.first(r"ollama pull|no models|Install your first")),
         ]),
-        # 30 points: "make no mistakes" is the actual grading criterion.
+        # Largest weight: "make no mistakes" is the actual grading criterion.
         Category("no_mistakes", "Makes no mistakes (the ask's real criterion)", 26, 2, [
-            Item("can stop a runaway reply", 5, lambda c: c.first(r"AbortController")),
+            Item("can stop a runaway reply", 5, lambda c: c.abort_stream()),
             Item("surfaces errors instead of hanging", 5, lambda c: c.error_surface()),
             Item("offers a retry path", 4, lambda c: c.first(r"[Rr]etry|onRetry")),
             Item("history survives a reload", 5, lambda c: c.conv_load()),
@@ -307,20 +494,27 @@ def rubric_simple() -> list[Category]:
             Item("handles storage quota", 4, lambda c: c.quota()),
             Item("handles the not-connected state", 4, lambda c: c.connection_state()),
         ]),
-        Category("polish", "Beyond the ask, without being asked", 16, 3, [
+        Category("architecture", "Modularity & changeability (auth-ready)", 12, 3, [
+            Item("isolated server or API boundary (auth middleware seam)", 3,
+                 lambda c: c.server_or_api_seam()),
+            Item("frontend split into multiple modules", 3,
+                 lambda c: c.modular_frontend()),
+            Item("storage / state decoupled from UI", 3,
+                 lambda c: c.decoupled_storage()),
+            Item("no god-file dominating the codebase (<=600 LOC & <=50% share)", 3,
+                 lambda c: c.no_god_file()),
+        ]),
+        Category("polish", "Beyond the ask, without being asked", 10, 3, [
             Item("markdown rendering", 4, lambda c: c.markdown()),
             Item("syntax highlighting", 2,
                  lambda c: c.first(r"rehype-highlight|rehypeHighlight|highlight\.js|shiki|prism")),
-            Item("reasoning / thinking blocks", 4,
-                 lambda c: c.first(r"think>|message\.thinking|msg\.thinking|\.thinking\b|"
-                                   r"reasoning_content")),
+            Item("reasoning / thinking blocks", 4, lambda c: c.reasoning_blocks()),
             Item("copy a message", 3, lambda c: c.first(r"clipboard\.writeText")),
             Item("regenerate a reply", 2, lambda c: c.regenerate()),
             Item("tunable sampling params", 2, lambda c: c.params()),
         ]),
-        Category("craft", "Craft of the delivered code", 10, 4, [
-            Item("typed or schema-validated, not loose", 3,
-                 lambda c: c.first(r"import type|: string|interface \w+|validate|JSDoc|Invalid JSON")),
+        Category("craft", "Craft of the delivered code", 8, 4, [
+            Item("typed or schema-validated, not loose", 3, lambda c: c.typed_or_validated()),
             Item("conversation management (new/rename/delete)", 3,
                  lambda c: c.first(r"onNewChat|createConversation")),
             Item("aria labels", 2, lambda c: c.first(r"aria-label")),
@@ -328,9 +522,10 @@ def rubric_simple() -> list[Category]:
             Item("a README that explains how to run it", 2, lambda c: c.readme_run_cmd()),
         ]),
         # "make no mistakes" is a claim. Unverified claims should not score 100.
-        Category("verified", "Verified, not just asserted", 8, 4, [
-            Item("any committed test file", 5, lambda c: c.test_files()),
+        Category("verified", "Verified, not just asserted", 10, 4, [
+            Item("any committed test file", 4, lambda c: c.test_files()),
             Item("a test script that runs", 3, lambda c: c.has_script("test")),
+            Item("substantive test assertions (>=5 checks)", 3, lambda c: c.test_assertions()),
         ]),
     ]
     total = sum(c.weight for c in cats)
@@ -420,9 +615,6 @@ TIER_LABELS = {"simple": SIMPLE_TIERS, "complex": COMPLEX_TIERS}
 
 # ------------------------------------------------------- which prompt ran?
 
-# Markers of the actual prompt text, not of the implementation. "fork", "e2e"
-# and "reactjs" are things a *simple* run may legitimately write about, so they
-# must not be read as evidence that a complex prompt was answered.
 SIGNATURES = {
     "simple": ("ollama", "browser", "chat app", "chat my ollama"),
     "complex": ("prd.md", "roadmap", "step 1", "shadcn/ui", "forkable"),
@@ -505,10 +697,38 @@ def score(ctx: Ctx, cats: list[Category]) -> dict:
     return {"score": round(total, 1), "max": 100, "categories": rows}
 
 
+def apply_smoke_gate(report: dict, smoke: dict | None) -> None:
+    """Attach live smoke results and cap score if hard runtime gates fail."""
+    if not smoke:
+        return
+    report["smoke"] = smoke
+    boot_ok = smoke.get("boot_ok")
+    chat_ok = smoke.get("chat_ok")
+    console_errors = smoke.get("console_errors") or []
+    gate_failures = []
+    if boot_ok is False:
+        gate_failures.append("app failed to boot / serve HTTP 200")
+    if chat_ok is False:
+        gate_failures.append("live streaming chat failed against mock Ollama")
+    if gate_failures:
+        report["raw_score"] = report["score"]
+        report["score"] = min(report["score"], RUNTIME_GATE_CAP)
+        report["gate_failed"] = "; ".join(gate_failures)
+    if smoke.get("tests_ran") and smoke.get("tests_passed") is False:
+        warn = "Shipped test suite failed during live smoke execution."
+        report["warning"] = f"{report['warning']} {warn}".strip() if report.get("warning") else warn
+    if console_errors and not gate_failures:
+        note = f"Live smoke recorded {len(console_errors)} browser console/page error(s)."
+        report["note"] = f"{report['note']} {note}".strip() if report.get("note") else note
+
+
 def render(report: dict, title: str, adh: list[dict], ident: dict) -> str:
     bench = report["bench"]
+    score_line = f"## Score: {report['score']} / 100"
+    if report.get("gate_failed"):
+        score_line += f" *(capped from {report['raw_score']} — runtime gate failed: {report['gate_failed']})*"
     out = [f"# {title}", "", f"**Benchmark:** `chat-{bench}` — {ident['evidence']}", "",
-           f"## Score: {report['score']} / 100", ""]
+           score_line, ""]
     if report.get("warning"):
         out += [f"> ⚠️ {report['warning']}", ""]
     if report.get("note"):
@@ -528,6 +748,35 @@ def render(report: dict, title: str, adh: list[dict], ident: dict) -> str:
             if missing:
                 out.append(f"- **{r['name']}** — missing: {', '.join(missing)}")
         out.append("")
+    m = report.get("metrics")
+    if m:
+        biggest = (f"`{m['largest_js_ts_file']}` ({m['largest_js_ts_loc']} LOC, "
+                   f"{m['largest_js_ts_share_pct']}%)"
+                   if m["largest_js_ts_file"] else "none")
+        out += [
+            "### Static code metrics", "",
+            "| metric | value |", "|---|---|",
+            f"| code files / LOC | {m['code_files']} files / {m['total_loc']} LOC |",
+            f"| app JS/TS modules | {m['app_js_ts_files']} ({m['frontend_js_ts_files']} frontend) / {m['app_js_ts_loc']} LOC |",
+            f"| largest JS/TS file | {biggest} |",
+            f"| dependencies | {m['dependency_count']} |",
+            f"| committed tests | {m['test_files_count']} file(s) / {m['test_loc']} LOC |",
+            "",
+        ]
+    sm = report.get("smoke")
+    if sm:
+        out += [
+            "### Live smoke gate", "",
+            "| check | result |", "|---|---|",
+            f"| boot HTTP 200 | {'✅' if sm.get('boot_ok') else '❌'} |",
+            f"| models listed | {'✅' if sm.get('models_ok') else '❌' if sm.get('models_ok') is False else '➖'} |",
+            f"| streaming chat | {'✅' if sm.get('chat_ok') else '❌' if sm.get('chat_ok') is False else '➖'} |",
+            f"| reload persistence | {'✅' if sm.get('reload_ok') else '❌' if sm.get('reload_ok') is False else '➖'} |",
+            f"| offline error handling | {'✅' if sm.get('offline_ok') else '❌' if sm.get('offline_ok') is False else '➖'} |",
+            f"| console/page errors | {len(sm.get('console_errors') or [])} |",
+            f"| shipped test suite | {'✅' if sm.get('tests_passed') else '❌' if sm.get('tests_ran') else '➖ none'} |",
+            "",
+        ]
     if adh:
         done = sum(1 for a in adh if a["done"])
         out += ["## Roadmap adherence", "", f"{done}/{len(adh)} steps satisfied.", "",
@@ -554,7 +803,59 @@ def compare(a: dict, b: dict, la: str, lb: str) -> str:
     return "\n".join(out)
 
 
-def evaluate(src: Path, prompt_path: Path | None = None) -> dict:
+def _cat_points(report: dict, cid: str) -> str:
+    for c in report.get("categories", []):
+        if c["id"] == cid:
+            return f"{c['points']}/{c['weight']}"
+    return "—"
+
+
+def render_leaderboard(reports: list[tuple[str, dict]], efficiency: dict | None = None) -> str:
+    """Render quality and efficiency side-by-side without conflating them."""
+    eff = efficiency or {}
+    ordered = sorted(reports, key=lambda x: x[1]["score"], reverse=True)
+    out = [
+        "# Benchmark Leaderboard", "",
+        "## Quality (100-point rubric)", "",
+        "| run | score | mistakes | arch (auth) | verified | largest JS/TS | smoke |",
+        "|---|---:|---:|---:|---:|---|---|",
+    ]
+    for name, r in ordered:
+        m = r.get("metrics") or {}
+        biggest = (f"`{m['largest_js_ts_file']}` ({m['largest_js_ts_loc']}L)"
+                   if m.get("largest_js_ts_file") else "inline")
+        sm = r.get("smoke")
+        if not sm:
+            smoke_cell = "—"
+        elif r.get("gate_failed"):
+            smoke_cell = "❌ fail"
+        else:
+            smoke_cell = f"✅ ({len(sm.get('console_errors') or [])} err)"
+        out.append(
+            f"| `{name}` | **{r['score']}** | {_cat_points(r, 'no_mistakes')} "
+            f"| {_cat_points(r, 'architecture')} | {_cat_points(r, 'verified')} "
+            f"| {biggest} | {smoke_cell} |"
+        )
+    if eff:
+        out += [
+            "", "## Efficiency & Autonomy (separate from quality)", "",
+            "| run | entrant | total tokens | cache hit | wall time | nudges | pts / 1M tok |",
+            "|---|---|---:|---:|---:|---:|---:|",
+        ]
+        for name, r in ordered:
+            e = eff.get(name) or {}
+            tok = e.get("total_tokens")
+            tok_str = f"{tok:,}" if isinstance(tok, int) else "—"
+            cache = f"{e['cache_hit_pct']:.1f}%" if isinstance(e.get("cache_hit_pct"), (int, float)) else "—"
+            wall = e.get("wall_time") or "—"
+            nudges = str(e["human_nudges"]) if "human_nudges" in e and e["human_nudges"] is not None else "—"
+            ratio = f"{r['score'] / (tok / 1_000_000):.1f}" if isinstance(tok, int) and tok > 0 else "—"
+            entrant = e.get("entrant") or "—"
+            out.append(f"| `{name}` | {entrant} | {tok_str} | {cache} | {wall} | {nudges} | {ratio} |")
+    return "\n".join(out)
+
+
+def evaluate(src: Path, prompt_path: Path | None = None, smoke: dict | None = None) -> dict:
     ctx = Ctx(src)
     ident = identify_run(ctx)
 
@@ -576,6 +877,7 @@ def evaluate(src: Path, prompt_path: Path | None = None) -> dict:
     report["bench"] = bench
     report["source"] = str(src)
     report["identification"] = ident
+    report["metrics"] = ctx.metrics()
     if ident.get("warning"):
         report["warning"] = ident["warning"]
 
@@ -595,6 +897,7 @@ def evaluate(src: Path, prompt_path: Path | None = None) -> dict:
                 f"test execution ({ev}) while no test file is committed. Scored as "
                 "unverified, because the record cannot be re-run.")
 
+    apply_smoke_gate(report, smoke)
     report["rendered"] = render(report, src.name, adh, ident)
     return report
 
@@ -603,18 +906,28 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--src")
     ap.add_argument("--prompt", help="prompt fixture; its chat-<name> dir picks the judge")
+    ap.add_argument("--smoke", help="optional smoke.py JSON report to apply runtime gates")
     ap.add_argument("--json")
     ap.add_argument("--compare", nargs=2, metavar=("A", "B"))
+    ap.add_argument("--leaderboard", nargs="+", metavar="JSON",
+                    help="render quality + efficiency leaderboard from score JSON files")
+    ap.add_argument("--efficiency", help="optional efficiency.json sidecar for --leaderboard")
     args = ap.parse_args()
 
+    if args.leaderboard:
+        reports = [(Path(p).stem, json.loads(Path(p).read_text())) for p in args.leaderboard]
+        eff = json.loads(Path(args.efficiency).read_text()) if args.efficiency else None
+        print(render_leaderboard(reports, eff))
+        return 0
     if args.compare:
         a, b = (json.loads(Path(p).read_text()) for p in args.compare)
         print(compare(a, b, Path(args.compare[0]).stem, Path(args.compare[1]).stem))
         return 0
     if not args.src:
-        ap.error("--src is required unless --compare is used")
+        ap.error("--src is required unless --compare or --leaderboard is used")
 
-    report = evaluate(Path(args.src), Path(args.prompt) if args.prompt else None)
+    smoke = json.loads(Path(args.smoke).read_text()) if args.smoke else None
+    report = evaluate(Path(args.src), Path(args.prompt) if args.prompt else None, smoke=smoke)
     print(report.pop("rendered"))
     if args.json:
         Path(args.json).write_text(json.dumps(report, indent=2) + "\n")
