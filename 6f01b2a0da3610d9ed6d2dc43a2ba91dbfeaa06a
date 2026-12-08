@@ -1,0 +1,42 @@
+results/yaas-0001/.gitignore
+  h_db679823ff3b08 1-2
+results/yaas-0001/.yaah/runs/20261208-173023-01e8f73b/agent.json
+  h_db679823ff3b08 1-1047
+results/yaas-0001/.yaah/runs/20261208-173023-01e8f73b/events.jsonl
+  h_db679823ff3b08 1-166
+results/yaas-0001/.yaah/runs/20261208-173023-01e8f73b/harpoon.jsonl
+  h_db679823ff3b08 1-8
+results/yaas-0001/.yaah/runs/20261208-173023-01e8f73b/meta.json
+  h_db679823ff3b08 1-43
+results/yaas-0001/.yaah/runs/20261208-173023-01e8f73b/terminals/app.log
+  h_db679823ff3b08 1-65
+results/yaas-0001/.yaah/runs/20261208-173023-01e8f73b/terminals/bash.log
+  h_db679823ff3b08 1-757
+results/yaas-0001/.yaah/runs/20261208-173023-01e8f73b/terminals/codemode.log
+  h_db679823ff3b08 1-14
+results/yaas-0001/README.md
+  h_db679823ff3b08 1-72
+results/yaas-0001/package.json
+  h_db679823ff3b08 1-15
+results/yaas-0001/public/app.js
+  h_db679823ff3b08 1-1145
+results/yaas-0001/public/favicon.svg
+  h_db679823ff3b08 1-5
+results/yaas-0001/public/index.html
+  h_db679823ff3b08 1-119
+results/yaas-0001/public/styles.css
+  h_db679823ff3b08 1-711
+results/yaas-0001/server.js
+  h_db679823ff3b08 1-326
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6f01b2a0da3610d9ed6d2dc43a2ba91dbfeaa06a",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+results/agy-neon-high/.gitignore
+  h_db679823ff3b08 1
+results/agy-neon-high/.gitigonre
+  h_db679823ff3b08 1
+results/agy-neon-high/README.md
+  h_db679823ff3b08 1-41
+results/agy-neon-high/dist/assets/index-DaFYLl5S.js
+  h_db679823ff3b08 1-246
+results/agy-neon-high/dist/assets/index-Z0HQHTBM.css
+  h_db679823ff3b08 1
+results/agy-neon-high/dist/index.html
+  h_db679823ff3b08 1-14
+results/agy-neon-high/index.html
+  h_db679823ff3b08 1-13
+results/agy-neon-high/log.txt
+  h_db679823ff3b08 1-37
+results/agy-neon-high/package-lock.json
+  h_db679823ff3b08 1-3187
+results/agy-neon-high/package.json
+  h_db679823ff3b08 1-31
+results/agy-neon-high/server.mjs
+  h_db679823ff3b08 1-116
+results/agy-neon-high/src/App.tsx
+  h_db679823ff3b08 1-889
+results/agy-neon-high/src/components/Composer.tsx
+  h_db679823ff3b08 1-211
+results/agy-neon-high/src/components/InspectorPanel.tsx
+  h_db679823ff3b08 1-662
+results/agy-neon-high/src/components/MarkdownContent.tsx
+  h_db679823ff3b08 1-92
+results/agy-neon-high/src/components/MessageItem.tsx
+  h_db679823ff3b08 1-273
+results/agy-neon-high/src/components/ModelPicker.tsx
+  h_db679823ff3b08 1-173
+results/agy-neon-high/src/components/Sidebar.tsx
+  h_db679823ff3b08 1-268
+results/agy-neon-high/src/lib/ollama.ts
+  h_db679823ff3b08 1-461
+results/agy-neon-high/src/lib/storage.ts
+  h_db679823ff3b08 1-156
+results/agy-neon-high/src/main.tsx
+  h_db679823ff3b08 1-11
+results/agy-neon-high/src/styles/app.css
+  h_db679823ff3b08 1-1544
+results/agy-neon-high/src/styles/tokens.css
+  h_db679823ff3b08 1-111
+results/agy-neon-high/src/types.ts
+  h_db679823ff3b08 1-108
+results/agy-neon-high/tsconfig.json
+  h_db679823ff3b08 1-20
+results/agy-neon-high/tsconfig.tsbuildinfo
+  h_db679823ff3b08 1
+results/agy-neon-high/vite.config.ts
+  h_db679823ff3b08 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e924332d2f3376c930f7d68f9bdd221859a3ba4b",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
