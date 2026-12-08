@@ -1,0 +1,273 @@
+{
+  "score": 92.0,
+  "max": 100,
+  "categories": [
+    {
+      "id": "fits_ask",
+      "name": "Answers the ask (browser app, talks to ollama)",
+      "tier": 1,
+      "weight": 12,
+      "earned": 12,
+      "max": 12,
+      "points": 12.0,
+      "items": [
+        {
+          "label": "is a web app",
+          "points": 4,
+          "earned": 4,
+          "evidence": "index.html:1 `<!doctype html>`"
+        },
+        {
+          "label": "talks to the ollama API",
+          "points": 5,
+          "earned": 5,
+          "evidence": "server.mjs:11 `const OLLAMA_HOST = (process.env.OLLAMA_HOST || 'http://127.0.0.1:11434').replace(/\\/+$/, '');`"
+        },
+        {
+          "label": "real network call, not a stub",
+          "points": 3,
+          "earned": 3,
+          "evidence": "src/lib/ollama.ts:40 `async function fetchOllama(`"
+        }
+      ]
+    },
+    {
+      "id": "chat_works",
+      "name": "The chat loop works end to end",
+      "tier": 1,
+      "weight": 20,
+      "earned": 20,
+      "max": 20,
+      "points": 20.0,
+      "items": [
+        {
+          "label": "composer wired to send",
+          "points": 5,
+          "earned": 5,
+          "evidence": "src/App.tsx:366 `const sendMessage = useCallback(`"
+        },
+        {
+          "label": "calls /api/chat",
+          "points": 5,
+          "earned": 5,
+          "evidence": "src/lib/ollama.ts:240 `const response = await fetchOllama(config, '/api/chat', {`"
+        },
+        {
+          "label": "streams, rather than waiting for the whole reply",
+          "points": 6,
+          "earned": 6,
+          "evidence": "src/lib/ollama.ts:247 `if (!response.body) {`"
+        },
+        {
+          "label": "renders the messages",
+          "points": 4,
+          "earned": 4,
+          "evidence": "src/App.tsx:42 `import { MessageItem } from './components/MessageItem';`"
+        }
+      ]
+    },
+    {
+      "id": "model_choice",
+      "name": "You can pick a model",
+      "tier": 2,
+      "weight": 8,
+      "earned": 8,
+      "max": 8,
+      "points": 8.0,
+      "items": [
+        {
+          "label": "lists installed models",
+          "points": 4,
+          "earned": 4,
+          "evidence": "src/lib/ollama.ts:113 `const tagsRes = await fetchOllama(config, '/api/tags', { signal });`"
+        },
+        {
+          "label": "selects one",
+          "points": 2,
+          "earned": 2,
+          "evidence": "src/App.tsx:506 `const handleSelectModel = useCallback(`"
+        },
+        {
+          "label": "explains an empty install",
+          "points": 2,
+          "earned": 2,
+          "evidence": "src/App.tsx:709 `: 'Ollama is connected, but no models are installed yet. Pull a model from the Ollama panel to start`"
+        }
+      ]
+    },
+    {
+      "id": "no_mistakes",
+      "name": "Makes no mistakes (the ask's real criterion)",
+      "tier": 2,
+      "weight": 26,
+      "earned": 30,
+      "max": 30,
+      "points": 26.0,
+      "items": [
+        {
+          "label": "can stop a runaway reply",
+          "points": 5,
+          "earned": 5,
+          "evidence": "src/App.tsx:124 `const chatAbortRef = useRef<AbortController | null>(null);`"
+        },
+        {
+          "label": "surfaces errors instead of hanging",
+          "points": 5,
+          "earned": 5,
+          "evidence": "src/App.tsx:22 `OllamaError,`"
+        },
+        {
+          "label": "offers a retry path",
+          "points": 4,
+          "earned": 4,
+          "evidence": "src/App.tsx:680 `Retry`"
+        },
+        {
+          "label": "history survives a reload",
+          "points": 5,
+          "earned": 5,
+          "evidence": "src/App.tsx:34 `loadConversations,`"
+        },
+        {
+          "label": "blocks sending with nothing to send",
+          "points": 3,
+          "earned": 3,
+          "evidence": "src/App.tsx:370 `if (!text && imgs.length === 0) return;`"
+        },
+        {
+          "label": "handles storage quota",
+          "points": 4,
+          "earned": 4,
+          "evidence": "src/lib/storage.ts:54 `// Ignore storage quota errors`"
+        },
+        {
+          "label": "handles the not-connected state",
+          "points": 4,
+          "earned": 4,
+          "evidence": "src/App.tsx:580 `const canChat = connection.state === 'connected' && hasModel;`"
+        }
+      ]
+    },
+    {
+      "id": "polish",
+      "name": "Beyond the ask, without being asked",
+      "tier": 3,
+      "weight": 16,
+      "earned": 17,
+      "max": 17,
+      "points": 16.0,
+      "items": [
+        {
+          "label": "markdown rendering",
+          "points": 4,
+          "earned": 4,
+          "evidence": "src/components/MarkdownContent.tsx:2 `import ReactMarkdown from 'react-markdown';`"
+        },
+        {
+          "label": "syntax highlighting",
+          "points": 2,
+          "earned": 2,
+          "evidence": "src/components/MarkdownContent.tsx:4 `import rehypeHighlight from 'rehype-highlight';`"
+        },
+        {
+          "label": "reasoning / thinking blocks",
+          "points": 4,
+          "earned": 4,
+          "evidence": "src/components/MessageItem.tsx:173 `{message.thinking && (`"
+        },
+        {
+          "label": "copy a message",
+          "points": 3,
+          "earned": 3,
+          "evidence": "src/App.tsx:801 `void navigator.clipboard.writeText(text).catch(() => {});`"
+        },
+        {
+          "label": "regenerate a reply",
+          "points": 2,
+          "earned": 2,
+          "evidence": "src/App.tsx:453 `const handleRegenerate = useCallback(`"
+        },
+        {
+          "label": "tunable sampling params",
+          "points": 2,
+          "earned": 2,
+          "evidence": "src/components/InspectorPanel.tsx:227 `<span className=\"field-value\">{conversation.options.temperature.toFixed(2)}</span>`"
+        }
+      ]
+    },
+    {
+      "id": "craft",
+      "name": "Craft of the delivered code",
+      "tier": 4,
+      "weight": 10,
+      "earned": 12,
+      "max": 12,
+      "points": 10.0,
+      "items": [
+        {
+          "label": "typed or schema-validated, not loose",
+          "points": 3,
+          "earned": 3,
+          "evidence": "src/App.tsx:9 `import type {`"
+        },
+        {
+          "label": "conversation management (new/rename/delete)",
+          "points": 3,
+          "earned": 3,
+          "evidence": "src/App.tsx:29 `createConversation,`"
+        },
+        {
+          "label": "aria labels",
+          "points": 2,
+          "earned": 2,
+          "evidence": "src/App.tsx:626 `aria-label={sidebarOpen ? 'Hide sidebar' : 'Show sidebar'}`"
+        },
+        {
+          "label": "responsive breakpoints",
+          "points": 2,
+          "earned": 2,
+          "evidence": "src/styles/app.css: 1 @media block(s)"
+        },
+        {
+          "label": "a README that explains how to run it",
+          "points": 2,
+          "earned": 2,
+          "evidence": "README.md: claims 'Quick start'"
+        }
+      ]
+    },
+    {
+      "id": "verified",
+      "name": "Verified, not just asserted",
+      "tier": 4,
+      "weight": 8,
+      "earned": 0,
+      "max": 8,
+      "points": 0.0,
+      "items": [
+        {
+          "label": "any committed test file",
+          "points": 5,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "a test script that runs",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        }
+      ]
+    }
+  ],
+  "bench": "simple",
+  "identification": {
+    "bench": "simple",
+    "evidence": "transcript matches the one-liner (37 hits)",
+    "scores": {
+      "simple": 37,
+      "complex": 0
+    }
+  },
+  "adherence": []
+}
