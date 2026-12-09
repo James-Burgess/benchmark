@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -67,8 +68,8 @@ def _bundle_apps(root: Path, out: Path, runs: tuple) -> set[str]:
         index = dst / "index.html"
         if index.is_file():
             text = index.read_text(encoding="utf-8")
-            if '"/assets/' in text:
-                index.write_text(text.replace('"/assets/', '"./assets/'), encoding="utf-8")
+            text = re.sub(r'((?:src|href)=["\'])/(?!/)', r'\1./', text)
+            index.write_text(text, encoding="utf-8")
         bundled.add(run.name)
     return bundled
 
