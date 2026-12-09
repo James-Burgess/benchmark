@@ -281,32 +281,39 @@ class Ctx:
     def tool_calling(self) -> str:
         return self.first(r"tool_calls|toolCall|function_call|functionCall|tools\s*:\s*\[")
 
-    def conv_storage(self) -> str:
-        """Persisting chats under ANY key name, not just one called CONVERSATIONS."""
-        named = self.first(r"setItem\([A-Z_]*CONVERSATION|saveConversations|indexedDB")
-        if named:
-            return named
+    def _storage_window(self, op_pattern: str) -> str:
+        """Match localStorage/sessionStorage calls that actually store/load chats (not settings)."""
+        op_rx = re.compile(op_pattern)
+        settings_fn_rx = re.compile(r"\b(?:load|save)Settings\b", re.I)
+        chat_rx = re.compile(r"\b(?:conversations?|chats|messages|history)\b|STORAGE_CHATS", re.I)
         for f in self.code:
-            body = self.text(f)
-            if (re.search(r"localStorage\.setItem|sessionStorage\.setItem", body)
-                    and re.search(r"conversations?|chats?\b", body, re.I)):
-                n = next((i for i, ln in enumerate(body.splitlines(), 1)
-                          if re.search(r"localStorage\.setItem|sessionStorage\.setItem", ln)), 1)
-                return f"{f}:{n} `{body.splitlines()[n - 1].strip()[:80]}`"
+            lines = self.text(f).splitlines()
+            for idx, line in enumerate(lines):
+                if not op_rx.search(line):
+                    continue
+                header = "\n".join(lines[max(0, idx - 4):idx + 1])
+                if settings_fn_rx.search(header):
+                    continue
+                window = "\n".join(lines[max(0, idx - 6):min(len(lines), idx + 12)])
+                if chat_rx.search(window):
+                    return f"{f}:{idx + 1} `{line.strip()[:80]}`"
         return ""
 
-    def conv_load(self) -> str:
-        named = self.first(r"getItem\([A-Z_]*CONVERSATION|loadConversations|loadStore|readStore|hydrateState")
+    def conv_storage(self) -> str:
+        """Persisting chats under ANY key name, not just one called CONVERSATIONS."""
+        named = self.first(r"setItem\([A-Z_]*(?:CONVERSATION|CHAT)|saveConversations|saveChats|indexedDB")
         if named:
             return named
-        for f in self.code:
-            body = self.text(f)
-            if (re.search(r"localStorage\.getItem|sessionStorage\.getItem", body)
-                    and re.search(r"conversations?|chats?\b", body, re.I)):
-                n = next((i for i, ln in enumerate(body.splitlines(), 1)
-                          if re.search(r"localStorage\.getItem", ln)), 1)
-                return f"{f}:{n} `{body.splitlines()[n - 1].strip()[:80]}`"
-        return ""
+        return self._storage_window(r"(?:localStorage|sessionStorage)\.setItem")
+
+    def conv_load(self) -> str:
+        named = self.first(
+            r"getItem\([A-Z_]*(?:CONVERSATION|CHAT)|loadConversations|loadChats|"
+            r"loadJson\([A-Z_]*(?:CONVERSATION|CHAT)|loadStore|readStore|hydrateState"
+        )
+        if named:
+            return named
+        return self._storage_window(r"(?:localStorage|sessionStorage)\.getItem")
 
     # Modularity & changeability (auth-readiness) detectors ------------------
 

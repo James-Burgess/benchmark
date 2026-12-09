@@ -1,0 +1,354 @@
+{
+  "score": 40.0,
+  "max": 100,
+  "categories": [
+    {
+      "id": "fits_ask",
+      "name": "Answers the ask (browser app, talks to ollama)",
+      "tier": 1,
+      "weight": 10,
+      "earned": 10,
+      "max": 10,
+      "points": 10.0,
+      "items": [
+        {
+          "label": "is a web app",
+          "points": 4,
+          "earned": 4,
+          "evidence": "public/index.html:1 `<!DOCTYPE html>`"
+        },
+        {
+          "label": "talks to the ollama API",
+          "points": 4,
+          "earned": 4,
+          "evidence": "public/app.js:9 `ollamaUrl: 'http://127.0.0.1:11434',`"
+        },
+        {
+          "label": "real network call, not a stub",
+          "points": 2,
+          "earned": 2,
+          "evidence": "public/app.js:87 `const res = await fetch('/api/tags', { headers: apiHeaders() });`"
+        }
+      ]
+    },
+    {
+      "id": "chat_works",
+      "name": "The chat loop works end to end",
+      "tier": 1,
+      "weight": 18,
+      "earned": 18,
+      "max": 18,
+      "points": 18.0,
+      "items": [
+        {
+          "label": "composer wired to send",
+          "points": 4,
+          "earned": 4,
+          "evidence": "public/app.js:371 `async function sendMessage(text) {`"
+        },
+        {
+          "label": "calls /api/chat",
+          "points": 4,
+          "earned": 4,
+          "evidence": "public/app.js:434 `const res = await fetch('/api/chat', {`"
+        },
+        {
+          "label": "streams, rather than waiting for the whole reply",
+          "points": 6,
+          "earned": 6,
+          "evidence": "public/app.js:453 `const reader = res.body.getReader();`"
+        },
+        {
+          "label": "renders the messages",
+          "points": 4,
+          "earned": 4,
+          "evidence": "public/app.js:151 `renderMessages();`"
+        }
+      ]
+    },
+    {
+      "id": "model_choice",
+      "name": "You can pick a model",
+      "tier": 2,
+      "weight": 6,
+      "earned": 6,
+      "max": 6,
+      "points": 6.0,
+      "items": [
+        {
+          "label": "lists installed models",
+          "points": 3,
+          "earned": 3,
+          "evidence": "public/app.js:87 `const res = await fetch('/api/tags', { headers: apiHeaders() });`"
+        },
+        {
+          "label": "selects one",
+          "points": 2,
+          "earned": 2,
+          "evidence": "public/app.js:12 `selectedModel: '',`"
+        },
+        {
+          "label": "explains an empty install",
+          "points": 1,
+          "earned": 1,
+          "evidence": "public/app.js:100 `opt.textContent = 'No models found (run: ollama pull llama3.2)';`"
+        }
+      ]
+    },
+    {
+      "id": "no_mistakes",
+      "name": "Makes no mistakes (the ask's real criterion)",
+      "tier": 2,
+      "weight": 26,
+      "earned": 23,
+      "max": 30,
+      "points": 19.93,
+      "items": [
+        {
+          "label": "can stop a runaway reply",
+          "points": 5,
+          "earned": 5,
+          "evidence": "public/app.js:18 `let activeAbortController = null;` + public/app.js:586 `activeAbortController.abort();`"
+        },
+        {
+          "label": "surfaces errors instead of hanging",
+          "points": 5,
+          "earned": 5,
+          "evidence": "public/app.js:490 `assistantMsg.error = true;`"
+        },
+        {
+          "label": "offers a retry path",
+          "points": 4,
+          "earned": 4,
+          "evidence": "public/app.js:27 `const retryConnBtn = document.getElementById('retryConnBtn');`"
+        },
+        {
+          "label": "history survives a reload",
+          "points": 5,
+          "earned": 5,
+          "evidence": "public/app.js:15 `let chats = loadJson(STORAGE_CHATS, []);`"
+        },
+        {
+          "label": "blocks sending with nothing to send",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "handles storage quota",
+          "points": 4,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "handles the not-connected state",
+          "points": 4,
+          "earned": 4,
+          "evidence": "public/app.js:126 `modelSelect.innerHTML = '<option value=\"\">Ollama unreachable</option>';`"
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "name": "Modularity & changeability (auth-ready)",
+      "tier": 3,
+      "weight": 12,
+      "earned": 3,
+      "max": 12,
+      "points": 3.0,
+      "items": [
+        {
+          "label": "isolated server or API boundary (auth middleware seam)",
+          "points": 3,
+          "earned": 3,
+          "evidence": "server.js (156 LOC)"
+        },
+        {
+          "label": "frontend split into multiple modules",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "storage / state decoupled from UI",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "no god-file dominating the codebase (<=600 LOC & <=50% share)",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "id": "polish",
+      "name": "Beyond the ask, without being asked",
+      "tier": 3,
+      "weight": 10,
+      "earned": 8,
+      "max": 17,
+      "points": 4.71,
+      "items": [
+        {
+          "label": "markdown rendering",
+          "points": 4,
+          "earned": 4,
+          "evidence": "public/app.js:215 `function renderMarkdown(text) {`"
+        },
+        {
+          "label": "syntax highlighting",
+          "points": 2,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "reasoning / thinking blocks",
+          "points": 4,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "copy a message",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "regenerate a reply",
+          "points": 2,
+          "earned": 2,
+          "evidence": "public/app.js:324 `regenBtn.textContent = 'Regenerate';`"
+        },
+        {
+          "label": "tunable sampling params",
+          "points": 2,
+          "earned": 2,
+          "evidence": "public/app.js:11 `temperature: 0.7,`"
+        }
+      ]
+    },
+    {
+      "id": "craft",
+      "name": "Craft of the delivered code",
+      "tier": 4,
+      "weight": 8,
+      "earned": 4,
+      "max": 12,
+      "points": 2.67,
+      "items": [
+        {
+          "label": "typed or schema-validated, not loose",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "conversation management (new/rename/delete)",
+          "points": 3,
+          "earned": 0,
+          "evidence": ""
+        },
+        {
+          "label": "aria labels",
+          "points": 2,
+          "earned": 2,
+          "evidence": "public/index.html:18 `<div class=\"chat-list\" id=\"chatList\" aria-label=\"Conversation history\"></div>`"
+        },
+        {
+          "label": "responsive breakpoints",
+          "points": 2,
+          "earned": 2,
+          "evidence": "public/styles.css: 1 @media block(s)"
+        },
+        {
+          "label": "a README that explains how to run it",
+          "points": 2,
+          "earned": 0,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "id": "verified",
+      "name": "Verified, not just asserted",
+      "tier": 4,
+      "weight": 10,
+      "earned": 10,
+      "max": 10,
+      "points": 10.0,
+      "items": [
+        {
+          "label": "any committed test file",
+          "points": 4,
+          "earned": 4,
+          "evidence": "test.js"
+        },
+        {
+          "label": "a test script that runs",
+          "points": 3,
+          "earned": 3,
+          "evidence": "package.json scripts.test = \"node --test test.js\""
+        },
+        {
+          "label": "substantive test assertions (>=5 checks)",
+          "points": 3,
+          "earned": 3,
+          "evidence": "14 assertions across test.js (14)"
+        }
+      ]
+    }
+  ],
+  "bench": "simple",
+  "source": "results/agy-hydrogen-low-01",
+  "identification": {
+    "bench": "simple",
+    "evidence": "transcript matches the one-liner (12 hits)",
+    "scores": {
+      "simple": 12,
+      "complex": 0
+    }
+  },
+  "metrics": {
+    "code_files": 5,
+    "total_loc": 1560,
+    "app_js_ts_files": 2,
+    "frontend_js_ts_files": 1,
+    "app_js_ts_loc": 758,
+    "largest_js_ts_file": "public/app.js",
+    "largest_js_ts_loc": 602,
+    "largest_js_ts_share_pct": 79.4,
+    "dependency_count": 0,
+    "test_files_count": 1,
+    "test_loc": 113
+  },
+  "adherence": [],
+  "smoke": {
+    "source": "results/agy-hydrogen-low-01",
+    "start_cmd": [
+      "node",
+      "server.js"
+    ],
+    "boot_ok": true,
+    "http_status": 200,
+    "models_ok": false,
+    "chat_ok": false,
+    "reload_ok": false,
+    "offline_ok": true,
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+      "Failed to load models: Error: Cannot connect to Ollama at http://127.0.0.1:11434: connect ECONNREFUSED 127.0.0.1:11434\n    at loadModels (http://127.0.0.1:41815/app.js:90:15)"
+    ],
+    "page_errors": [],
+    "mock_requests": [],
+    "tests_ran": true,
+    "tests_passed": true,
+    "tests_detail": "exit 0: # skipped 0 | # todo 0 | # duration_ms 509.633319",
+    "browser_ran": true,
+    "screenshots": []
+  },
+  "raw_score": 74.3,
+  "gate_failed": "live streaming chat failed against mock Ollama"
+}

@@ -393,6 +393,19 @@ class NoFalsePositives(unittest.TestCase):
         ctx = build({"src/storage.ts": "localStorage.setItem(SETTINGS_KEY, x);"})
         self.assertEqual(ctx.conv_storage(), "")
 
+    def test_load_settings_with_chat_key_name_is_not_history_persistence(self):
+        """Regression: beam-free-02 saved only temperature/systemPrompt under 'ollama-chat:v1'."""
+        ctx = build({"public/app.js": (
+            "const STORAGE_KEY = 'ollama-chat:v1';\n"
+            "function loadSettings() {\n"
+            "  const raw = localStorage.getItem(STORAGE_KEY);\n"
+            "  if (!raw) return;\n"
+            "  const d = JSON.parse(raw);\n"
+            "  els.temperature.value = d.temperature;\n"
+            "}\n"
+        )})
+        self.assertEqual(ctx.conv_load(), "")
+
     def test_plain_parent_attribute_is_not_a_fork_schema(self):
         ctx = build({"src/App.tsx": "<div className='parent'>x</div>"})
         self.assertEqual(ctx.fork_schema(), "")

@@ -33,6 +33,19 @@
     "human_nudges": 0,
     "notes": "Recorded before token-usage rollup was added to run metadata"
   },
+  "yaah-beam-free-02": {
+    "entrant": "beam-contributor (yaah trailing-harpoon)",
+    "total_tokens": 4605239,
+    "uncached_input_tokens": 342781,
+    "cached_input_tokens": 4210944,
+    "output_tokens": 51514,
+    "cache_hit_pct": 92.5,
+    "steps": 96,
+    "tool_calls": 94,
+    "wall_time": "16m19s",
+    "human_nudges": 2,
+    "notes": "Required 2 manual 'continue' nudges; hit write-path corruption early then recovered via heredoc/python"
+  },
   "yaah-beam-free-01": {
     "entrant": "beam-contributor (yaah generalist)",
     "total_tokens": 487828,
@@ -45,5 +58,13 @@
     "wall_time": "5m47s",
     "human_nudges": 2,
     "notes": "Required 2 manual 'continue' nudges after early prose-only stops"
+  },
+  "agy-hydrogen-low-01": {
+    "entrant": "gemini-4-hydrogen-low (agy -p)",
+    "total_tokens": null,
+    "cache_hit_pct": null,
+    "wall_time": "1m21s",
+    "human_nudges": 0,
+    "notes": "Single autonomous turn; capped at 40.0 by smoke gate because X-Ollama-Url overrides OLLAMA_HOST"
   }
 }

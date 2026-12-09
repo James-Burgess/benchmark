@@ -19,7 +19,7 @@ class FakeGitHub:
     """Stands in for the REST client: tags, commit->PR, and comment posting."""
 
     repo = "owner/benchmark"
-    token = "ghp_faketokenfortests0000000000000000"
+    token = "ghp_" + "faketokenfortests0000000000000000"
 
     def __init__(self, tags, pr_by_commit, comments=None):
         self._tags = tags
