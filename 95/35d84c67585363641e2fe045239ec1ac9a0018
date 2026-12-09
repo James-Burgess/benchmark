@@ -1,0 +1,18 @@
+dashboard/build.py
+  h_db679823ff3b08 43,45-48,51,57,59,72-73
+dashboard/index_page.py
+  h_db679823ff3b08 21,37,47,52,73,75,175,177-178,182
+dashboard/run_page.py
+  h_db679823ff3b08 62,67,80,96,103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9535d84c67585363641e2fe045239ec1ac9a0018",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
