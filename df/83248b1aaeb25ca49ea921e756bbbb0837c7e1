@@ -1,0 +1,26 @@
+chat-simple/audit/scorecard.py
+  h_db679823ff3b08 704-740
+chat-simple/audit/smoke.py
+  h_db679823ff3b08 374-381,386-395,397,399,401-402,407-413
+chat-simple/audit/test_vision_judge.py
+  h_db679823ff3b08 1-30
+chat-simple/audit/vision_judge.py
+  h_db679823ff3b08 1-112
+dashboard/build.py
+  h_db679823ff3b08 45,53-59,65-82
+dashboard/run_page.py
+  h_db679823ff3b08 62-68,71-84,88-100
+dashboard/style.css
+  h_db679823ff3b08 400-430
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "df83248b1aaeb25ca49ea921e756bbbb0837c7e1",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
