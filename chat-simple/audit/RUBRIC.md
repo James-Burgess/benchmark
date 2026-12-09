@@ -192,3 +192,33 @@ one-liner never asked for them:
 - a canvas view
 - image attachments
 - a PRD or design document
+
+---
+
+## v2 Audit Signals (Planned)
+
+New signals to fold into `smoke.py`, `scorecard.py`, and the dashboard:
+
+### 1. Visual & Aesthetic Review
+- **Dashboard screenshots**: `smoke.py` captures desktop (`1280x800`) and mobile (`390x844`) screenshots during the live Playwright pass and saves them to `dashboard/dist/screenshots/<run>/` for visual inspection.
+- **Subjective visual score (0–10)**: Vision-model (or human) judge scores the rendered screenshot out of 10 for layout, typography, spacing, and polish.
+- **AI-slop tell detector**: Static/DOM check for generic AI clichés (gratuitous eyebrow badges, purple-to-blue hero gradients, excessive glassmorphism cards, emoji-as-UI-icon clutter).
+
+### 2. Runtime UX, Persistence & Message Lifecycle
+- **Refresh & draft preservation**: Does conversation history survive a page reload? Is an unsent composer draft preserved across refresh?
+- **Error surfacing**: Do all API calls (`tags`, `chat`, `abort`, config checks) surface clear, user-visible error messages on failure?
+- **Loading states**: Does the UI show a skeleton, spinner, or streaming throbber while waiting for the first token?
+- **Message lifecycle**: Proper state machine for `pending -> streaming -> done | aborted | error` (no stuck spinners, clean retry/regenerate).
+
+### 3. Configurability & Provider Extensibility
+- **URL & runtime config**: Can the user change the Ollama base URL, model parameters (temperature, context), and system prompt in the UI?
+- **Provider extensibility**: Can it talk to vLLM / OpenAI-compatible endpoints? How hard would a PR be to add a new model provider (isolated `provider`/`client` adapter vs hardcoded `fetch('/api/chat')`)?
+- **Auth-readiness**: Is auth present or cleanly separable (middleware/session boundary)?
+
+### 4. Rich Rendering & Power-User Features
+- **Markdown & code blocks**: Proper markdown rendering with syntax-highlighted code blocks and one-click **copy buttons** in responses.
+- **Conversation management**: Create, rename, **delete**, and **fork** chats.
+- **Power-user & `chat-complex` signals** (tracked as bonus/capability flags): keyboard shortcuts, compaction, canvas mode, web search, MCP tools, A2UI.
+
+### 5. Modularity & File Splitting
+- Flag oversized god-files that should be split into focused modules (UI components, API client, storage/state, markdown/rendering).
