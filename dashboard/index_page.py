@@ -18,7 +18,7 @@ SMOKE_CHECKS = (
 )
 
 
-def render(site: Site, footer: str = "") -> str:
+def render(site: Site, footer: str = "", app_runs: set[str] | frozenset[str] = frozenset()) -> str:
     """Write the index page for every benchmark in ``site``."""
     runs = sorted(site.runs, key=lambda run: (run.bench, run.rank))
     one_bench = len(site.benches) == 1
@@ -34,7 +34,7 @@ def render(site: Site, footer: str = "") -> str:
     main = join(
         [
             tag("h1", "Benchmark scores"),
-            *[bench_section(bench) for bench in site.benches],
+            *[bench_section(bench, app_runs=app_runs) for bench in site.benches],
             smoke_section(runs),
             efficiency_section(runs),
             *[rubric_section(bench) for bench in site.benches],
@@ -44,12 +44,12 @@ def render(site: Site, footer: str = "") -> str:
     return shell("Benchmark scores", main, nav, footer=footer)
 
 
-def bench_section(bench: Bench) -> Safe:
+def bench_section(bench: Bench, app_runs: set[str] | frozenset[str] = frozenset()) -> Safe:
     return section(
         f"chat-{bench.name}",
         tag("code", f"chat-{bench.name}"),
         summary(bench),
-        leaderboard(bench),
+        leaderboard(bench, app_runs=app_runs),
         heatmap(bench),
     )
 
@@ -70,9 +70,9 @@ def summary(bench: Bench) -> Safe:
     return tag("p", *text, class_="summary")
 
 
-def leaderboard(bench: Bench) -> Safe:
+def leaderboard(bench: Bench, app_runs: set[str] | frozenset[str] = frozenset()) -> Safe:
     """Every run of one benchmark, best first."""
-    rows = [_leaderboard_row(run) for run in bench.runs]
+    rows = [_leaderboard_row(run, app_runs=app_runs) for run in bench.runs]
     return table(
         "Leaderboard",
         ["Rank", "Run", "Entrant", "Score", "Earned by tier", "Smoke"],
@@ -172,12 +172,14 @@ def run_link(run: Run) -> Safe:
     return tag("a", run.name, href=f"runs/{run.name}.html")
 
 
-def _leaderboard_row(run: Run) -> Safe:
+def _leaderboard_row(run: Run, app_runs: set[str] | frozenset[str] = frozenset()) -> Safe:
     gap = tag("small", f"{num(run.trail)} behind the leader") if run.trail else ""
+    ui_link = tag("a", "Live UI", href=f"apps/{run.name}/", class_="badge ok") if run.name in app_runs else ""
+    run_cell = join([run_link(run), " ", ui_link]) if ui_link else run_link(run)
     return tag(
         "tr",
         tag("td", str(run.rank), class_="rank"),
-        tag("th", run_link(run), scope="row"),
+        tag("th", run_cell, scope="row"),
         tag("td", run.efficiency.entrant or MISSING),
         tag("td", score(run.score), tag("br") if gap else "", gap, class_="score"),
         tag("td", charts.score_bar(run), class_="bar-cell"),

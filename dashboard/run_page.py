@@ -59,12 +59,12 @@ COUNTS = (
 )
 
 
-def render(run: Run, site: Site, footer: str = "") -> str:
+def render(run: Run, site: Site, footer: str = "", has_app: bool = False) -> str:
     """Write the page for one run."""
     bench = next(b for b in site.benches if b.name == run.bench)
     main = join(
         [
-            _header(run, bench),
+            _header(run, bench, has_app=has_app),
             *_notices(run),
             _lost(run),
             _smoke(run),
@@ -77,7 +77,7 @@ def render(run: Run, site: Site, footer: str = "") -> str:
     return shell(f"{run.name} · {score(run.score)}", main, NAV, depth=1, footer=footer)
 
 
-def _header(run: Run, bench: Bench) -> Safe:
+def _header(run: Run, bench: Bench, has_app: bool = False) -> Safe:
     crumbs = tag(
         "p",
         tag("a", "All runs", href="../index.html"),
@@ -93,12 +93,14 @@ def _header(run: Run, bench: Bench) -> Safe:
         smoke_badge(run.status),
         class_="score-line",
     )
+    ui_link = tag("p", tag("a", "Open Live UI →", href=f"../apps/{run.name}/", class_="badge ok")) if has_app else ""
     return tag(
         "header",
         crumbs,
         tag("h1", run.name),
         tag("p", run.efficiency.entrant or MISSING, class_="byline"),
         line,
+        ui_link,
         class_="run-header",
         id="score",
     )
