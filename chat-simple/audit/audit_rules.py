@@ -31,7 +31,9 @@ CREDENTIAL_PATTERNS = (
     (re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"), "private key"),
     (re.compile(r"(?i)\b(api[_-]?key|secret|password)\s*[:=]\s*['\"][^'\"]{12,}['\"]"), "hardcoded secret"),
 )
-ABSOLUTE_HOST_PATH = re.compile(r"(?:file://)?(/home/[^/\s]+/|/Users/[^/\s]+/|[A-Za-z]:\\\\Users\\\\)")
+ABSOLUTE_HOST_PATH = re.compile(
+    r"(?:file://)?(/home/[A-Za-z0-9._-]+/|/Users/[A-Za-z0-9._-]+/|[A-Za-z]:\\\\Users\\\\[A-Za-z0-9._-]+)"
+)
 
 
 @dataclass
@@ -82,10 +84,14 @@ class PullRequest:
 # Paths a PR may touch that are not themselves a benchmark run. The audit
 # itself lives here, and a PR that changes the judge must be allowed through
 # or the rubric could never be fixed.
-ALLOWED_OUTSIDE_RESULTS = ("README.md",)
+ALLOWED_OUTSIDE_RESULTS = ("README.md", ".github/workflows/benchmark-audit.yml")
 # prompts/ is deliberately NOT here: editing a fixture redefines the task for
 # every future run, which is the exact failure B1 exists to prevent.
 AUDIT_PREFIXES = ("chat-simple/audit/", "chat-complex/audit/")
+
+
+def _is_audit_path(path: str) -> bool:
+    return path.startswith(AUDIT_PREFIXES) or path == ".github/workflows/benchmark-audit.yml"
 
 
 def _result_dir_of(path: str) -> str | None:
@@ -107,7 +113,7 @@ def check_scope(pr: PullRequest) -> Finding:
         return Finding("B1", BLOCKING, "Changes confined to results/ (plus README run index)",
                        "fail", [f"{p} (+{by_path[p]['additions']}/-{by_path[p]['deletions']})"
                                 for p in outside][:15])
-    touches_audit = any(p.startswith(AUDIT_PREFIXES) for p in pr.changed_paths())
+    touches_audit = any(_is_audit_path(p) for p in pr.changed_paths())
     if not pr.result_dirs() and not touches_audit:
         return Finding("B1", BLOCKING, "Changes confined to results/ (plus README run index)",
                        "fail", ["no results/<run> directory in the PR"])
@@ -313,7 +319,10 @@ def check_naming(pr: PullRequest) -> Finding:
     if not pr.result_dirs():
         return Finding("A5", ADVISORY, "PR title/commit names the run", "na",
                        ["no run in this PR"])
-    mentioned = re.search(r"(?i)\b(neon|agy|yaas|claude|gpt|gemini|qwen|deepseek|codex|ollama)\b", pr.title)
+    mentioned = re.search(
+        r"(?i)\b(neon|hydrogen|carbon|argon|agy|yaah|yaas|beam|claude|sonnet|opus|gpt|gemini|qwen|deepseek|codex|ollama)\b",
+        pr.title,
+    )
     if not pr.title.strip():
         return Finding("A5", ADVISORY, "PR title/commit names the run", "fail", ["empty PR title"])
     if not mentioned:

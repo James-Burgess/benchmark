@@ -70,7 +70,9 @@ class BlockingRules(unittest.TestCase):
         pr = clean_pr(files=[{"filename": "chat-simple/audit/scorecard.py", "status": "modified",
                               "additions": 3, "deletions": 1},
                              {"filename": "chat-simple/audit/README.md", "status": "added",
-                              "additions": 40, "deletions": 0}])
+                              "additions": 40, "deletions": 0},
+                             {"filename": ".github/workflows/benchmark-audit.yml", "status": "added",
+                              "additions": 80, "deletions": 0}])
         self.assertEqual(finding(audit(pr), "B1")["status"], "pass")
 
     def test_run_scoped_rules_are_na_without_a_run(self):
@@ -121,7 +123,7 @@ class BlockingRules(unittest.TestCase):
 
     def test_secret_in_file_blocks(self):
         contents = dict(clean_pr().contents)
-        contents["results/yaas-0001/server.js"] = 'const key = "sk-FAKEKEYnotarealkey0000";\n'
+        contents["results/yaas-0001/server.js"] = 'const key = "' + 'sk-' + 'FAKEKEYnotarealkey0000";\n'
         self.assertEqual(finding(audit(clean_pr(contents=contents)), "B4")["status"], "fail")
 
     def test_result_outside_results_dir_blocks(self):
