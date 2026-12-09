@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ollama Browser Chat</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h1>Ollama Chat</h1>
+      <button id="newChatBtn" class="btn primary small">+ New chat</button>
+    </div>
+    <div class="sidebar-section">
+      <label for="modelSelect">Model</label>
+      <select id="modelSelect"></select>
+      <button id="refreshModels" class="btn ghost small" title="Refresh models">↻</button>
+    </div>
+    <div class="sidebar-section">
+      <label for="systemPrompt">System prompt</label>
+      <textarea id="systemPrompt" rows="4" placeholder="You are a helpful assistant."></textarea>
+    </div>
+    <div class="sidebar-section">
+      <label class="row">
+        <input type="checkbox" id="streamToggle" checked />
+        Stream responses
+      </label>
+      <label class="row">
+        <input type="checkbox" id="thinkToggle" />
+        Show thinking (if supported)
+      </label>
+    </div>
+    <div class="sidebar-section">
+      <label for="temperature">Temperature <span id="tempVal">0.7</span></label>
+      <input type="range" id="temperature" min="0" max="2" step="0.1" value="0.7" />
+    </div>
+    <div class="sidebar-footer">
+      <span id="statusDot" class="dot"></span>
+      <span id="statusText">checking…</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="toolbar">
+      <button id="toggleSidebar" class="btn ghost">☰</button>
+      <div id="chatTitle" class="chat-title">New chat</div>
+      <button id="clearChat" class="btn ghost small">Clear</button>
+    </div>
+    <div id="messages" class="messages"></div>
+    <div class="composer">
+      <div id="imagePreview" class="image-preview"></div>
+      <div class="composer-row">
+        <label class="attach" title="Attach image">
+          <input type="file" id="imageInput" accept="image/*" multiple hidden />
+          📎
+        </label>
+        <textarea id="input" rows="1" placeholder="Message Ollama… (Enter to send, Shift+Enter for newline)"></textarea>
+        <button id="sendBtn" class="btn primary">Send</button>
+        <button id="stopBtn" class="btn danger" hidden>Stop</button>
+      </div>
+      <div class="hint">Proxied to local Ollama. No data leaves your machine.</div>
+    </div>
+  </main>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>

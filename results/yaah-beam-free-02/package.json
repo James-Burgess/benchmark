@@ -1,0 +1,11 @@
+{
+  "name": "ollama-browser-chat",
+  "version": "1.0.0",
+  "description": "Browser chat app for a local Ollama instance",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "license": "MIT"
+}
