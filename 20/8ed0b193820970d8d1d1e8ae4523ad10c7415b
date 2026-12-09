@@ -1,0 +1,52 @@
+apps/agy-hydrogen-low-01/app.js
+  h_db679823ff3b08 1-602
+apps/agy-hydrogen-low-01/index.html
+  h_db679823ff3b08 1-110
+apps/agy-hydrogen-low-01/styles.css
+  h_db679823ff3b08 1-579
+apps/agy-neon-high/assets/index-DaFYLl5S.js
+  h_db679823ff3b08 1-246
+apps/agy-neon-high/assets/index-Z0HQHTBM.css
+  h_db679823ff3b08 1
+apps/agy-neon-high/index.html
+  h_db679823ff3b08 1-14
+apps/yaah-beam-free-02/app.js
+  h_db679823ff3b08 1-462
+apps/yaah-beam-free-02/index.html
+  h_db679823ff3b08 1-70
+apps/yaah-beam-free-02/style.css
+  h_db679823ff3b08 1-173
+apps/yaah-dsf-02/app.js
+  h_db679823ff3b08 1-1335
+apps/yaah-dsf-02/favicon.svg
+  h_db679823ff3b08 1-7
+apps/yaah-dsf-02/index.html
+  h_db679823ff3b08 1-264
+apps/yaah-dsf-02/markdown.js
+  h_db679823ff3b08 1-312
+apps/yaah-dsf-02/package.json
+  h_db679823ff3b08 1-3
+apps/yaah-dsf-02/styles.css
+  h_db679823ff3b08 1-1674
+apps/yaas-0001/app.js
+  h_db679823ff3b08 1-1145
+apps/yaas-0001/favicon.svg
+  h_db679823ff3b08 1-5
+apps/yaas-0001/index.html
+  h_db679823ff3b08 1-119
+apps/yaas-0001/styles.css
+  h_db679823ff3b08 1-711
+dashboard/build.py
+  h_db679823ff3b08 43-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "208ed0b193820970d8d1d1e8ae4523ad10c7415b",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
