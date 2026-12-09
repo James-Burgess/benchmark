@@ -1,0 +1,24 @@
+results/yaah-beam-free-02/log.txt
+  h_db679823ff3b08 1-22
+results/yaah-beam-free-02/package.json
+  h_db679823ff3b08 1-11
+results/yaah-beam-free-02/public/app.js
+  h_db679823ff3b08 1-462
+results/yaah-beam-free-02/public/index.html
+  h_db679823ff3b08 1-70
+results/yaah-beam-free-02/public/style.css
+  h_db679823ff3b08 1-173
+results/yaah-beam-free-02/server.js
+  h_db679823ff3b08 1-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6ce922ece4032edfca94a293a81d756097aa3992",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
