@@ -1,0 +1,42 @@
+.github/workflows/benchmark-audit.yml
+  h_db679823ff3b08 1-156
+README.md
+  h_db679823ff3b08 14-17,24,26,29-30
+chat-simple/audit/CRITERIA.md
+  h_db679823ff3b08 24
+chat-simple/audit/FINDINGS.md
+  h_db679823ff3b08 3,15,17,26-28,34-37,41-42,49-58,65-66,68-90,96-99,103,105-106,108-114,116,118,120-121,123-134
+chat-simple/audit/README.md
+  h_db679823ff3b08 4-5,8-11,17,21,24,27-54,95,97
+chat-simple/audit/audit_rules.py
+  h_db679823ff3b08 85,91-94,114,320-323
+chat-simple/audit/ci_audit.py
+  h_db679823ff3b08 1-328
+chat-simple/audit/efficiency.json
+  h_db679823ff3b08 36-48,61-68
+chat-simple/audit/results/agy-hydrogen-low-01.json
+  h_db679823ff3b08 1-354
+chat-simple/audit/results/yaah-beam-free-02.json
+  h_db679823ff3b08 1-354
+chat-simple/audit/scorecard.py
+  h_db679823ff3b08 284-301,304,307,310-313,316
+chat-simple/audit/smoke.py
+  h_db679823ff3b08 253-277,322
+chat-simple/audit/test_audit_rules.py
+  h_db679823ff3b08 73-75
+chat-simple/audit/test_ci_audit.py
+  h_db679823ff3b08 1-111
+chat-simple/audit/test_scorecard.py
+  h_db679823ff3b08 396-408
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0249e32c48cafd3b4711bd13e95d22b2d0767ff8",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
