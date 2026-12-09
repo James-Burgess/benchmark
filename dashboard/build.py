@@ -1,0 +1,64 @@
+"""Build the static scoring dashboard into ``dashboard/dist/``."""
+
+from __future__ import annotations
+
+import argparse
+import shutil
+import sys
+from pathlib import Path
+
+DASHBOARD_DIR = Path(__file__).resolve().parent
+if str(DASHBOARD_DIR) not in sys.path:
+    sys.path.insert(0, str(DASHBOARD_DIR))
+
+import collect  # noqa: E402
+import index_page  # noqa: E402
+import judge  # noqa: E402
+import model  # noqa: E402
+import run_page  # noqa: E402
+import validate  # noqa: E402
+
+DEFAULT_ROOT = DASHBOARD_DIR.parent
+DEFAULT_OUT = DASHBOARD_DIR / "dist"
+STYLE_PATH = DASHBOARD_DIR / "style.css"
+
+
+def build_site(root: Path = DEFAULT_ROOT, out: Path = DEFAULT_OUT, footer: str = "") -> Path:
+    """Collect, validate, and render the static dashboard into ``out``."""
+    bundle = collect.collect(root)
+    benches = sorted({report.bench for report in bundle.reports})
+    judges = {bench: judge.load(bench, root) for bench in benches}
+    validate.validate(bundle.reports, judges)
+    site = model.build(bundle, judges)
+
+    if out.exists():
+        shutil.rmtree(out)
+    runs_dir = out / "runs"
+    runs_dir.mkdir(parents=True, exist_ok=True)
+
+    (out / ".nojekyll").write_text("", encoding="utf-8")
+    if STYLE_PATH.exists():
+        shutil.copy2(STYLE_PATH, out / "style.css")
+
+    (out / "index.html").write_text(index_page.render(site, footer=footer), encoding="utf-8")
+    for run in site.runs:
+        (runs_dir / f"{run.name}.html").write_text(
+            run_page.render(run, site, footer=footer),
+            encoding="utf-8",
+        )
+    return out
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Build the benchmark scoring dashboard.")
+    parser.add_argument("--root", type=Path, default=DEFAULT_ROOT, help="Repository root.")
+    parser.add_argument("--out", type=Path, default=DEFAULT_OUT, help="Output directory.")
+    parser.add_argument("--footer", default="", help="Optional footer note.")
+    args = parser.parse_args(argv)
+    out = build_site(root=args.root, out=args.out, footer=args.footer)
+    print(f"Built dashboard in {out}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
