@@ -1,0 +1,54 @@
+dashboard/DESIGN.md
+  h_db679823ff3b08 1-305
+dashboard/HANDOFF.md
+  h_db679823ff3b08 1-122
+dashboard/charts.py
+  h_db679823ff3b08 1-242
+dashboard/collect.py
+  h_db679823ff3b08 1-76
+dashboard/errors.py
+  h_db679823ff3b08 1-5
+dashboard/fixtures.py
+  h_db679823ff3b08 1-101
+dashboard/htmlcheck.py
+  h_db679823ff3b08 1-168
+dashboard/index_page.py
+  h_db679823ff3b08 1-266
+dashboard/judge.py
+  h_db679823ff3b08 1-44
+dashboard/layout.py
+  h_db679823ff3b08 1-84
+dashboard/markup.py
+  h_db679823ff3b08 1-125
+dashboard/model.py
+  h_db679823ff3b08 1-324
+dashboard/run_page.py
+  h_db679823ff3b08 1-283
+dashboard/test_charts.py
+  h_db679823ff3b08 1-144
+dashboard/test_collect.py
+  h_db679823ff3b08 1-78
+dashboard/test_judge.py
+  h_db679823ff3b08 1-58
+dashboard/test_markup.py
+  h_db679823ff3b08 1-123
+dashboard/test_model.py
+  h_db679823ff3b08 1-205
+dashboard/test_pages.py
+  h_db679823ff3b08 1-228
+dashboard/test_validate.py
+  h_db679823ff3b08 1-175
+dashboard/validate.py
+  h_db679823ff3b08 1-206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e7a365c3171baa8877955bf3103b7cc73b791097",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
