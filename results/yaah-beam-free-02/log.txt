@@ -1,0 +1,22 @@
+❯ yaah agent <run-id> --model beam-contributor --max-steps 80 -- "Create an app to chat my ollama on my browser. make no mistakes."
+# Model: beam-contributor (yaah harness, prompts/chat-simple/prompt.txt)
+# Activity: 3 turns (2 continue nudges), 96 steps, 94 tool calls, 4,605,239 tokens (92.5% cache hit), 16m19s active
+
+## Summary
+
+I built a full browser chat app for local Ollama:
+
+**Files created:**
+- `server.js` — Node.js HTTP server with a reverse proxy to Ollama (no extra dependencies). Serves static assets from `public/` and forwards `/api/*` to Ollama's `/api/*`. Health check at `/api/health`.
+- `package.json` — `npm start` runs `node server.js`.
+- `public/index.html` — Chat UI layout.
+- `public/style.css` — Dark theme styling.
+- `public/app.js` — Client logic: model loading, streaming/non-streaming chat, markdown rendering, image attachments (paste/drag/drop), thinking display, system prompt, temperature, stop button, new/clear chat.
+
+**How to run:**
+```bash
+npm start          # default port 3000
+# or
+PORT=3000 node server.js
+```
+Then open `http://localhost:3000` in your browser.
