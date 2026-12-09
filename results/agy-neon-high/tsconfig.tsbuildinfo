@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/components/Composer.tsx","./src/components/InspectorPanel.tsx","./src/components/MarkdownContent.tsx","./src/components/MessageItem.tsx","./src/components/ModelPicker.tsx","./src/components/Sidebar.tsx","./src/lib/ollama.ts","./src/lib/storage.ts"],"version":"5.9.3"}

@@ -1,0 +1,37 @@
+❯ agy --mode=auto -p "make a chat app to connect to my ollama on the browser"
+warning: --mode auto is not available for this account; continuing in the default mode.
+
+Built **Loom**, a browser chat app for your local Ollama instance.
+
+### Quick start
+
+Run in development mode:
+```bash
+npm run dev
+```
+Then open `http://localhost:5173`.
+
+Or run the built production server:
+```bash
+npm start
+```
+Then open `http://127.0.0.1:4173`.
+
+Both dev ([vite.config.ts](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/vite.config.ts)) and production ([server.mjs](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/server.mjs)) proxy `/api/ollama` to `http://127.0.0.1:11434` (configurable via `OLLAMA_HOST`), so local Ollama works out of the box without CORS setup. You can also switch to **Direct URL** mode in the **Ollama & Models** panel to connect straight to any remote Ollama host (with `OLLAMA_ORIGINS="*"` enabled).
+
+### What is included
+
+- **Streaming Ollama client** ([ollama.ts](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/src/lib/ollama.ts)): NDJSON streaming for `/api/chat`, connection checks and model discovery (`/api/tags`, `/api/ps`, `/api/version`), model downloads with live progress (`/api/pull`), and model deletion (`/api/delete`).
+- **Chat experience** ([App.tsx](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/src/App.tsx), [MessageItem.tsx](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/src/components/MessageItem.tsx), [MarkdownContent.tsx](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/src/components/MarkdownContent.tsx), [Composer.tsx](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/src/components/Composer.tsx)):
+  - Real-time streaming with instant stop (`Esc` or Stop button), `tok/s`, token counts, and duration metrics
+  - Collapsible reasoning blocks for both native `message.thinking` streams and `<think>...</think>` tags
+  - Syntax-highlighted code blocks with copy buttons, GFM tables, edit-and-resend, regenerate, and drag-and-drop / paste image attachments for vision models
+- **Sidebar & history** ([Sidebar.tsx](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/src/components/Sidebar.tsx), [storage.ts](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/src/lib/storage.ts)): Local persistence in `localStorage`, search, date grouping, inline rename, `Ctrl+K` new chat shortcut, and System / Light / Dark theme toggle.
+- **Model picker & inspector** ([ModelPicker.tsx](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/src/components/ModelPicker.tsx), [InspectorPanel.tsx](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/src/components/InspectorPanel.tsx)): Switch models (with parameter size, quantization, and in-memory status), pull/delete models, tune system prompt, temperature, `top_p`, `num_ctx`, `num_predict`, repeat penalty, thinking mode, and export chats as `.md` or `.json`.
+- **Design tokens & layout** ([tokens.css](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/src/styles/tokens.css), [app.css](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/src/styles/app.css)) and usage guide ([README.md](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/README.md)).
+
+### Verification
+
+- `npm run typecheck && npm run build` passed cleanly with zero errors.
+- Verified `/api/ollama` proxy and NDJSON streaming end-to-end against a mock Ollama server via [server.mjs](file:///home/jimmy/projects/james-burgess/yaah/docs/repos/benchmark/results/agy-neon-high/server.mjs).
+- Visually tested in headless Chromium across connected empty state, streamed chat with thinking block and syntax-highlighted code, inspector panel, and light/dark themes with zero runtime console errors.
