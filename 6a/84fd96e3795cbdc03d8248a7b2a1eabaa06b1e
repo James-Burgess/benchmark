@@ -1,0 +1,14 @@
+chat-simple/audit/RUBRIC.md
+  h_db679823ff3b08 195-224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6a84fd96e3795cbdc03d8248a7b2a1eabaa06b1e",
+  "prompts": {},
+  "humans": {
+    "h_db679823ff3b08": {
+      "author": "James-Burgess <mail@jimmyb.co.za>"
+    }
+  }
+}
