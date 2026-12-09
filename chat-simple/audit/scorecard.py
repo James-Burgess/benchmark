@@ -701,7 +701,43 @@ def score(ctx: Ctx, cats: list[Category]) -> dict:
         rows.append({"id": cat.id, "name": cat.name, "tier": cat.tier,
                      "weight": cat.weight, "earned": earned, "max": max_pts,
                      "points": round(cat.weight * frac, 2), "items": items})
-    return {"score": round(total, 1), "max": 100, "categories": rows}
+    return {"score": round(total, 1), "max": 100, "categories": rows, "signals": collect_v2_signals(ctx)}
+
+
+def collect_v2_signals(ctx: Ctx) -> dict:
+    """Non-gating v2 audit signals: AI-slop tells and extended capability flags."""
+    code = "\n".join((ctx.root / f).read_text(encoding="utf-8", errors="ignore") for f in ctx.code)
+    ui = "\n".join(
+        (ctx.root / f).read_text(encoding="utf-8", errors="ignore")
+        for f in ctx.code
+        if Path(f).suffix.lower() in {".html", ".css", ".jsx", ".tsx", ".vue", ".svelte"}
+    )
+    slop: list[str] = []
+    if re.search(r"linear-gradient\([^)]*(?:#7c3aed|#8b5cf6|#6366f1|#a855f7|purple|violet)[^)]*(?:#3b82f6|#2563eb|#06b6d4|blue|indigo)", ui, re.I):
+        slop.append("purple_gradient")
+    if re.search(r'class=["\'][^"\']*eyebrow[^"\']*["\']', ui, re.I):
+        slop.append("eyebrow_pill")
+    if re.search(r"[\U0001F300-\U0001FAFF]", ui):
+        slop.append("emoji_ui_icons")
+
+    caps = {
+        "vllm_or_openai": bool(re.search(r"vllm|/v1/chat/completions|openai", code, re.I)),
+        "fork_chat": bool(re.search(r"\bfork\b|branch(?:Chat|Conversation|Message)", code, re.I)),
+        "delete_chat": bool(re.search(r"delete(?:Chat|Conversation|Thread|Session)", code, re.I)),
+        "system_prompt": bool(re.search(r"system\s*prompt|systemPrompt", code, re.I)),
+        "url_config": bool(re.search(r"ollamaUrl|ollama_url|baseUrl|base_url|OLLAMA_HOST", code)),
+        "keyboard_shortcuts": bool(re.search(r"keydown|ctrlKey|metaKey|shortCut", code, re.I)),
+        "copy_code": bool(re.search(r"navigator\.clipboard\.writeText", code)),
+        "loading_indicator": bool(re.search(r"spinner|skeleton|throbber|typing-indicator|aria-busy", code, re.I)),
+        "message_lifecycle": bool(re.search(r"['\"](?:pending|streaming|aborted|error)['\"]", code)),
+        "auth_present": bool(re.search(r"authorization|bearer|session_id|login|passport|jwt", code, re.I)),
+        "compaction": bool(re.search(r"\bcompact(?:ion)?\b|summarizeHistory", code, re.I)),
+        "canvas_mode": bool(re.search(r"canvasMode|artifactPanel|splitView", code, re.I)),
+        "web_search": bool(re.search(r"webSearch|tavily|duckduckgo|searx", code, re.I)),
+        "mcp_tools": bool(re.search(r"modelcontextprotocol|\bmcp\b", code, re.I)),
+        "a2ui": bool(re.search(r"\ba2ui\b", code, re.I)),
+    }
+    return {"ai_slop_tells": slop, "capabilities": caps}
 
 
 def apply_smoke_gate(report: dict, smoke: dict | None) -> None:

@@ -42,6 +42,7 @@ def build_site(root: Path = DEFAULT_ROOT, out: Path = DEFAULT_OUT, footer: str =
         shutil.copy2(STYLE_PATH, out / "style.css")
 
     app_runs = _bundle_apps(root, out, site.runs)
+    screenshots = _bundle_screenshots(root, out, site.runs)
 
     (out / "index.html").write_text(
         index_page.render(site, footer=footer, app_runs=app_runs),
@@ -49,10 +50,34 @@ def build_site(root: Path = DEFAULT_ROOT, out: Path = DEFAULT_OUT, footer: str =
     )
     for run in site.runs:
         (runs_dir / f"{run.name}.html").write_text(
-            run_page.render(run, site, footer=footer, has_app=(run.name in app_runs)),
+            run_page.render(
+                run,
+                site,
+                footer=footer,
+                has_app=(run.name in app_runs),
+                screenshots=screenshots.get(run.name, ()),
+            ),
             encoding="utf-8",
         )
     return out
+
+
+def _bundle_screenshots(root: Path, out: Path, runs: tuple) -> dict[str, tuple[str, ...]]:
+    """Copy ``chat-<bench>/audit/screenshots/<run>/*.png`` into ``out/screenshots/<run>/``."""
+    found: dict[str, tuple[str, ...]] = {}
+    for run in runs:
+        src = root / f"chat-{run.bench}" / "audit" / "screenshots" / run.name
+        if not src.is_dir():
+            continue
+        pngs = sorted(p for p in src.glob("*.png") if p.is_file())
+        if not pngs:
+            continue
+        dst = out / "screenshots" / run.name
+        dst.mkdir(parents=True, exist_ok=True)
+        for p in pngs:
+            shutil.copy2(p, dst / p.name)
+        found[run.name] = tuple(p.name for p in pngs)
+    return found
 
 
 def _bundle_apps(root: Path, out: Path, runs: tuple) -> set[str]:

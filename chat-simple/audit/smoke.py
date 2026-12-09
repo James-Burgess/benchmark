@@ -371,23 +371,46 @@ def _run_browser_checks(
         result["console_errors"] = list(console_errors)
         result["page_errors"] = list(page_errors)
 
-        # 3. Reload persistence
+        # 3. Reload persistence (history + unsent composer draft)
+        draft_sentinel = "unsent-draft-check"
+        if composer.count() > 0:
+            try:
+                composer.fill(draft_sentinel)
+                page.wait_for_timeout(200)
+            except Exception:
+                pass
         page.reload(wait_until="networkidle", timeout=15000)
         page.wait_for_timeout(600)
         after_reload = page.locator("body").inner_text()
         result["reload_ok"] = bool(MOCK_REPLY_FULL in after_reload or prompt_text in after_reload)
+        composer_after = find_composer(page)
+        try:
+            draft_val = composer_after.input_value(timeout=1000) if composer_after.count() > 0 else ""
+            result["draft_reload_ok"] = draft_sentinel in draft_val
+            if draft_val:
+                composer_after.fill("")
+        except Exception:
+            result["draft_reload_ok"] = False
 
-        # 4. Offline / error handling (must not throw uncaught pageerror)
+        # 4. Offline / error handling (must not throw uncaught pageerror, should show error UI)
         pre_offline_page_errors = len(page_errors)
+        pre_offline_text = page.locator("body").inner_text().lower()
         mock.fail_mode = True
-        if composer.count() > 0:
+        if composer_after.count() > 0:
             try:
-                composer.fill("trigger-error-state")
-                composer.press("Enter")
+                composer_after.fill("trigger-error-state")
+                composer_after.press("Enter")
                 page.wait_for_timeout(1200)
             except Exception:
                 pass
         result["offline_ok"] = (len(page_errors) == pre_offline_page_errors)
+        post_offline_text = page.locator("body").inner_text().lower()
+        error_words = ("error", "failed", "offline", "500", "unable", "unreachable", "retry", "could not")
+        has_alert = page.locator('[role="alert"], .error, .toast-error, [data-error]').count() > 0
+        result["error_ui_ok"] = bool(
+            has_alert
+            or any(w in post_offline_text and w not in pre_offline_text for w in error_words)
+        )
 
         browser.close()
     return result

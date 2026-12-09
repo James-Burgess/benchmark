@@ -59,22 +59,43 @@ COUNTS = (
 )
 
 
-def render(run: Run, site: Site, footer: str = "", has_app: bool = False) -> str:
+def render(
+    run: Run,
+    site: Site,
+    footer: str = "",
+    has_app: bool = False,
+    screenshots: tuple[str, ...] = (),
+) -> str:
     """Write the page for one run."""
     bench = next(b for b in site.benches if b.name == run.bench)
-    main = join(
-        [
-            _header(run, bench, has_app=has_app),
-            *_notices(run),
-            _lost(run),
-            _smoke(run),
-            _metrics(run),
-            _efficiency(run),
-            _items(run),
-        ],
-        sep="\n",
-    )
+    parts = [
+        _header(run, bench, has_app=has_app),
+        *_notices(run),
+    ]
+    if screenshots:
+        parts.append(_screenshots(run, screenshots))
+    parts += [
+        _lost(run),
+        _smoke(run),
+        _metrics(run),
+        _efficiency(run),
+        _items(run),
+    ]
+    main = join(parts, sep="\n")
     return shell(f"{run.name} · {score(run.score)}", main, NAV, depth=1, footer=footer)
+
+
+def _screenshots(run: Run, screenshots: tuple[str, ...]) -> Safe:
+    figs = [
+        tag(
+            "figure",
+            tag("img", src=f"../screenshots/{run.name}/{name}", alt=f"{run.name} {name}"),
+            tag("figcaption", name.removesuffix(".png")),
+            class_="shot",
+        )
+        for name in screenshots
+    ]
+    return section("screenshots", "Screenshots", tag("div", *figs, class_="shots-grid"))
 
 
 def _header(run: Run, bench: Bench, has_app: bool = False) -> Safe:
