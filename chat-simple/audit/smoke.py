@@ -250,6 +250,31 @@ def run_shipped_tests(src: Path, timeout: float = 30.0) -> dict:
         return {"tests_ran": True, "tests_passed": False, "tests_detail": str(exc)[:240]}
 
 
+COMPOSER_SELECTORS = (
+    "textarea[id*='input' i]:visible",
+    "textarea[id*='composer' i]:visible",
+    "textarea[id*='message' i]:visible",
+    "textarea[id*='chat' i]:visible",
+    "textarea[placeholder*='message' i]:visible",
+    "textarea[placeholder*='ask' i]:visible",
+    "textarea[placeholder*='chat' i]:visible",
+    "textarea[placeholder*='send' i]:visible",
+    "textarea:not([id*='system' i]):not([name*='system' i]):visible",
+    "textarea:visible",
+    "input[type='text']:visible",
+    "input:not([type]):visible",
+)
+
+
+def find_composer(page):
+    """Locate the main chat composer without accidentally picking a sidebar system-prompt box."""
+    for sel in COMPOSER_SELECTORS:
+        loc = page.locator(sel)
+        if loc.count() > 0:
+            return loc.first
+    return page.locator("textarea:visible").first
+
+
 def _run_browser_checks(
     url: str,
     mock: MockOllamaServer,
@@ -294,9 +319,7 @@ def _run_browser_checks(
         )
 
         # 2. Streaming chat
-        composer = page.locator("textarea:visible").first
-        if composer.count() == 0:
-            composer = page.locator("input[type='text']:visible, input:not([type]):visible").first
+        composer = find_composer(page)
         prompt_text = "smoke-test-ping"
         if composer.count() > 0:
             composer.fill(prompt_text)

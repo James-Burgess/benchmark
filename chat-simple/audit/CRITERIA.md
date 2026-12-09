@@ -21,7 +21,7 @@ A PR needs both. Hygiene rules are in `audit_rules.py`; the score is in
 
 | id | rule | why it matters |
 |----|------|----------------|
-| B1 | Changes are confined to `results/**`, `chat-*/audit/**`, plus the run index in `README.md`. `prompts/**` is **not** allowed. | A PR that edits `prompts/` silently redefines the task, so old and new runs stop being comparable. The audit dir is exempt because the rubric has to be fixable. |
+| B1 | Changes are confined to `results/**`, `chat-*/audit/**`, `.github/workflows/benchmark-audit.yml`, plus the run index in `README.md`. `prompts/**` is **not** allowed. | A PR that edits `prompts/` silently redefines the task, so old and new runs stop being comparable. The audit dir and workflow are exempt so the judge and CI can be maintained. |
 | B2 | The result directory name is verifiable from committed evidence — a `log.txt` command line, or a `model:` / `harness:` line in the result README. | Mislabelled results get attributed to the wrong model in every later comparison. |
 | B3 | The result records which prompt it answered, and that prompt matches a fixture in `prompts/`. | Without a pinned prompt the result cannot be reproduced or compared. |
 | B4 | No harness metadata, credentials, or absolute host paths anywhere in the change — in path names or file contents (`.yaah/`, `/home/<user>/`, `/Users/<user>/`, API keys, tokens, private keys). | `agent.json` embeds the harness system prompt and 100+ absolute paths; committing it leaks local layout and bloats the record. |

@@ -1,0 +1,156 @@
+name: Benchmark Audit
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, labeled]
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "Pull request number to dispatch OpenHands Stage 2 analysis on"
+        required: true
+        type: string
+      stage2_mode:
+        description: "OpenHands Stage 2 task"
+        required: true
+        default: "deep-review"
+        type: choice
+        options:
+          - deep-review
+          - auth-test
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+jobs:
+  audit-unit-tests:
+    name: Auditor unit tests
+    if: github.event_name == 'pull_request' && github.event.action != 'labeled'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run auditor unit tests
+        run: python3 -m unittest discover -s chat-simple/audit -v
+
+  pr-audit:
+    name: Hygiene, static rubric & live mock-Ollama smoke
+    if: github.event_name == 'pull_request' && github.event.action != 'labeled'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR with full history for base diff
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch base branch ref
+        run: git fetch origin "${{ github.base_ref }}:refs/remotes/origin/${{ github.base_ref }}"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Check whether PR touches results/
+        id: touched
+        run: |
+          BASE=$(git merge-base "origin/${{ github.base_ref }}" HEAD)
+          if git diff --name-only "$BASE..HEAD" | grep -q '^results/'; then
+            echo "has_results=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_results=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Cache Playwright browsers
+        if: steps.touched.outputs.has_results == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-chromium
+
+      - name: Install Playwright Chromium for live smoke gate
+        if: steps.touched.outputs.has_results == 'true'
+        run: |
+          python3 -m pip install --quiet playwright
+          python3 -m playwright install --with-deps chromium
+
+      - name: Run hygiene rules, scorecard, and live smoke gate
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENHANDS_MENTION: ${{ vars.OPENHANDS_MENTION || '@openhands' }}
+        run: |
+          EXTRA_FLAGS=""
+          if [ "${{ steps.touched.outputs.has_results }}" != "true" ]; then
+            EXTRA_FLAGS="--no-smoke"
+          fi
+          python3 chat-simple/audit/ci_audit.py \
+            --base "origin/${{ github.base_ref }}" \
+            --screenshots-dir /tmp/audit-screenshots \
+            --post-comment \
+            --fail-on-block \
+            $EXTRA_FLAGS
+
+      - name: Upload live smoke screenshots
+        if: always() && steps.touched.outputs.has_results == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-screenshots-pr-${{ github.event.pull_request.number }}
+          path: /tmp/audit-screenshots
+          if-no-files-found: ignore
+
+  dispatch-openhands:
+    name: Dispatch OpenHands Stage 2 analysis
+    if: >
+      (github.event_name == 'pull_request' &&
+       github.event.action == 'labeled' &&
+       (github.event.label.name == 'openhands:deep-review' ||
+        github.event.label.name == 'openhands:auth-test')) ||
+      github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Post @openhands Stage 2 dispatch comment
+        env:
+          GITHUB_TOKEN: ${{ secrets.OPENHANDS_DISPATCH_TOKEN || secrets.GITHUB_TOKEN }}
+          OPENHANDS_MENTION: ${{ vars.OPENHANDS_MENTION || '@openhands' }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            PR_NUM="${{ inputs.pr_number }}"
+            MODE="${{ inputs.stage2_mode }}"
+            git fetch origin "pull/${PR_NUM}/head:pr-${PR_NUM}"
+            git fetch origin master:refs/remotes/origin/master
+            python3 chat-simple/audit/ci_audit.py \
+              --base origin/master \
+              --head "pr-${PR_NUM}" \
+              --pr-number "${PR_NUM}" \
+              --dispatch-openhands "${MODE}" \
+              --post-comment
+          else
+            MODE="${{ github.event.label.name == 'openhands:auth-test' && 'auth-test' || 'deep-review' }}"
+            git fetch origin "${{ github.base_ref }}:refs/remotes/origin/${{ github.base_ref }}"
+            python3 chat-simple/audit/ci_audit.py \
+              --base "origin/${{ github.base_ref }}" \
+              --dispatch-openhands "${MODE}" \
+              --post-comment
+          fi
