@@ -40,6 +40,8 @@ def build_site(root: Path = DEFAULT_ROOT, out: Path = DEFAULT_OUT, footer: str =
     if STYLE_PATH.exists():
         shutil.copy2(STYLE_PATH, out / "style.css")
 
+    _bundle_apps(root, out, site.runs)
+
     (out / "index.html").write_text(index_page.render(site, footer=footer), encoding="utf-8")
     for run in site.runs:
         (runs_dir / f"{run.name}.html").write_text(
@@ -47,6 +49,22 @@ def build_site(root: Path = DEFAULT_ROOT, out: Path = DEFAULT_OUT, footer: str =
             encoding="utf-8",
         )
     return out
+
+
+def _bundle_apps(root: Path, out: Path, runs: tuple) -> None:
+    """Copy each run's static frontend (``dist/`` or ``public/``) into ``out/apps/<run>/``."""
+    for run in runs:
+        run_dir = root / "results" / run.name
+        src = next((run_dir / d for d in ("dist", "public") if (run_dir / d).is_dir()), None)
+        if src is None:
+            continue
+        dst = out / "apps" / run.name
+        shutil.copytree(src, dst)
+        index = dst / "index.html"
+        if index.is_file():
+            text = index.read_text(encoding="utf-8")
+            if '"/assets/' in text:
+                index.write_text(text.replace('"/assets/', '"./assets/'), encoding="utf-8")
 
 
 def main(argv: list[str] | None = None) -> int:
